@@ -1,28 +1,142 @@
 /* ==========================================================================
    Preem Team — Features showcase page
-   Clickable category cards, each opening a popup modal (native <dialog>,
-   same open/close pattern as the changelog cards — see javascripts/features.js
-   and stylesheets/changelog.css for the shared approach) listing that
-   category's mods as media+text entries. Keeps the page short and fast to
-   scroll instead of every mod's preview clip sitting inline on load.
-   ========================================================================== */
+   One card per mod, grouped into collapsible <details> categories with a
+   search box on top. Each card opens a native <dialog> popup (same
+   open/close pattern as the changelog cards) whose content is split into
+   tabs (Overview, What it adds, Config, ...). See javascripts/features.js.
+   ==========================================================================*/
 
-.pt-feature-categories {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-  gap: 1rem;
-  margin: 2rem 0;
+/* ---- toolbar: search + expand/collapse all ---- */
+.pt-mods-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.5rem 0 1rem;
 }
 
-.pt-feature-category {
+.pt-mods-search {
+  flex: 1 1 16rem;
+  min-width: 0;
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.6em 0.9em;
+  border-radius: 0.4rem;
+  border: 1px solid rgba(0, 246, 255, 0.35);
+  background: rgba(0, 0, 0, 0.45);
+  color: inherit;
+}
+
+.pt-mods-search:focus {
+  outline: none;
+  border-color: var(--pt-neon-pink);
+  box-shadow: 0 0 0 2px rgba(255, 46, 151, 0.25);
+}
+
+.pt-mods-toggle-all {
+  font: inherit;
+  font-size: 0.75rem;
+  padding: 0.5em 0.9em;
+  border-radius: 0.4rem;
+  border: 1px solid rgba(0, 246, 255, 0.25);
+  background: rgba(0, 246, 255, 0.06);
+  color: inherit;
+  cursor: pointer;
+}
+
+.pt-mods-toggle-all:hover,
+.pt-mods-toggle-all:focus-visible {
+  border-color: var(--pt-neon-pink);
+}
+
+.pt-mods-empty {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+/* ---- collapsible category groups (native <details>) ----
+   Prefixed with .md-typeset to beat Material's own details/admonition
+   styling (left icon, coloured border, title bar), which would otherwise
+   apply. Material's chevron on the right (summary::after) is kept. */
+.md-typeset .pt-mod-group {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 1px solid rgba(0, 246, 255, 0.18);
+  border-radius: 0.6rem;
+  background: rgba(0, 0, 0, 0.35);
+  box-shadow: none;
+  font-size: inherit;
+}
+
+.md-typeset .pt-mod-group > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  margin: 0;
+  padding: 0.9em 2.6em 0.9em 1.2em;
+  border: none;
+  border-radius: 0.6rem;
+  background: none;
+  font-weight: normal;
+  cursor: pointer;
+  user-select: none;
+}
+
+.md-typeset .pt-mod-group > summary::before {
+  display: none;
+}
+
+.md-typeset .pt-mod-group > summary::after {
+  top: 50%;
+  transform: translateY(-50%) rotate(0deg);
+  right: 1em;
+  background-color: var(--pt-neon-cyan);
+}
+
+.md-typeset .pt-mod-group[open] > summary::after {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+.md-typeset .pt-mod-group > summary:hover .pt-mod-group-name,
+.md-typeset .pt-mod-group > summary:focus-visible .pt-mod-group-name {
+  color: var(--pt-neon-pink);
+}
+
+.pt-mod-group-icon {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.pt-mod-group-name {
+  font-family: var(--md-code-font);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--pt-neon-cyan);
+  transition: color 0.2s ease;
+}
+
+.pt-mod-group-count {
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color);
+  opacity: 0.6;
+}
+
+.md-typeset .pt-mod-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.8rem;
+  padding: 0 1.2em 1.2em;
+}
+
+/* ---- one card per mod ---- */
+.pt-mod-card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.5em;
+  gap: 0.35em;
   width: 100%;
   border: 1px solid rgba(0, 246, 255, 0.25);
-  border-radius: 0.6rem;
-  padding: 1.4em 1.5em;
+  border-radius: 0.5rem;
+  padding: 1em 1.2em;
   background: linear-gradient(180deg, rgba(0, 246, 255, 0.04), rgba(0, 0, 0, 0));
   color: inherit;
   font: inherit;
@@ -31,27 +145,78 @@
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
-.pt-feature-category:hover,
-.pt-feature-category:focus-visible {
+.pt-mod-card[hidden] {
+  display: none;
+}
+
+.pt-mod-card:hover,
+.pt-mod-card:focus-visible {
   border-color: var(--pt-neon-pink);
   transform: translateY(-2px);
 }
 
-.pt-feature-category-icon {
-  font-size: 1.6rem;
-  line-height: 1;
-}
-
-.pt-feature-category-name {
+.pt-mod-card-name {
   font-family: var(--md-code-font);
   font-weight: 700;
-  font-size: 1.05rem;
+  font-size: 0.9rem;
   color: var(--pt-neon-cyan);
 }
 
-.pt-feature-category-count {
-  font-size: 0.8rem;
+.pt-mod-card-tagline {
+  font-size: 0.78rem;
   opacity: 0.7;
+  line-height: 1.4;
+}
+
+/* ---- popup title + tabs ---- */
+.pt-mod-modal-title {
+  margin: 0 2.5em 0.8em 0 !important;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--pt-neon-pink);
+}
+
+.pt-mod-tabbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid rgba(0, 246, 255, 0.25);
+}
+
+.pt-mod-tabbtn {
+  font: inherit;
+  font-size: 0.8rem;
+  padding: 0.5em 1em;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 0.4rem 0.4rem 0 0;
+  background: none;
+  color: inherit;
+  opacity: 0.7;
+  cursor: pointer;
+  margin-bottom: -1px;
+}
+
+.pt-mod-tabbtn:hover,
+.pt-mod-tabbtn:focus-visible {
+  opacity: 1;
+  color: var(--pt-neon-pink);
+}
+
+.pt-mod-tabbtn--active {
+  opacity: 1;
+  color: var(--pt-neon-cyan);
+  border-color: rgba(0, 246, 255, 0.25);
+  background: var(--pt-void);
+}
+
+.pt-mod-tab {
+  display: none;
+}
+
+.pt-mod-tab.pt-mod-tab--active {
+  display: block;
 }
 
 /* ---- the popup itself ----
@@ -105,57 +270,13 @@
   color: var(--pt-neon-pink);
 }
 
-/* Prev/next controls for stepping between a category's mods one at a
-   time (see javascripts/features.js) -- hidden entirely by JS when a
-   category only has one mod, since there's nothing to page through. */
-.pt-feature-modal-nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin: 0 0 0.4em;
-}
-
-.pt-feature-modal-nav-btn {
-  font: inherit;
-  font-size: 1.3rem;
-  line-height: 1;
-  padding: 0.2em 0.7em;
-  border-radius: 0.3rem;
-  border: 1px solid rgba(0, 246, 255, 0.35);
-  background: rgba(0, 246, 255, 0.08);
-  color: inherit;
-  cursor: pointer;
-}
-
-.pt-feature-modal-nav-btn:hover,
-.pt-feature-modal-nav-btn:focus-visible {
-  border-color: var(--pt-neon-pink);
-}
-
-.pt-feature-modal-nav-count {
-  font-size: 0.8rem;
-  opacity: 0.7;
-  font-family: var(--md-code-font);
-}
-
-/* One mod's media + text inside an open category modal. Same left/right
-   media+text idea as the old inline .pt-feature layout, just reused here
-   at a smaller scale. Only the active entry is ever displayed -- see
-   javascripts/features.js -- both so a category with several heavy AVIF
-   clips only ever has ONE loaded into the DOM at a time (the others'
-   <img> tags carry data-src, not src, until actually paged to) rather
-   than loading every clip in the category the moment it's opened, which
-   was grinding mobile to a halt on categories with 3-4 entries. */
+/* Media + text side by side, used inside a popup tab (usually Overview).
+   Images carry data-src until their tab is shown -- see features.js. */
 .pt-feature-modal-entry {
-  display: none;
+  display: flex;
   align-items: center;
   gap: 1.5rem;
   padding: 0.4em 0 1.2em;
-}
-
-.pt-feature-modal-entry.pt-feature-modal-entry--active {
-  display: flex;
 }
 
 .pt-feature-modal-media {

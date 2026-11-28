@@ -77,7 +77,7 @@ extra_css:
   - stylesheets/extra.css?v=1
   - stylesheets/backgrounds.css?v=17
   - stylesheets/steps.css?v=1
-  - stylesheets/features.css?v=2
+  - stylesheets/features.css?v=4
   - stylesheets/changelog.css?v=1
   - stylesheets/showcase.css?v=1
   - stylesheets/issue-viewer.css?v=1
@@ -208,7 +208,7 @@ extra_javascript:
   - javascripts/nav-autohide.js?v=2
   - javascripts/steps.js?v=1
   - javascripts/changelog.js?v=1
-  - javascripts/features.js?v=2
+  - javascripts/features.js?v=3
   - javascripts/issue-viewer.js?v=1
   - javascripts/streetcred.js?v=1
   - javascripts/spawn-commands.js?v=1
