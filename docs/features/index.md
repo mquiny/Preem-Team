@@ -227,7 +227,7 @@ The full list of settings is on the
 </div>
 </dialog>
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-weeee" data-tags="h10 exit apartment megabuilding">
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-weeee" data-tags="h10 exit apartment megabuilding garbage chute slide deceptious">
 <span class="pt-mod-card-name">Weeee</span>
 <span class="pt-mod-card-tagline">A new, stylish(ish) way out of H10.</span>
 </button>
@@ -235,7 +235,7 @@ The full list of settings is on the
 <dialog class="pt-feature-modal" id="mod-weeee" markdown="1">
 <div class="pt-feature-modal-inner" markdown="1">
 <button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">Weeee</p>
+<p class="pt-mod-modal-title">Weeee (New H10 Exit)</p>
 <div class="pt-mod-tabs" markdown="1">
 
 <section class="pt-mod-tab" data-label="Overview" markdown="1">
@@ -247,10 +247,38 @@ The full list of settings is on the
 
 Leave the H10 apartment block in...style? Yeah you land in a heap of
 garbage, guess Night City always has the last laugh.
-[Weeee (New H10 Exit)](https://www.nexusmods.com/cyberpunk2077/mods/22334)
+
+Weeee adds a garbage chute slide down the north side of Megabuilding H10,
+which is a lot quicker (and a lot more fun) than waiting for the elevator.
+
+**How to use it:** head to the top of the chute near Coach Fred and use the
+interaction. If you haven't visited V's H10 apartment since installing,
+stop by there first so the mod can switch itself on.
+
+- **Mod page:** [Weeee (New H10 Exit) on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/22334), by Deceptious
 
 </div>
 </div>
+</section>
+
+<section class="pt-mod-tab" data-label="What it does" markdown="1">
+
+### What it changes
+
+- Opens up a section of window and wall near Coach Fred.
+- Adds a full-length garbage chute, with supports, to slide down.
+- Adds a garbage pile at the bottom for V to land on.
+- Adds a ladder from the garbage pile down to the street. You can also just drop down without taking fatal damage.
+- Adds a repeatable scene, so you can ride the chute as often as you like.
+
+### Good to know
+
+- The collision around the garbage pile is approximate, so walking or climbing on it can feel a bit off.
+- Right after *The Rescue*, the first meeting with Jackie plays more smoothly if you leave H10 the normal way. Using the chute then doesn't seem to break anything.
+- If the chute ever stops working, [Deceptious Quest Core Utilities and Settings](https://www.nexusmods.com/cyberpunk2077/mods/24404) has a reset button in its settings menu. After resetting, revisit V's H10 apartment to switch it back on.
+
+<span class="pt-feature-caption">Requires [ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/4198) and [Deceptious Quest Core](https://www.nexusmods.com/cyberpunk2077/mods/7831), both already included in the collection. Phantom Liberty isn't needed.</span>
+
 </section>
 
 </div>
