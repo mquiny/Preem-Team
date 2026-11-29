@@ -285,6 +285,267 @@ stop by there first so the mod can switch itself on.
 </div>
 </dialog>
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-truenightvision" data-tags="night vision thermal heat vision kiroshi optics eyes cyberware">
+<span class="pt-mod-card-name">True Night Vision</span>
+<span class="pt-mod-card-tagline">Night and thermal vision from your Kiroshis, coloured by your chrome.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-truenightvision" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">True Night Vision</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Got good enough Kiroshis? Tap a key and the night lights up. Eye
+cyberware of a high enough tier gives V **night vision**, and top-end
+optics add **thermal imaging** too. Each manufacturer has its own colour,
+like classic green Kiroshi, cold blue Advanced Kiroshi or red Raptor
+optics, so your chrome decides the look.
+
+- **Mod page:** [True Night Vision on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/28627), by DigitalVixen
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/28627) for the full details.</span>
+
+- **Night vision** from tier 3 eye cyberware and above (by default).
+- **Thermal vision** from tier 5 (by default). Hover over your eye implant in the cyberware screen to see what it supports and which hotkeys it uses.
+- **A colour per manufacturer:** Kiroshi green, Advanced and Hiruko cold blue, Futodama amber, Cyphire cyan, Raito blue, Raptor red and Omnitech warm white. Anything else is violet.
+- **An optional battery,** shared by night and thermal vision. It drains while in use and recharges when off, better chrome lasts longer, and thermal drains it faster.
+- **Works with helmets and visors too:** any gear can be tagged to grant night or heat vision with the DigitalVixen item editor.
+- **Immersive Cyberware support (optional):** buy colour lenses, extended batteries and a thermal lens module from ripperdocs.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Config" markdown="1">
+
+The hotkeys live in **Redscript Config Framework → DigitalVixen Hotkeys**.
+Everything else opens with the mod's own hotkey (**F8** by default):
+
+- **Minimum cyberware tier** for night vision (default 3) and for thermal (default 5).
+- **Enable Battery:** turn the power limit on or off.
+- **Unlock NV Tuning:** pick your own colour per type of optics, add night vision to unrecognised modded eyes, and tweak exposure, bloom and the battery bar.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-antitheft" data-tags="car theft vehicle stealing hotwire alarm breach hacking minigame">
+<span class="pt-mod-card-name">Anti-Theft Measures</span>
+<span class="pt-mod-card-tagline">Stealing cars gets risky: alarms, locked brakes, counter-hacks and car bombs.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-antitheft" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Anti-Theft Measures</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Jacking a ride in Night City isn't free any more. Once V hotwires a
+stolen car, its security system kicks in as a hacking minigame, and
+you only get one shot at it. Fail, and the car fights back.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/7U4ZYOBzEEs" title="Anti-Theft Measures" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Mod page:** [Anti-Theft Measures on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/27229), by NightlyNow
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/27229) for the full details.</span>
+
+### What a failed breach can trigger
+
+- **Alarm:** a blaring siren and flashing lights that nearby NPCs react to.
+- **Brake lock:** the car still moves, but badly, until the lock gives out. A budget option.
+- **Tyre deflation:** a common and effective deterrent.
+- **Car bomb:** instant or delayed detonation, so floor it or bail out.
+- **NCPD alert:** for owners with cops on the payroll.
+- **Private security:** three levels of armed response, found on premium rides.
+- **Eddie drain:** the car hacks your account and pays its owner.
+- **Optics and audio glitch:** partial blindness and deafness while you try to escape. Luxury cars only.
+- **Silent reboot:** even after a successful breach, a luxury car's system can quietly come back and hack you later, unless you destroy the car.
+
+### How it scales
+
+- Cheap cars have cheap security, and expensive cars get the nasty stuff.
+- **Dark Future integration:** a botched theft costs V Nerve.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Config" markdown="1">
+
+Highly configurable from the in-game **Mod Settings**, including the odds
+of each countermeasure, so every theft can still surprise you.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-stealthrunner" data-tags="stealth ghost pacifist no-touch shadow hero perks pickpocket objectives">
+<span class="pt-mod-card-name">Stealthrunner</span>
+<span class="pt-mod-card-tagline">Stealth challenges on every quest and gig, with rewards and a new perk tree.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-stealthrunner" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Stealthrunner</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Play quiet and get paid for it. Stealthrunner adds optional stealth
+challenges to almost every quest, gig and NCPD hustle, including Phantom
+Liberty. Pull them off and you earn XP, Street Cred, eddies and recipes,
+and you work toward a new stealth perk tree with abilities like
+**pickpocketing**.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/NfckQKKiuo0" title="Stealthrunner" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Mod page:** [Stealthrunner on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/7616), by rmk1234
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/7616) for the full details.</span>
+
+### Objectives
+
+| Objective | Goal | Reward |
+|---|---|---|
+| **Ghost** | Never get detected | Eddies, Headhunter XP |
+| **Shadow** | Don't arouse any suspicion | Eddies, Headhunter XP |
+| **Pacifist** | Don't kill any humans | XP, Street Cred |
+| **No-Touch** | Don't attack anyone | XP, Street Cred, Headhunter XP |
+| **Hero** | Save every civilian at risk | Eddies, weapon recipe |
+
+They're shown under your normal quest objectives, and not every mission
+has all of them.
+
+### Rewards and the perk tree
+
+- A new **Stealthrunner page** in the Hub tracks your progress and stats.
+- Milestones unlock perk points, new ripperdoc cyberware (Lurker and Parasitic camo, a Smart Weapon Jammer, Guardian optics) and the silent *Wind* Ashura.
+- A new perk tree of **abilities, not stat boosts**, including Pickpocket, Socket Spy, Jack In (take over cameras without a cyberdeck), Audio Disruption, Console Cowboy, Cyberninja, Energy Shield and Code Injection.
+- Starting partway through a playthrough? Reward goals scale down based on your level, so you can still earn most of it.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Config" markdown="1">
+
+Under **Mods → Stealthrunner** you can toggle its HUD elements, tune the
+rewards, add extra stealth difficulty, and adjust the values of its perks.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-trueflashlight" data-tags="flashlight torch light tactical battery blind dark">
+<span class="pt-mod-card-name">True Flashlight</span>
+<span class="pt-mod-card-tagline">A weapon-mounted tactical light with batteries, glare and enemies who spot it.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-trueflashlight" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">True Flashlight</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Your flashlight becomes real tactical gear. The beam follows your gun
+barrel rather than floating with the camera, enemies in hostile areas
+can spot it in the dark, and a high-output tactical mode can blind
+anyone caught in it at close range. Just keep an eye on the battery.
+
+- **Mod page:** [True Flashlight on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/28873), by ApoKrytia
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/28873) for the full details.</span>
+
+### A light on your weapon
+- The beam follows your muzzle through reloads, sprinting and sway, spreading and dimming as it goes.
+- An optional mode only lets the flashlight work with a supported scope or helmet, or with buyable weapon mods (a flashlight module, a bigger battery and a faster capacitor).
+
+### Enemies can see it
+- In restricted and dangerous areas, NPCs in or near the beam can spot you, but walls and terrain block it.
+- The click of the switch can be heard.
+- Detection range drops in daylight and in rain, and elites and MaxTac spot lights from further away.
+
+### Tactical mode
+- 10x brightness, optionally only while aiming down sights.
+- Blinds enemies at close range in the dark, perfect for breaching a room.
+
+### Power
+- A **battery** runs the normal beam and flickers and dims as it runs low.
+- A separate **capacitor** runs tactical mode. It drains fast and overheats if overused.
+- Both recharge while the light is off, much faster inside a vehicle.
+- Bigger guns carry bigger batteries. Tech and smart weapons cost extra power.
+- EMP hits and weapon malfunctions knock the light out.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Config" markdown="1">
+
+Everything is in the **Redscript Configuration Framework** hub:
+
+- **Battery presets:** Entertainment, Balanced, Realistic (no auto-recharge) or fully Custom.
+- **Light:** brightness, range, beam width, edge softness, 10 colour presets or custom RGB, and the switch sound.
+- **Detection:** how visible the light makes you, detection ranges, and how crouching, rain and time of day affect it.
+- **Controls:** keyboard and controller modifier keys.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-judyconversations" data-tags="judy alvarez romance conversations dialogue">
+<span class="pt-mod-card-name">Judy Conversations Addon</span>
+<span class="pt-mod-card-tagline">More conversations with Judy Alvarez.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-judyconversations" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Judy Conversations Addon</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+More time with Judy Alvarez: new conversations that add to her story
+and your relationship with her.
+
+- **Mod page:** [Judy Conversations Addon on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31463)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
 </div>
 </details>
 
@@ -373,33 +634,43 @@ Cruise around the City of Dreams in style.
 <summary><span class="pt-mod-group-icon">⚡</span><span class="pt-mod-group-name">Cyberware</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-sandevistan" data-tags="sandy operating system slow motion">
-<span class="pt-mod-card-name">Sandevistan OS Showcase</span>
-<span class="pt-mod-card-tagline">Reworked Sandevistan effects, sound and slow-mo.</span>
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-cyberwareex" data-tags="cyberware slots ripperdoc sandevistan berserk cyberdeck operating system overclock">
+<span class="pt-mod-card-name">Cyberware-EX</span>
+<span class="pt-mod-card-tagline">Extra cyberware slots, so you can run Cyberdeck, Sandevistan and Berserk together.</span>
 </button>
 
-<dialog class="pt-feature-modal" id="mod-sandevistan" markdown="1">
+<dialog class="pt-feature-modal" id="mod-cyberwareex" markdown="1">
 <div class="pt-feature-modal-inner" markdown="1">
 <button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">Sandevistan OS Showcase</p>
+<p class="pt-mod-modal-title">Cyberware-EX</p>
 <div class="pt-mod-tabs" markdown="1">
 
 <section class="pt-mod-tab" data-label="Overview" markdown="1">
-<div class="pt-feature-modal-entry" markdown="1">
-<div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/overcharged_unleashed.avif" alt="Sandevistan operating system visual and gameplay overhaul">
-</div>
-<div class="pt-feature-modal-text" markdown="1">
 
-Time-slowing was always cool, now it looks the part. Reworked Sandevistan
-operating systems bring new activation effects, screen-space distortion, and
-sound design on top of tuned slow-mo gameplay, so ripping through a room full
-of gonks feels like the netrunner power fantasy it was always supposed to be.
+Why choose? Cyberware-EX adds extra cyberware slots, so you can stack
+implants that the base game won't let you combine. That includes running
+a **Cyberdeck, Sandevistan and Berserk at the same time**.
 
-<span class="pt-feature-caption">Placeholder preview, final capture coming soon.</span>
+- **Mod page:** [Cyberware-EX on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/9429), by psiberx
 
-</div>
-</div>
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/9429) for the full details.</span>
+
+- **New cyberware slots** in the operating system, eyes, arms and legs areas.
+- **New combinations:** Cyberdeck + Sandevistan + Berserk, Projectile Launcher + melee cyberarms, and Charged Jump + Double Jump.
+- **Two ways to get slots:**
+    - *Expansion mode:* slots unlock as you invest in the matching perks. Hover over a slot to see which one.
+    - *Override mode:* buy extra slots from ripperdocs for eddies.
+- Built into the ripperdoc and Hub cyberware screens.
+
+### Using multiple operating systems
+- **Sandevistan:** the ability key (while not blocking, if you also have Berserk).
+- **Berserk:** the ability key while blocking, if you also have a Sandevistan.
+- **Overclock:** hold the ability key (or press the left stick while scanning on a controller).
+
 </section>
 
 </div>
@@ -637,6 +908,123 @@ featuring the Militech Sight Pack - Night Vision scope.
 </div>
 </dialog>
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-tdo" data-tags="tdo sandevistan kerenzikov time dilation slow motion operating system rewind teleport">
+<span class="pt-mod-card-name">Time Dilation Overhaul</span>
+<span class="pt-mod-card-tagline">Reworked Sandevistans, smarter enemy time dilation and wild new operating systems.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-tdo" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Time Dilation Overhaul</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Time dilation, done properly. Time Dilation Overhaul rebuilds the
+Sandevistan so it suits every playstyle, from aggressive gunplay to
+defensive melee, with abilities like **rewind**, **teleportation** and
+**ricochet volleys**. Enemies get their own time dilation tricks to keep
+up with you, and there's a whole set of brand new operating systems to
+try.
+
+- **Mod page:** [Time Dilation Overhaul on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/4931), by TeslaCoiled
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/4931) for the full details.</span>
+
+### The core changes
+- **Enemy time dilation:** enemies get different Sandevistan tiers and use them tactically: to match yours, to push you, or to survive at low health.
+- **Scanner slow-mo** is no longer unlimited, and how much you get scales with Intelligence.
+- **Vehicles:** better handling in slow-mo, and some operating system abilities work while driving.
+- Bug fixes and quality-of-life tweaks.
+
+### Operating systems
+
+| Operating system | Style | What it does |
+|---|---|---|
+| **Zetatech Shrike** | Ranged | Tag targets, then snap your aim from one to the next automatically. |
+| **Fuyutsuki Kurosawa** | Melee | Your strikes slow enemies down, and kills heal you and recharge the system. |
+| **QianT Warp Dancer** | Time | Freeze time, act, then snap back to where you started as everything happens at once. |
+| **MoorE Quantum** | Space | Plan a destination, teleport there, and freeze nearby enemies on arrival. |
+| **Militech Apogee** | Momentum | Time freezes while you stand still, but standing still drains your health. |
+| **Militech Falcon** | Ranged | Ricocheting bullets, EMP Tech shots, or one volley at every marked Smart target. |
+| **Raven Fusillade** | Ranged | Absurd fire rate, absurd recoil. |
+| **Dynalar Tanto** | Melee | Parries and crits store charges, which you spend to warp behind a target for a guaranteed crit. |
+| **Arasaka Watchdog** | Stealth | When an enemy spots you, it hacks their optics and turns on your Optical Camo. |
+| **Anvil Juggernaut** | Defence | Lock in place, take no damage, then release it all as a shockwave. |
+| **Wraith Pyrolith** | Tech | Explosive rounds, cluster grenades and much faster grenade cooldowns. |
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-reinforcements" data-tags="backup reinforcements heat bounty gangs police artillery trauma team">
+<span class="pt-mod-card-name">Reinforcements System</span>
+<span class="pt-mod-card-tagline">Gangs and corps call for backup, and the longer you fight, the bigger it gets.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-reinforcements" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Reinforcements System</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Start a fight with a gang, Arasaka or Militech and they can **call for
+backup**. Watch for the phone icon over someone's head. Let the call go
+through and more of them come for you, and every call makes the next
+wave bigger.
+
+- **Mod page:** [Reinforcements System on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/21532), by Phoenicia4
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/21532) for the full details.</span>
+
+### How it works
+- After a short grace period, enemies can make a call that takes about 20 seconds. Stop the caller and stop the backup.
+- Backup heads straight for you, and enemies can call again about a minute later.
+- **Heat** decides how big the response is, from a lone biker up to a full elite squad. Each call raises it.
+- Your **Street Cred**, fighting on a gang's turf, and your hidden **bounty** with that faction all make the first wave bigger.
+
+### Every faction has a twist
+- **Animals:** always start one heat level higher.
+- **Maelstrom:** a 30% chance their backup is much stronger.
+- **6th Street:** heat climbs twice as fast on their turf.
+- **Voodoo Boys:** send mercs who can't call backup themselves, but start hotter on their turf.
+- **Tyger Claws:** vengeful, so their bounty builds three times as fast.
+- **Scavengers:** weaker backup, but lots more of it.
+- **Arasaka:** some calls go through much faster, and they can bring in AVs.
+- **Barghest:** faster calls, with a chance of bringing in their own security forces too.
+- **Militech:** in the Badlands, a successful call also brings the police.
+
+### Special enemy abilities
+- **Fire Support:** calls an artillery strike on your position. Get indoors.
+- **Biomonitor:** downing this enemy alerts their friends (EMP can stop it).
+- **Rapid Response:** calls backup much faster.
+- **Trauma Team Coverage:** some bosses get rescued by Trauma Team unless you're quick.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Config" markdown="1">
+
+Most of the faction behaviours can be adjusted in the mod's settings.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
 </div>
 </details>
 
@@ -750,6 +1138,62 @@ consumables and a free coffee machine, with Energized buff.
 
 </div>
 </div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-immersivevdialogue" data-tags="voice lines talking johnny silverhand banter dialogue mute">
+<span class="pt-mod-card-name">Immersive V Dialogue Expanded</span>
+<span class="pt-mod-card-tagline">V finally talks: in combat, behind the wheel, looting and more.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-immersivevdialogue" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Immersive V Dialogue Expanded</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+No more silent protagonist. V now reacts out loud during open-world play,
+using more than 300 voice lines from the base game. V talks in fights,
+behind the wheel, after a crash, while looting, when hurt, when hacking,
+and even after a shower or a nap. And since the Relic doesn't come free,
+Johnny chimes in from time to time with his own opinion, whether you
+asked for it or not.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/iaLYqukzg4M" title="Immersive V Dialogue Expanded showcase" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe data-src="https://www.youtube-nocookie.com/embed/rEWTUCBfrEA" title="Immersive V Dialogue Expanded showcase 2" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+Works with both female and male V.
+
+- **Mod page:** [Immersive V Dialogue Expanded on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/24377), by skyrayfox
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/24377) for the full details.</span>
+
+- **300+ voice lines** from the base game, now used during open-world play.
+- **V comments on** combat, driving, crashing, looting, taking damage, hacking, sleeping, showering, leaving combat and more.
+- **Johnny Silverhand** occasionally shares his thoughts out in the world.
+- **Dark Future support:** V speaks up when hungry, thirsty, tired or stressed.
+- **Native Interaction Framework support:** lines for dancing, meditating, playing guitar, brewing coffee and more.
+- **Equipment-EX support:** V comments when you change weapons or outfits in the inventory or wardrobe.
+- Written in redscript with performance in mind, so there are no CET frame drops.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Config" markdown="1">
+
+Everything is in the in-game **Mods** menu. You can switch off any
+category of voice lines, or turn down how often V (and Johnny) speak up.
+
 </section>
 
 </div>
