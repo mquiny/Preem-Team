@@ -414,33 +414,162 @@ of gonks feels like the netrunner power fantasy it was always supposed to be.
 <summary><span class="pt-mod-group-icon">⚔️</span><span class="pt-mod-group-name">Combat</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-enhancedai" data-tags="enemies npc flanking cover">
-<span class="pt-mod-card-name">Enhanced AI & Combat</span>
-<span class="pt-mod-card-tagline">Enemies that flank, take cover and call for backup.</span>
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-muchbetterai" data-tags="enhanced ai enemies npc flanking cover stealth squad fireteam netrunner grenades mbai">
+<span class="pt-mod-card-name">Much Better AI</span>
+<span class="pt-mod-card-tagline">Enemies that flank, coordinate, hunt you down and fight like their faction.</span>
 </button>
 
-<dialog class="pt-feature-modal" id="mod-enhancedai" markdown="1">
+<dialog class="pt-feature-modal" id="mod-muchbetterai" markdown="1">
 <div class="pt-feature-modal-inner" markdown="1">
 <button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">Enhanced AI & Combat</p>
+<p class="pt-mod-modal-title">Much Better AI</p>
 <div class="pt-mod-tabs" markdown="1">
 
 <section class="pt-mod-tab" data-label="Overview" markdown="1">
 <div class="pt-feature-modal-entry" markdown="1">
 <div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/balloon_fight.avif" alt="Enhanced enemy AI and combat overhaul">
+<img class="pt-feature-modal-img" data-src="assets/balloon_fight.avif" alt="Much Better AI enemy combat in action">
 </div>
 <div class="pt-feature-modal-text" markdown="1">
 
-A combat and enemy-behavior overhaul that stops NPCs from standing around
-waiting to be shot. Enemies flank, take cover, call in backup, and actually
-react to what V is doing, turning most firefights from a shooting gallery
-into something you need an actual plan for.
+No more gonks standing in the open trading shots. Much Better AI rebuilds
+how enemies aim, move, search and work together. Hide behind cover and
+they'll find a new angle. Duck out of sight and they'll come looking where
+they last saw or heard you.
+
+Squads flank, suppress and throw grenades with a purpose. Enemies use
+their own cyberware, netrunners buff their allies, and every faction
+fights in its own style. An Animals brawl plays nothing like an Arasaka
+firefight.
+
+- **Mod page:** [Much Better AI on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31402), by 0nlyQ
 
 <span class="pt-feature-caption">Placeholder preview, final capture coming soon.</span>
 
 </div>
 </div>
+</section>
+
+<section class="pt-mod-tab" data-label="What it adds" markdown="1">
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/31402) for the full breakdown.</span>
+
+### Marksmanship
+
+- Range and weapon matter. Pistols and shotguns fall off at distance, and precision weapons get better with time to aim.
+- How fast enemies aim, take their first shot and recover between bursts depends on weapon, distance, rank and faction.
+- Keep moving. Strafing, changing direction, dodging and driving all throw off their aim, and they're less accurate while moving themselves.
+- Only the part of V that's peeking out of cover can be hit. If the shot is blocked, they'll move rather than shoot the wall.
+- Smoke, blindness and Optical Camo hurt their accuracy. Enemies with a Sandevistan or Kerenzikov can shoot your grenades out of the air.
+
+### Footwork
+
+- Cover isn't a safe spot any more. Enemies look for an angle on you, and Tech weapons still shoot through it.
+- They chase you through doors, up and down floors, and out past the edge of their area.
+- Roofs and platforms aren't safe either, because enemies can jump and climb up to you.
+- Shotgunners push in close, while long-range fighters back off to keep their distance.
+- They strafe, dodge when you hold your aim on them, and spread out instead of piling into the same doorway.
+
+### Enemy abilities
+
+- **Melee fighters** block, parry, counter and break your guard. Brute-force gangs swing heavy, while trained fighters parry and counter.
+- **Sandevistan:** dodge, dash in for a shot, sprint to cover, or close in for a melee attack.
+- **Charge Jump:** melee enemies leap in to close the gap.
+- **Kerenzikov:** sidestep melee swings and gunfire.
+- **Berserk:** some heavy melee enemies get double damage for 30 seconds at half health, or when a squadmate dies.
+- **Optical Camo:** cloak on approach, or to reposition and reload.
+- **Tech weapons:** charge shots when you duck behind cover.
+- **Grapples:** tougher enemies break free sooner. Gorilla Arms let V hold weaker enemies indefinitely, and Body helps against stronger ones.
+
+### More enemies in melee
+
+More enemies can swing at once instead of taking turns. The Animals have no
+limit, Tyger Claws and Scavengers allow four, Maelstrom, Valentinos and
+Wraiths allow three, and everyone else two per squad. Any number can still
+close in on you.
+
+### Stealth
+
+- Guards investigate at **25%** detection and go on alert at **50%**. Once alerted, even a split-second glimpse sets them off.
+- Crouching and cover slow detection, and smoke and Optical Camo help hide you. Higher ranks can see further.
+- After losing you, guards check where they last saw you and spread out to search.
+- A body only gets found if a guard or camera actually sees it, which puts the whole camp on alert.
+- A suppressed shot that doesn't kill makes the camp take cover, and someone throws a recon grenade that can reveal you.
+- Cameras send a guard to check at 25% and raise the alarm at 50%. Destroy one near a netrunner on the same network and they'll notice it go offline.
+
+### Noise
+
+Running, jumping, landing, climbing, vaulting, dodging, opening doors,
+reloading, swapping weapons, dropping or dumping bodies, and breaking
+things all make noise. Quiet sounds send a guard to check, and loud ones
+put everyone nearby on alert. Suppressed shots carry less far.
+
+### Environment
+
+- Gunners shoot explosive hazards near you.
+- Netrunners can overload electronics with EMP, set off traps and blow up empty vehicles.
+- Hold a grenade too long and an enemy netrunner can hack it to blow up in your hand. You get a warning, so throw it fast.
+- **Optional, off by default:** netrunners take over cars to run V down.
+
+### Enemy rank and temperament
+
+Rank decides how good an enemy is: aim, tracking, fire rate, dodges, sight
+range and how fast they break free of grapples. It runs from **Trash**,
+**Weak**, **Normal**, **Rare**, **Officer** and **Elite** up to **Boss**
+and **MaxTac**.
+
+Temperament decides how they play:
+
+- **Cautious** and **Defensive** enemies keep their distance and stay in cover.
+- **Balanced** enemies hold the middle of their weapon's range.
+- **Aggressive** and **Reckless** enemies rush you and take risks.
+
+### Fireteam (squad tactics)
+
+| Role | What they do |
+|---|---|
+| **Flanker** | Works around your cover to hit you from a new angle. |
+| **Grenadier** | Punishes camping, reloading, healing and close pushes, and covers advancing allies. |
+| **Netrunner** | Hacks V to set up a teammate's play. A support icon shows who they're helping. |
+| **Suppressor** | Pins down a lane with automatic fire. Their reload is your chance to move. |
+| **Protector** | Guards a netrunner while they back away from threats. |
+
+**Support netrunners** can upload buffs to their allies instead of hacking
+you: faster Tech charging, better aim, stagger immunity, a short cloak, or
+a speed boost. Look for the cyan link.
+
+**Grenades** are chosen for the situation: frag to flush you out, incendiary
+to force you to move, flashbangs and smoke to cover a push, and more.
+Squads armed with SMGs and shotguns also carry smoke, and rifle and LMG
+squads carry cutting grenades.
+
+### Faction styles
+
+Every faction fights differently: how much they use cover, how far away
+they stay, how they flank, which grenades they throw and how their
+netrunners help.
+
+- **Corporations and military:** Militech and NUSA suppress and flank wide, Arasaka sticks to rifles and side angles, Barghest pushes with grenades, Kang Tao fights from long range, and NetWatch, MaxTac and Trauma Team guard their netrunners closely.
+- **Gangs:** the Animals charge in with shotguns and fists, Maelstrom pushes hard with EMP grenades, the Tyger Claws flank wide with pistols and SMGs, the Voodoo Boys protect their netrunners, 6th Street suppresses from range, and the Wraiths flank with rifles and shotguns.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Config" markdown="1">
+
+Everything lives in-game under **Mods → Much Better AI**. Each section of
+the mod can be switched off on its own, and most have extra sliders:
+
+- **Marksmanship:** enemy accuracy, aiming speed, burst timing, how much your movement throws off their aim, and grenade interception.
+- **Footwork:** repositioning, chasing you, strafing, dodging, faction movement styles, and how much they use cover.
+- **Enemy Abilities:** melee styles, grapple escapes, and Sandevistan, Charge Jump, Kerenzikov, Berserk, Optical Camo and Tech charge use, plus support netrunners.
+- **Aggression:** how many enemies can melee you at once.
+- **Stealth:** rank-based vision, detection speed, investigations, searching, camp alerts, body discovery, silent hits and cameras.
+- **Player Acoustics:** which sounds enemies can hear (footsteps, jumps, doors, reloads, bodies, gunfire) and how far each one carries.
+- **Environment:** hazard shots, netrunner device hacks, held-grenade hacks, car takeover (off by default) and how often they happen.
+- **Fireteam:** flankers, grenadiers, support netrunners, suppressors and protectors, how often they flank, and the gap between grenades.
+
+<span class="pt-feature-caption">Some options depend on others. Flankers, Suppressors and Protectors need Footwork, and support netrunners need Fireteam.</span>
+
 </section>
 
 </div>
