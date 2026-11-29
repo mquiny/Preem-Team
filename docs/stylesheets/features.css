@@ -322,6 +322,39 @@
   margin: 0 0 0.4em;
 }
 
+/* YouTube embeds, side by side (stacked on narrow screens). */
+.pt-mod-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.8rem;
+  margin: 0.4em 0 1.2em;
+}
+
+.pt-mod-videos iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 1px solid rgba(0, 246, 255, 0.35);
+  border-radius: 0.5rem;
+  background: #0a0a12;
+}
+
+/* The "#" permalink anchors are useless inside a popup. */
+.pt-mod-tab .headerlink {
+  display: none;
+}
+
+.pt-mod-tab h3 {
+  margin: 1.4em 0 0.5em;
+  color: var(--pt-neon-yellow);
+}
+
+.pt-mod-tab > .pt-feature-caption:first-child + h3,
+.pt-mod-tab > h3:first-child {
+  margin-top: 0.6em;
+}
+
 .pt-feature-caption {
   display: block;
   margin-top: 0.6em;

@@ -13,13 +13,13 @@
    navigation), so the click/input handlers only need registering once;
    per-page setup (group counts) re-runs on every page swap via document$.
 
-   Images inside a popup carry data-src rather than src, and only get
-   their real src the first time their tab is actually shown -- the AVIF
+   Images (and YouTube iframes) inside a popup carry data-src rather than
+   src, and only get their real src the first time their tab is shown -- the AVIF
    clips are heavy and loading them all up front ground mobile to a halt.
    ========================================================================== */
 (function () {
   function loadImages(scope) {
-    scope.querySelectorAll("img[data-src]").forEach(function (img) {
+    scope.querySelectorAll("img[data-src], iframe[data-src]").forEach(function (img) {
       img.src = img.getAttribute("data-src");
       img.removeAttribute("data-src");
     });
@@ -174,6 +174,17 @@
       e.target.close();
     }
   });
+
+  // Closing a popup (X, backdrop or Esc) stops any playing video by
+  // reloading its iframe. `close` doesn't bubble, hence the capture phase.
+  document.addEventListener("close", function (e) {
+    if (!e.target.classList || !e.target.classList.contains("pt-feature-modal")) return;
+    e.target.querySelectorAll("iframe[src]").forEach(function (frame) {
+      var src = frame.src;
+      frame.src = "about:blank";
+      frame.src = src;
+    });
+  }, true);
 
   if (typeof window.document$ !== "undefined" && window.document$.subscribe) {
     window.document$.subscribe(initPage);

@@ -50,7 +50,7 @@ you boot in.
 <summary><span class="pt-mod-group-icon">🛡️</span><span class="pt-mod-group-name">Survival & Immersion</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-darkfuture" data-tags="survival hunger thirst fatigue addiction needs">
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-darkfuture" data-tags="survival hunger thirst fatigue addiction needs nerve injury fast travel drink anywhere smoking cigarettes alcohol">
 <span class="pt-mod-card-name">Dark Future</span>
 <span class="pt-mod-card-tagline">Hunger, thirst, fatigue and real survival stakes.</span>
 </button>
@@ -69,95 +69,158 @@ you boot in.
 <div class="pt-feature-modal-text" markdown="1">
 
 Night City stops being a theme park and starts being a place you have to
-survive. Hunger, thirst, fatigue, and addiction all become real pressures on
-V, environmental hazards actually matter, and healing items get scarce
-enough that a firefight has actual stakes again. Everything is
-tunable, dial it up for a proper survival run, or just enough to make combat
-feel dangerous. [Dark Future on Nexus](https://www.nexusmods.com/cyberpunk2077/mods/16300)
+survive. Dark Future is a full urban survival overhaul: V has to keep their
+head straight, stay fed, watered and rested, and keep coming home to one of
+their apartments to recover.
+
+It's built to feel like part of the base game, and it scales both ways.
+Survival fans can crank it up, and anyone who just wants a bit more
+immersion can dial it back. Almost every system can be tuned or switched
+off in Mod Settings.
 
 </div>
 </div>
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/N-9NoC5yjKY" title="Dark Future 2.0 Trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe data-src="https://www.youtube-nocookie.com/embed/gAnK3IIIdgc" title="Dark Future overview by JuiceHead" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+There's a lot going on: Nerve, Basic Needs, Injury, Addiction and a
+rebalance of almost every consumable. You don't need to learn it all up
+front. In-game tutorials pop up as each system becomes relevant, so you can
+pick it up as you play.
+
+- **Official wiki** (full documentation): [wiki.darkfuture2077.com](https://wiki.darkfuture2077.com)
+- **Mod page:** [Dark Future on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/16300)
+- **Source code:** [DarkFortuneTeller/DarkFuture on GitHub](https://github.com/DarkFortuneTeller/DarkFuture)
+
+<span class="pt-feature-caption">Heads up: Dark Future deals with themes of addiction and anxiety. Those systems can be disabled in Mod Settings.</span>
+
 </section>
 
 <section class="pt-mod-tab" data-label="What it adds" markdown="1">
 
-- **Basic needs:** hunger, thirst and fatigue that V has to keep on top of.
-- **Addiction:** lean on stims, booze or smokes too hard and it'll come back to bite you.
-- **Environmental hazards** that actually affect V.
-- **Scarcer healing**, so every firefight has real stakes.
-- **Drink Anywhere** and **Smoking**, see their own cards in this category.
+<span class="pt-feature-caption">A condensed summary by the Preem Team. For every number and detail, see the [Dark Future wiki](https://wiki.darkfuture2077.com) and the [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/16300).</span>
 
-For the full breakdown of every system, need and debuff, check the
-[official Dark Future wiki](https://wiki.darkfuture2077.com/).
+### Nerve
+
+Nerve is the core mechanic, a measure of how composed V is.
+
+- **Low Nerve:** heavy breathing, shaky aim, and slower Stamina recovery.
+- **Very low Nerve:** V is too nauseous to eat or drink and too wound up to sleep.
+- **Zero Nerve:** a fatal heart attack. It's the only need that can kill you, and death can be turned off.
+- **Drains fast** in combat and while being traced by quickhacks, and slowly whenever your other needs aren't met.
+- **Restored by** relaxing (showering, sleeping, dancing, time with a romantic partner and more), or by alcohol, cigarettes and narcotics, all of which are addictive.
+
+With Fast Travel off and vehicle summoning limited, there's a constant
+choice between heading home to recover and pushing your luck out in the city.
+
+### Basic Needs
+
+Four meters sit under the Health and Stamina bars and hide themselves when
+everything's fine. Each runs from 100 down, with harsher penalties at 85,
+75, 50 and 25. Spoken lines and visual cues tell you when something changes,
+and everything pauses during important scenes.
+
+| Need | Drains from | Restored by | When low | Penalties (85 / 75 / 50 / 25) |
+|---|---|---|---|---|
+| **Nerve** | Combat, being traced, unmet needs | Relaxing, certain substances | Worse aim, eating, drinking, sleeping and Stamina recovery | On Edge, Anxious, Distressed, Desperate |
+| **Hydration** | Time | Non-alcoholic drinks | Lower Stamina regen, sprinting and jumping cost Stamina | Slightly Thirsty, Thirsty, Parched, Dehydrated |
+| **Nutrition** | Time | Food | Lower max Health and regen, slower melee swings | Slightly Hungry, Hungry, Famished, Starving |
+| **Energy** | Time | Sleep (or briefly caffeine and narcotics) | Lower max Stamina, RAM recovery and reload speed | Drained, Tired, Fatigued, Exhausted |
+
+Meter colour, size, position and behaviour are all configurable.
+
+### Hideouts and world interactions
+
+- The healthiest way to recover is back at one of V's hideouts. Consumables can only top up Energy a limited number of times a day, so you'll need to sleep eventually, and only V's own beds work.
+- Interactions out in the world count too, like dancing in a club to restore Nerve.
+- Interactions that involve consuming something give the same effects as the matching item. V's coffee machine works like a coffee, and drinking at a bar or smoking at home counts toward addiction.
+
+### Checking your status
+
+Hold the Weapon Wheel button (**Alt** / **Y** / **Triangle** by default) to
+see your needs meters and every active status effect. The meters also show
+in the Inventory and Skip Time screens. Experienced players can turn on
+*Hide Persistent Status Icons* for a cleaner HUD.
+
+### Addiction
+
+Everything that restores Nerve is addictive. Occasional use is fine, since
+built-up addiction fades over time, but a message tells you when you've
+crossed the line.
+
+- **Alcohol:** moderate Nerve, lower Mitigation Strength and reload speed. Stacking it grants *Numbed* (bonus Armor). Hard to get hooked on.
+- **Nicotine:** lots of Nerve, but lower max Stamina, and sprinting and jumping cost Stamina. Fairly easy to get hooked on. Old junk cigarette packs are now usable, and Vargas Black Label is finally buyable.
+- **Narcotics:** big Energy and Nerve boosts and strong combat buffs, at the cost of max Health. Very easy to get hooked on. Mr. Whitey is now a narcotic, and the new *Glitter* slows time.
+
+Once addicted, **Withdrawal** caps how much Nerve you can recover, shown as
+a shaded section of the Nerve meter. Using again clears the withdrawal but
+makes the addiction worse and resets your progress. Severity goes
+*Early-Stage → Advanced → Severe → Dependency*. Time is the only cure: ride
+out the withdrawals and the final *Cessation* stage, with **Addiquit** from
+Medpoint vendors to take the edge off.
+
+### Injury
+
+Taking damage eventually gives V stacks of **Injury**, which weaken healing
+items and Health regen. Health Boosters are now **Trauma Kits**, which also
+clear a stack. Injury can be tuned or disabled.
+
+### Consumables
+
+- Consumables weigh more, and by default they can't be stored in V's stash, so use it or lose it.
+- Items usable mid-fight are labelled **Combat Consumable**.
+- **New items:** Addiquit (ignore withdrawal, costs Energy), Emergency Cardioregulator (an emergency Nerve boost in combat), Endotrisine (less Nerve lost in combat), Glitter, and new cigarette brands.
+- **Food and drink** restore Nutrition and Hydration. Cheap vending-machine stuff costs a little Nerve, while quality vendor food grants the Nourishment and Hydrated bonuses. Caffeine gives temporary Energy.
+- Boosters have been rebalanced to fit the new systems.
+
+### Cyberware
+
+Two new cyberware are sold at most Ripperdocs from level 17, starting at
+Tier 3 and upgradable to Tier 5++:
+
+- **Syn-Lungs:** cut from the base game, now back.
+- **Endorphin Regulator:** a new implant.
+
+**Second Heart** has also been updated to help protect you from a Nerve
+heart attack.
+
+### Getting around
+
+- **Fast Travel** at DataTerms and metro gates is off by default. Map markers stay so you can still find your bearings. You can turn it back on, or keep using your own fast travel mod.
+- **Vehicle summoning** now uses *Summon Credits* that recharge over time, a bit like healing item charges, so you'll be riding the metro and stealing cars more often.
+- **Sleeping in vehicles:** hold **X** (keyboard) or **D-Pad Right** in a parked, enclosed vehicle that's off the road. It's less restful than a bed, and gangs might ambush you.
+
+### Crafting, perks and other changes
+
+- Crafting only works near one of V's stashes, so the menu option and hotkey are removed elsewhere.
+- Several perks have been tweaked or reworded to fit the new systems.
+- Lower carry capacity and adjusted Stamina recovery time (both configurable).
+- **Smoking** effects (visual and sound) that don't lock up movement, so V can light up whenever they like.
+- **Drinking** at bars and in certain hideouts, with the same effects as drinking from your inventory.
+- Plenty of base-game bug fixes, all listed on the [wiki](https://wiki.darkfuture2077.com).
 
 </section>
 
 <section class="pt-mod-tab" data-label="Config" markdown="1">
 
-Every Dark Future system can be tuned or switched off individually from the
-in-game **Mod Settings** menu, so you can make it as brutal or as relaxed as
-you like.
+Almost everything in Dark Future can be tuned or switched off from the
+in-game **Mod Settings** menu. Some of the bigger switches:
 
-</section>
+- **Nerve:** how fast it drains, and whether hitting 0 kills you.
+- **Needs HUD:** meter colour, size, position and behaviour, plus *Hide Persistent Status Icons*.
+- **Addiction and Injury:** tune or disable each one.
+- **Disable Fast Travel:** on by default. Turn it off if you use another fast travel mod.
+- **Stash:** whether consumables can be stored.
+- **Limit Crafting to Stash:** on by default.
+- **Sleeping in vehicles:** turn it and gang ambushes on or off.
+- **Carry capacity** and **Stamina recovery time**.
 
-</div>
-</div>
-</dialog>
+The full list of settings is on the
+[Dark Future wiki](https://wiki.darkfuture2077.com).
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-drinkanywhere" data-tags="dark future drink alcohol water">
-<span class="pt-mod-card-name">Drink Anywhere</span>
-<span class="pt-mod-card-tagline">Drink to your heart's content, anytime, anywhere.</span>
-</button>
-
-<dialog class="pt-feature-modal" id="mod-drinkanywhere" markdown="1">
-<div class="pt-feature-modal-inner" markdown="1">
-<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">Drink Anywhere</p>
-<div class="pt-mod-tabs" markdown="1">
-
-<section class="pt-mod-tab" data-label="Overview" markdown="1">
-<div class="pt-feature-modal-entry" markdown="1">
-<div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/survival_drinkanywhere.avif" alt="Drink Anywhere mod in action">
-</div>
-<div class="pt-feature-modal-text" markdown="1">
-
-Drink to your hearts content. Anytime, anywhere.
-
-<span class="pt-feature-caption">Feature of the [Dark Future](https://www.nexusmods.com/cyberpunk2077/mods/16300) mod.</span>
-
-</div>
-</div>
-</section>
-
-</div>
-</div>
-</dialog>
-
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-smoking" data-tags="dark future smoke cigarettes johnny">
-<span class="pt-mod-card-name">Smoking</span>
-<span class="pt-mod-card-tagline">Unleash your inner Johnny.</span>
-</button>
-
-<dialog class="pt-feature-modal" id="mod-smoking" markdown="1">
-<div class="pt-feature-modal-inner" markdown="1">
-<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">Smoking</p>
-<div class="pt-mod-tabs" markdown="1">
-
-<section class="pt-mod-tab" data-label="Overview" markdown="1">
-<div class="pt-feature-modal-entry" markdown="1">
-<div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/survival_smoking.avif" alt="Smoking mod in action">
-</div>
-<div class="pt-feature-modal-text" markdown="1">
-
-Feel like unleashing your inner Johnny, and smoking your heart out. Well now you can.
-
-<span class="pt-feature-caption">Feature of the [Dark Future](https://www.nexusmods.com/cyberpunk2077/mods/16300) mod.</span>
-
-</div>
-</div>
 </section>
 
 </div>
