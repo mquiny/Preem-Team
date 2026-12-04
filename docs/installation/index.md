@@ -45,6 +45,12 @@ Use this as your master checklist. Each item is explained in detail below.
 !!! warning "No Prior Modding"
     - This guide assumes you have **NEVER** used a previous collection, or installed any mods through Vortex, or manually adding the zip files to your game directories
 	- If this is not the case, then please perform a [Clean Install](../guides/clean_install.md) before attempting installation. This will help ensure no previous modding attempt interfere with this collection install
+
+!!! info "Do I need to start a new save file?"
+    - Typically no. However this can depend on if you have used a collection/mods prior to installing Preem Edition. And the contents of the mods you installed. So if you installed a collection and it had a mod such as "New Game Plus - Native", which adds a hard-requirement to your save file. Then you would either have to make sure that mod is always enabled, or start a new save file
+	- Preem Edition is built to avoid mods that "soft-lock/hard-lock" your save file to depend on it. So the long and short is, no, you do not need to start a new save
+	- If you are experiencing issues with your previous save when moving to Preem Edition, it could be because of a mod you've had previously. So you will have to go back and enable mods you've had previously to see if your save file loads.
+	
 	
 ## Step-by-step installation
 
