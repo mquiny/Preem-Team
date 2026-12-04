@@ -29,6 +29,10 @@ the guide for you, no need to reinstall from scratch every time.
     and 3, those are just there to help you identify and highlight your
     personal mods before the update.
 
+!!! info "Do I need to start a new save file after updating?"
+    - No, if you are updating Preem Edition, and your save file worked on a previous revision, then no new save file is needed.
+    - If however you manually installed a mod such as "New Game Plus - Native", certain weather mods, or mods such as "New Lifepath - Fresh Start", this might cause errors when trying to load your save if the mod in question isn't enabled. So either enable that mod on top of the collection again. Otherwise yes a new save file will be required.
+
 !!! tip "Credit"
     This guide was written by **mquiny**, thank you for putting it together!
     
