@@ -147,9 +147,11 @@ through your game launcher:
     Double check you're inside your **Cyberpunk 2077 install folder** before
     deleting anything.
 
-In the game's root folder, delete **every folder except `archive`**. This
-includes any leftover mod folders such as `bin`, `engine`, `r6`, `red4ext`,
-`tools` and `V2077`, along with anything else you see in there.
+In the game's root folder, delete **every folder except `archive`, `engine`
+and `licenses`** (some of these folders you may or may not have). This
+includes any leftover mod folders such as `AMM` (there can be multiple
+folders for Appearance Mod Menu), `bin`, `r6`, `red4ext`, `tools` and
+`V2077`, along with anything else you see in there.
 
 Then open `archive` → `pc` and delete everything **except**:
 
@@ -160,11 +162,12 @@ These two folders hold around 90% of the game's data and are never modified
 by mods, so there's no need to redownload them. Everything else, including
 `archive/pc/mod`, goes.
 
-- [ ] Every folder in the root deleted except `archive`
+- [ ] Every folder in the root deleted except `archive`, `engine` and `licenses`
 - [ ] Everything in `archive/pc` deleted except `content` and `ep1`
 
 ??? example "📷 Show me"
-    The game's root folder, delete everything except `archive`:
+    The game's root folder, delete every folder except `archive`, `engine`
+    and `licenses` (keep `engine`, even though it's highlighted here):
 
     ![Folders to delete in the game's root folder](../installation/assets/nuclear_clear1.png){ width="500" }
 
