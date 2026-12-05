@@ -1,0 +1,233 @@
+# Arasaka Daisho Smart Grenade — private first playable candidate.
+# CET fallback: Game.AddToInventory("Items.Daisho", 1)
+Items.Daisho:
+  $base: Items.GrenadeFragLegendary
+  # Vanilla player anim-wrapper selector; retain every frag damage/delivery input.
+  friendlyName: arasaka_daisho
+  quality: Quality.Random
+  CraftingData: Items.UncommonGrenadeCraftingData
+  displayName: LocKey#arasaka_daisho_name
+  iconPath: arasaka_daisho_icon
+  localizedDescription: LocKey#arasaka_daisho_description
+  deliveryMethod: GrenadeDeliveryMethod.ArasakaDaisho
+  appearanceResourceName: arasaka_daisho_daisho_app
+  visualTags: [Daisho]
+  # Complete private chassis; native hand/throw rig and item blueprint composition.
+  slotPartListPreset:
+    - Items.DaishoCore
+    - Items.DaishoDelivery
+  OnEquip: [Items.DaishoIconicPackage]
+  OnLooted: []
+  shootCollisionEnableDelay: -1.0
+  attackRadius: 25.0
+  tags:
+    - !append-once ArasakaDaisho
+  statModifiers:
+    - !append-once Quality.IconicItem
+
+Items.DaishoIconicPackage:
+  $type: GameplayLogicPackage
+  UIData: Items.DaishoIconicUI
+
+Items.DaishoIconicUI:
+  $type: GameplayLogicPackageUIData
+  localizedDescription: LocKey#arasaka_daisho_gameplay
+
+Items.DaishoCore:
+  $type: SlotItemPartPreset
+  slot: AttachmentSlots.GrenadeCore
+  itemPartPreset: Items.DaishoCorePart
+
+Items.DaishoDelivery:
+  $type: SlotItemPartPreset
+  slot: AttachmentSlots.GrenadeDelivery
+  itemPartPreset: Items.DaishoDeliveryPart
+
+GrenadeDeliveryMethod.ArasakaDaisho:
+  # Concrete regular delivery supplies the native throw arc. Our script hovers it.
+  $base: Items.Preset_Grenade_Frag_Default_inline0
+  type: GrenadeDeliveryMethodTypes.Regular
+  trackingRadius: 0.0
+  initialVelocity: 19.0
+  initialQuickThrowVelocity: 16.0
+  accelerationZ: -10.5
+
+Attacks.ArasakaDaishoDart:
+  $base: Attacks.SmartBulletHigh
+  projectileTemplateName: arasaka_daisho_dart
+  # Native projectileHit reads the real collision and feeds the damage pipeline.
+  userDataPath: Attacks.ArasakaDaishoDart
+  range: 60.0
+  velocity: 0.0
+  hitFlags: []
+  staminaCost: []
+  # Projectile identity only. Damage uses the source grenade default attack.
+  statModifiers: []
+
+Items.Daisho.hoverDelay:
+  $type: Float
+  $value: 0.65
+
+Items.Daisho.scanFx:
+  $type: Bool
+  $value: true
+
+Items.Daisho.scanWindow:
+  $type: Float
+  $value: 1.75
+
+Items.Daisho.hoverLoopEvent:
+  $type: CName
+  $value: dev_drone_octant_default_engines_loop
+
+Items.Daisho.lockInterval:
+  $type: Float
+  $value: 0.20
+
+Items.Daisho.scanRange:
+  $type: Float
+  $value: 25.0
+
+Items.Daisho.rocketInterval:
+  $type: Float
+  $value: 0.16
+
+Interactions.DaishoCollectBlueprint:
+  $base: Interactions.CollectDropPointRewards
+  name: DaishoCollectBlueprint
+  caption: LocKey#arasaka_daisho_collect
+
+Items.DaishoCraftingResult:
+  $type: CraftingResult
+  item: Items.Daisho
+  amount: 1
+
+Items.DaishoRecipeCommon:
+  $base: Items.RecipeGrenadeFragHoming
+  displayName: LocKey#arasaka_daisho_name
+  iconPath: arasaka_daisho_blueprint
+  localizedDescription: LocKey#arasaka_daisho_blueprint
+  quality: Quality.Common
+  craftingResult: Items.DaishoCraftingResult
+  tags:
+    - !append-once ArasakaDaishoRecipe
+  statModifiers:
+    - !append-once Quality.IconicItem
+
+Items.DaishoRecipeUncommon:
+  $base: Items.RecipeGrenadeFragHoming
+  displayName: LocKey#arasaka_daisho_name
+  iconPath: arasaka_daisho_blueprint
+  localizedDescription: LocKey#arasaka_daisho_blueprint
+  quality: Quality.Uncommon
+  craftingResult: Items.DaishoCraftingResult
+  tags:
+    - !append-once ArasakaDaishoRecipe
+  statModifiers:
+    - !append-once Quality.IconicItem
+
+Items.DaishoRecipeRare:
+  $base: Items.RecipeGrenadeFragHoming
+  displayName: LocKey#arasaka_daisho_name
+  iconPath: arasaka_daisho_blueprint
+  localizedDescription: LocKey#arasaka_daisho_blueprint
+  quality: Quality.Rare
+  craftingResult: Items.DaishoCraftingResult
+  tags:
+    - !append-once ArasakaDaishoRecipe
+  statModifiers:
+    - !append-once Quality.IconicItem
+
+Items.DaishoRecipeEpic:
+  $base: Items.RecipeGrenadeFragHoming
+  displayName: LocKey#arasaka_daisho_name
+  iconPath: arasaka_daisho_blueprint
+  localizedDescription: LocKey#arasaka_daisho_blueprint
+  quality: Quality.Epic
+  craftingResult: Items.DaishoCraftingResult
+  tags:
+    - !append-once ArasakaDaishoRecipe
+  statModifiers:
+    - !append-once Quality.IconicItem
+
+Items.DaishoRecipeLegendary:
+  $base: Items.RecipeGrenadeFragHoming
+  displayName: LocKey#arasaka_daisho_name
+  iconPath: arasaka_daisho_blueprint
+  localizedDescription: LocKey#arasaka_daisho_blueprint
+  quality: Quality.Legendary
+  craftingResult: Items.DaishoCraftingResult
+  tags:
+    - !append-once ArasakaDaishoRecipe
+  statModifiers:
+    - !append-once Quality.IconicItem
+
+Items.DaishoCorePart:
+  $base: Items.w_frag_core
+  appearanceResourceName: arasaka_daisho_core_app
+  entityName: arasaka_daisho_core_entity
+  appearanceName: daisho
+  visualTags: [Daisho]
+
+Items.DaishoDeliveryPart:
+  $base: Items.w_homing_delivery
+  appearanceResourceName: arasaka_daisho_delivery_app
+  entityName: arasaka_daisho_delivery_entity
+  appearanceName: daisho
+  visualTags: [Daisho]
+
+UIIcon.arasaka_daisho_icon:
+  $type: UIIcon
+  atlasResourcePath: arasaka_daisho\ui\daisho_inventory.inkatlas
+  atlasPartName: daisho_inventory
+
+UIIcon.arasaka_daisho_hud:
+  $type: UIIcon
+  atlasResourcePath: arasaka_daisho\ui\daisho_inventory.inkatlas
+  atlasPartName: daisho_hud
+
+UIIcon.arasaka_daisho_blueprint:
+  $type: UIIcon
+  atlasResourcePath: arasaka_daisho\ui\daisho_inventory.inkatlas
+  atlasPartName: daisho_blueprint
+
+Items.Daisho.dartDirectScale:
+  $type: Float
+  $value: 0.37
+
+Items.Daisho.dartSplashScale:
+  $type: Float
+  $value: 0.125
+
+# 0 HMG, 1 vanilla explosive smart bullet (default), 2 Smasher, 3 Panzer, 4 frag.
+Items.Daisho.dartImpactFx:
+  $type: Int32
+  $value: 1
+
+# 0 vanilla, 1 small (default/fallback), 2 medium, 3 none. Read once per throw.
+Items.Daisho.thrustFx:
+  $type: Int32
+  $value: 1
+
+# 0: r3 subtle, 1: native-strength scan lasers; both omit the bottom flare.
+Items.Daisho.scanLaserFx:
+  $type: Int32
+  $value: 1
+
+# First collision/proximity floor landing may start the kinematic hover lift early.
+Items.Daisho.floorRiseDelay:
+  $type: Float
+  $value: 0.05
+
+# Cached per throw; height above floor, ease-out lift duration, and post-volley hold.
+Items.Daisho.hoverHeight:
+  $type: Float
+  $value: 2.5
+
+Items.Daisho.riseTime:
+  $type: Float
+  $value: 0.8
+
+Items.Daisho.postVolleyHover:
+  $type: Float
+  $value: 1.5

@@ -40,10 +40,40 @@ JSON_FILE_LABELS = {
     "bin/x64/plugins/cyber_engine_tweaks/mods/EnhancedVehicleCollisionFX/config.json": "EnhancedVehicleCollisionFX",
     "bin/x64/plugins/cyber_engine_tweaks/mods/ImmersiveVDialogueExpanded/settings.json": "ImmersiveVDialogueExpanded",
     "bin/x64/plugins/cyber_engine_tweaks/mods/SimpleXPMultiplier/settings.json": "SimpleXPMultiplier",
+    "bin/x64/plugins/cyber_engine_tweaks/mods/Christmas_with_the_Aldecaldos/config.json": "Christmas_with_the_Aldecaldos",
+    "bin/x64/plugins/cyber_engine_tweaks/mods/CourierJobSettings/settings.json": "CourierJobSettings",
+    "bin/x64/plugins/cyber_engine_tweaks/mods/MuchBetterAI/settings.json": "MuchBetterAI",
+    "bin/x64/plugins/cyber_engine_tweaks/mods/MuchBetterAmmo/settings.json": "MuchBetterAmmo",
+    "bin/x64/plugins/cyber_engine_tweaks/mods/NO_ImpalaAuto_ClimbableTower_Variants/config.json": "NO_ImpalaAuto_ClimbableTower_Variants",
+    "r6/storages/RedscriptConfigFramework/DigitalVixenCore.json": "DigitalVixenCore",
+    "r6/storages/RedscriptConfigFramework/DigitalVixenCoreSettings.json": "DigitalVixenCoreSettings",
+    "r6/storages/RedscriptConfigFramework/FlashbackFixer.json": "FlashbackFixer",
+    "r6/storages/RedscriptConfigFramework/MinimapWidgets.json": "Minimap Widgets",
+    "r6/storages/RedscriptConfigFramework/TrueFlashlight.json": "TrueFlashlight",
+    "r6/storages/RedscriptConfigFramework/TrueNightVision.json": "TrueNightVision",
 }
+
+# Mods whose settings moved to a different file between releases, so the
+# move isn't reported as the mod being removed and re-added.
+# label -> (old relative path, new relative path, new keys comparable?)
+MOVED_FILES = {
+    "FlashbackFixer": ("bin/x64/plugins/cyber_engine_tweaks/mods/FlashbackFixer/config.json",
+                       "r6/storages/RedscriptConfigFramework/FlashbackFixer.json", True),
+    "Minimap Widgets": ("bin/x64/plugins/cyber_engine_tweaks/mods/Minimap Widgets/minimapwidgetsconfig.json",
+                        "r6/storages/RedscriptConfigFramework/MinimapWidgets.json", False),
+}
+
+# user.ini sections deliberately left out of one release's entry until
+# the change has been confirmed in game. version -> section names.
+HELD_SECTIONS = {
+    "1.24": {"NightCityTrafficOverhaul.Settings.NCTOSettings"},
+}
+
 INI_RELATIVE_PATH = "red4ext/plugins/mod_settings/user.ini"
 YAML_FILE_LABELS = {
     "r6/tweaks/SeijaxCyberware/Megingjord.yaml": "SeijaxCyberware (Megingjord)",
+    "r6/tweaks/ArasakaDaisho.yaml": "ArasakaDaisho",
+    "r6/tweaks/Whisperer/Items.Whisperer.yaml": "Whisperer",
 }
 
 # Known noise: fields that change on their own between exports without
@@ -156,7 +186,23 @@ def diff_versions(old_dir, new_dir):
     mod_changes = {}  # mod label -> list of {path, before, after}
     mods_added, mods_removed = [], []
 
+    moved_paths = set()
+    for label, (old_rel, new_rel, comparable) in MOVED_FILES.items():
+        old_path, new_path = old_dir / old_rel, new_dir / new_rel
+        if not (old_path.exists() and new_path.exists()):
+            continue
+        moved_paths.update((old_rel, new_rel))
+        if comparable:
+            changes = diff_dict(load_json_safe(old_path) or {}, load_json_safe(new_path) or {})
+        else:
+            changes = [{"path": "(settings file)", "before": Path(old_rel).name,
+                        "after": "Redscript Config Framework"}]
+        if changes:
+            mod_changes.setdefault(label, []).extend(changes)
+
     for rel_path, label in JSON_FILE_LABELS.items():
+        if rel_path in moved_paths:
+            continue
         old_path, new_path = old_dir / rel_path, new_dir / rel_path
         old_exists, new_exists = old_path.exists(), new_path.exists()
 
@@ -189,6 +235,9 @@ def diff_versions(old_dir, new_dir):
 
     old_ini = parse_ini(old_dir / INI_RELATIVE_PATH)
     new_ini = parse_ini(new_dir / INI_RELATIVE_PATH)
+    for section in HELD_SECTIONS.get(new_dir.name.lstrip("v"), ()):
+        old_ini.pop(section, None)
+        new_ini.pop(section, None)
     ini_changes, sections_added, sections_removed = diff_ini(old_ini, new_ini)
 
     mods_added.extend(sections_added)

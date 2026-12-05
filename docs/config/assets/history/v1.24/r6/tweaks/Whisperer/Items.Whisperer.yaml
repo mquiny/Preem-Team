@@ -1,0 +1,214 @@
+Items.m1klos_Whisperer:
+    $base: Items.Preset_Testera_Default
+    appearanceResourceName: whisperer_app
+    audioName: wea_set_grad_panam
+    displayName: LocKey("whisperer_name")
+    gameplayDescription: LocKey("whisperer_gameplay_description")
+    localizedDescription: LocKey("whisperer_description")
+    blueprint: Items.Whisperer_Blueprint
+    fxPackage: WeaponFxPackage.PowerLargeCaliber
+    icon:
+        atlasResourcePath: whisperer\icons\whisperer_weapon.inkatlas
+        atlasPartName: whisperer_part
+    ikOffset: {x: 0, y: 0, z: 0}
+    buyPrice:
+    -   Price.m1klos_Whisperer
+    -   Price.BuyPrice_StreetCred_Discount
+    sellPrice:
+    -   Price.m1klos_Whisperer
+    -   Price.WeaponSellMultiplier
+    quality: Quality.Common
+    tags:
+    -   !append-once IconicWeapon
+    -   !append Silenced
+    statModifiers:
+    -   !append-once Quality.IconicItem
+    statModifierGroups:
+    -   !append-once Items.IconicQualityRandomization
+    -   !remove Items.Base_Shotgun_Sway_Stats
+    -   !append Items.Base_Smart_Shotgun_No_Sway_Stats
+    -   !remove Items.Base_Testera_Technical_Stats
+    -   !append Items.Base_Whisperer_Technical_Stats
+    slotPartList:
+    -   Items.Base_Testera_inline1
+    -   $base: Items.Base_Testera_inline3
+        itemPartList:
+        -   $type: ItemPartListElement
+            item: Items.m1klos_Whisperer__base
+    -   Items.Base_Testera_inline5
+    -   Items.Base_Testera_inline7
+    -   Items.RiflePossibleScopesList
+    slotPartListPreset:
+    -   Items.Preset_Testera_Default_inline0
+    -   $base: Items.Preset_Testera_Default_inline1
+        itemPartPreset: Items.m1klos_Whisperer__base
+    -   Items.Preset_Testera_Default_inline2
+    -   Items.Preset_Testera_Default_inline3
+    -   Items.Preset_Testera_Default_inline4
+    -   Items.Preset_Testera_Default_inline5
+    -   Items.Whisperer_Muzzle
+    -   Items.Whisperer_Scope
+    -   $type: SlotItemPartPreset
+        itemPartPreset: Items.Whisperer_Mod
+        slot: AttachmentSlots.IconicWeaponModLegendary
+Items.Base_Whisperer_Technical_Stats:
+    $base: Items.Base_Testera_Technical_Stats
+    statModifiers:
+    -   Items.Base_Testera_Technical_Stats_inline0
+    -   Items.Base_Testera_Technical_Stats_inline1
+    -   Items.Base_Testera_Technical_Stats_inline2
+    -   $type: gamedataConstantStatModifier_Record
+        value: 0.75
+        modifierType: Multiplier
+        statType: BaseStats.DamagePerHit
+    -   $type: gamedataConstantStatModifier_Record
+        value: 1
+        modifierType: Additive
+        statType: BaseStats.ProjectilesPerShotBase
+    -   BaseStats.ProjectilesPerShotCombinedModifier
+Items.m1klos_Whisperer__base:
+  $base: Items.w_shotgun_dual__rostovic_testera__base1
+  appearanceResourceName: whisperer_base
+Price.m1klos_Whisperer:
+    $type: gamedataConstantStatModifier_Record
+    value: 180000
+    modifierType: Additive
+    statType: BaseStats.Price
+Vendors.wat_lch_gunsmith_01:
+    itemStock:
+    -   !append
+        item: Items.m1klos_Whisperer
+        quantity:
+        -   !append Vendors.Always_Present
+Items.Whisperer_Mod_Ability:
+    $base: Items.IconicWeaponModAbilityBase
+    effectors:
+    -   Effectors.Whisperer_Buffs
+    UIData:
+        $type: GameplayLogicPackageUIData
+        localizedDescription: LocKey("whisperer_flavour_text")
+Items.Whisperer_Mod:
+    $base: Items.IconicWeaponModBase
+    OnAttach:
+    -    Items.Whisperer_Mod_Ability
+    statModifiers:
+    -   $type: gamedataConstantStatModifier_Record
+        statType: BaseStats.HeadshotDamageMultiplier
+        modifierType: Additive
+        value: 0.65 #150% headshot damage
+    -   $type: gamedataConstantStatModifier_Record
+        statType: BaseStats.EffectiveRange
+        modifierType: Multiplier
+        value: 2
+    -   $type: gamedataConstantStatModifier_Record
+        statType: BaseStats.MaximumRange
+        modifierType: Multiplier
+        value: 4
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadDefaultX
+        modifierType: Multiplier
+        value: 0
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadDefaultY
+        modifierType: Multiplier
+        value: 0
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadMaxX
+        modifierType: Multiplier
+        value: 0
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadMaxY
+        modifierType: Multiplier
+        value: 0
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadAdsDefaultX
+        modifierType: Multiplier
+        value: 0
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadAdsDefaultY
+        modifierType: Multiplier
+        value: 0
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadAdsMaxX
+        modifierType: Multiplier
+        value: 0
+    -   $type: ConstantStatModifier
+        statType: BaseStats.SpreadAdsMaxY
+        modifierType: Multiplier
+        value: 0
+    -   $type: gamedataConstantStatModifier_Record
+        modifierType: Multiplier
+        statType: BaseStats.EmptyReloadTime # reload time when magazine is empty
+        value: 0.7
+Items.Whisperer_Muzzle:
+    $type: gamedataSlotItemPartPreset_Record
+    itemPartPreset: Items.Whisperer_Hidden_Muzzle
+    slot: AttachmentSlots.PowerModule
+    itemPartList: []
+Items.Whisperer_Scope:
+    $type: gamedataSlotItemPartPreset_Record
+    itemPartPreset: Items.Whisperer_Hidden_Scope
+    slot: AttachmentSlots.Scope
+    itemPartList: []
+Effectors.Whisperer_Buffs:
+    $type: ApplyStatusEffectEffector
+    applicationTarget: Player
+    count: 1
+    instigator: Player
+    statusEffect: BaseStatusEffect.Whisperer_Buffs
+    effectorClassName: ApplyStatusEffectEffector
+    prereqRecord: Prereqs.AlwaysTruePrereq
+    removeWithEffector: True
+BaseStatusEffect.Whisperer_Buffs:
+    $base: BaseStatusEffect.BuffStatusEffect
+    duration: BaseStats.InfiniteDuration
+    gameplayTags:
+    -   !append Cloak # slower detection rate
+    packages:
+    -   $type: gamedataGameplayLogicPackage_Record
+        stackable: False
+        animationWrapperOverrides: []
+        effectors: []
+        items: []
+        statPools: []
+        stats:
+        -   $type: gamedataConstantStatModifier_Record
+            modifierType: Additive
+            statType: BaseStats.VisibilityReduction
+            value: 0.2 # +20% visibility reduction
+    maxStacks: RTDB.StatusEffect_inline0
+    immunityStats: []
+    uiData:
+        $type: gamedataStatusEffectUIData_Record
+        displayName: LocKey("whisperer_buff_ui_name")
+        fluffText: LocKey("whisperer_ui_description")
+        iconPath: whisperer_buff_icon
+        priority: 8
+        floatValues: []
+        intValues: []
+        nameValues: []
+        stats: []
+UIIcon.whisperer_buff_icon:
+    $type: gamedataUIIcon_Record
+    atlasPartName: whisperer_buff_icon
+    atlasResourcePath: whisperer\gui\widgets\healthbar\atlas_whisperer_buff.inkatlas
+LootTables.Loot_sts_wat_kab_07_reward: # Jotaro Shobo
+    minItemsToLoot: 3
+    maxItemsToLoot: 3
+    lootItems:
+    -   !append Items.Whisperer_Loot
+Items.Whisperer_Loot:
+    $type: gamedataLootItem_Record
+    itemID: Items.m1klos_Whisperer
+    dropChance: 1
+    dropCountMax: 1
+    dropCountMin: 1
+    dropChanceModifiers: []
+    quantityModifiers: []
+    statModifiers: []
+Vendors.BlackMarketer_HUB: #Herold Lowe sells it if not looted from the carrion of Jotaro Shobo
+    itemStock:
+    -   !append
+        item: Items.m1klos_Whisperer
+        quantity:
+        -   !append Vendors.Always_Present

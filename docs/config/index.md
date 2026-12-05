@@ -19,122 +19,32 @@ shifting between revisions with no record of it.
 
     Every "Before" value here is taken from a genuinely untouched,
     default install, not reconstructed from memory, so this table can
-    be trusted as an accurate diff, not just an approximation.
+    be trusted as an accurate diff, not just an approximation. Settings
+    kept in Redscript Config Framework files are compared against the
+    defaults each mod writes itself.
 
     Want to see what changed **between** PE Config Mod releases, not
     just current vs. stock? See [Version History](version_history.md).
 
+Current as of **PE Config Mod 1.24**.
+
 ## Setting changes
 
-??? note "FilterSaves"
+??? note "AlwaysFirstEquip"
     | Setting | Before | After |
     |---|---|---|
-    | `rememberLifepath` | Off | On |
+    | `bindToHotkeyIdleBreak` | On | Off |
+    | `excludeArmsCyberware` | On | Off |
 
-??? note "FlashbackFixer"
-    Reduces flashback intensity to 70% (down from 100%) while playing
-    another character, in a scripted vehicle, or as a vehicle passenger.
-
+??? note "AntiTheftMeasures"
     | Setting | Before | After |
     |---|---|---|
-    | `ReductionMultiplier_PlayingOtherCharacter` | `1` | `0.7` |
-    | `ReductionMultiplier_ScriptedVehicle` | `1` | `0.7` |
-    | `ReductionMultiplier_InVehicle` | `1` | `0.7` |
-
-??? note "Minimap Widgets"
-    | Setting | Before | After |
-    |---|---|---|
-    | `Circle` (minimap style) | On | Off |
-    | `KILLS` (kill counter widget) | On | Off |
-
-??? note "NovaOptics"
-    | Setting | Before | After |
-    |---|---|---|
-    | `enable` (color grading) | Off | On |
-    | `autoMode` | Off | On |
-
-??? note "Shift"
-    Driving camera/immersion mod. Several immersion features turned **on**,
-    steering sensitivity halved, FOV raised, and the corner-lookahead
-    angle brought in from a wide 80° to a tighter ~40°.
-
-    | Setting | Before | After |
-    |---|---|---|
-    | `aggressiveRidingMode` | Off | On |
-    | `cornerLookAheadMode` | Off | On |
-    | `cornerLookAheadYaw` | `80°` | `~40°` (`0.698` rad) |
-    | `dynamicSteeringSensitivityMode` | Off | On |
-    | `firstEquipCameraEnabled` | Off | On |
-    | `immersiveCameraEnabled` | Off | On |
-    | `immersiveCameraFOVChange` | `0` | `10` |
-    | `responsiveDrivingMode` | Off | On |
-    | `speedAffectsCameraShake` | Off | On |
-    | `speedAffectsFOV` | Off | On |
-    | `steeringSensitivity` | `100` | `50` |
-    | `cameraFOV` / `baseFOV` | `50.5°` | `67.7°` |
-
-??? note "AutoDriveEnhanced"
-    | Setting | Before | After |
-    |---|---|---|
-    | `drivingAI` | `Vanilla` | `ModdedNormal` |
-
-??? note "DarkFuture"
-    Need decay slowed down across the board, carry weight penalty halved,
-    and fast travel disabled.
-
-    | Setting | Before | After |
-    |---|---|---|
-    | `energyLossRatePct` | `100%` | `70%` |
-    | `hydrationLossRatePct` | `100%` | `70%` |
-    | `nutritionLossRatePct` | `100%` | `70%` |
-    | `reducedCarryWeight` | `Full` | `Half` |
-    | `basicNeedsAdvancedSettings` | Off | On |
-    | `hideFastTravelMarkers` | On | Off |
-    | `fastTravelSettingV2` | `Disabled` | `Enabled` |
-
-??? note "EasierCounterAttackSettings"
-    | Setting | Before | After |
-    |---|---|---|
-    | `easierCounterAttackTime` | `0.6s` | `0.4s` (tighter counter window) |
-
-??? note "InformativeHealthbar"
-    Turns **off** the extra HUD trackers for a cleaner display:
-
-    - Armor, carry weight, lifepath, money, street cred
-    - DarkFuture energy, hydration, nerve, and nutrition
-
-    | Setting | Before | After |
-    |---|---|---|
-    | `debuffStyle` | `IconsOnly` | `FullColor` |
-
-??? note "KdspDeepScanSettings"
-    | Setting | Before | After |
-    |---|---|---|
-    | `enableDiverseRelationships` | Off | On |
-
-??? note "NightCityTrafficOverhaul"
-    Across-the-board traffic speed and acceleration buffs.
-
-    | Vehicle class | Max speed (before → after) | Acceleration (before → after) |
-    |---|---|---|
-    | Normal vehicles | `31 → 70` | `1.0 → 1.25` |
-    | SUVs | `31 → 70` | `1.0 → 1.25` |
-    | Sport vehicles | `41 → 100` | `1.0 → 1.5` |
-    | Sport bikes | `41 → 100` | `1.0 → 1.5` |
-    | Mini vehicles | `26 → 50` | `1.0 → 1.05` |
-    | Trucks | `28 → 60` | `1.0 → 1.1` |
-
-    Also: `trafficHijackDifficulty` `VANILLA` → `MEDIUM`.
-
-??? note "ResponsiveVModSettings"
-    | Setting | Before | After |
-    |---|---|---|
-    | `vehHitReactionFrequency` | `Balanced` | `MostlyResigned` |
-
-??? note "VendorPreview"
-    | Setting | Before | After |
-    |---|---|---|
-    | `enableDangerZoneChecker` | Off | On |
+    | `breachMode` | `Minigame` | `Both` |
+    | `deflateTiresEconomyCategory` | `Standard` | `Premium` |
+    | `jamBrakesEconomyCategory` | `Economy` | `Standard` |
+    | `malfunctionProbability` | `10` | `15` |
+    | `moneyCounterhackEnabled` | On | Off |
+    | `quickHacksGatedBehindSecurity` | Off | On |
 
 ??? note "ChallengingBreachMinigame"
     | Setting | Before | After |
@@ -151,52 +61,88 @@ shifting between revisions with no record of it.
     | `npcPreset` | `Default` | `RMK_Balanced` |
     | `npcDamageScaling` (per tier) | `1, 1, 1, 1, 1, 1, 1` | `1, 1, 0.85, 0.72, 0.6, 0.5, 0.4` |
 
-??? note "SimpleXPMultiplier"
-    XP gain reduced across the board to slow down leveling.
+??? note "DarkFuture"
+    Need decay and nerve loss slowed down, carry weight penalty halved,
+    and fast travel enabled.
 
     | Setting | Before | After |
     |---|---|---|
-    | `Level` | `1.0×` | `0.6×` |
-    | `StreetCred` | `1.0×` | `0.3×` |
-    | `CoolSkill` / `IntelligenceSkill` / `ReflexesSkill` / `StrengthSkill` / `TechnicalAbilitySkill` | `1.0×` | `0.6×` |
+    | `energyLossRatePct` | `100%` | `70%` |
+    | `hydrationLossRatePct` | `100%` | `70%` |
+    | `nutritionLossRatePct` | `100%` | `70%` |
+    | `nerveLossRateInCombatPct` | `100%` | `70%` |
+    | `nerveLossRateWhenTracedPct` | `200%` | `150%` |
+    | `humanityLossNerveLossAccumulationRate` | `65` | `50` |
+    | `reducedCarryWeight` | `Full` | `Half` |
+    | `fastTravelSettingV2` | `Disabled` | `Enabled` |
+    | `basicNeedsAdvancedSettings` | Off | On |
+    | `interfaceAdvancedSettings` | Off | On |
+    | `needHUDUIAlwaysOnThreshold` | `75` | `70` |
+    | `DFVehicleSleepButtonMain` | `X` | `Left Shift` |
 
 ??? note "FakeLightsNoMore"
-    Already shipped with dashboard ad lights disabled
-    (`disableAdsLights: On`), as of the 1.7 config update, two more
-    light types are disabled alongside it.
+    Two light types are disabled alongside the dashboard ad lights
+    (`disableAdsLights`), which already ship disabled.
 
     | Setting | Before | After |
     |---|---|---|
     | `disableLightChannels` | Off | On |
     | `disablePortalLights` | Off | On |
 
+??? note "FlashbackFixer"
+    Reduces flashback intensity to 70% (down from 100%) while playing
+    another character, in a scripted vehicle, as a vehicle passenger, or
+    on a bike.
+
+    | Setting | Before | After |
+    |---|---|---|
+    | `ReductionMultiplier_PlayingOtherCharacter` | `1` | `0.7` |
+    | `ReductionMultiplier_ScriptedVehicle` | `1` | `0.7` |
+    | `ReductionMultiplier_InVehicle` | `1` | `0.7` |
+    | `ReductionMultiplier_InBike` | `1` | `0.7` |
+
 ??? note "GeneralShadowsFixes"
-    Player shadows remain disabled. Ray-traced shadows now enabled, and
-    the dynamic shadow instance budget reverted from a tuned `Medium`
-    back to `Vanilla`.
+    Ray-traced shadows are enabled, the dynamic shadow instance budget is
+    `Vanilla`, and player shadows are set to `DrivingAndScenes` (they were
+    `Disabled` up to 1.7).
 
     | Setting | Before | After |
     |---|---|---|
     | `rtMode` | Off | On |
     | `dynInstBudget` | `Medium` | `Vanilla` |
 
-??? note "RTLightingFixes"
-    Previously shipped fully default, path tracing mode is now enabled.
+??? note "InformativeHealthbar"
+    Reshuffles the HUD trackers: money, gear and Dark Future needs are
+    hidden, while health, stamina, RAM, level and FPS readouts are shown.
 
     | Setting | Before | After |
     |---|---|---|
-    | `ptMode` | Off | On |
+    | `showArmor` | On | Off |
+    | `showCarryWeight` | On | Off |
+    | `showMoney` | On | Off |
+    | `showStreetCred` | On | Off |
+    | `showDFEnergy` | On | Off |
+    | `showDFHydration` | On | Off |
+    | `showDFNerve` | On | Off |
+    | `showDFNutrition` | On | Off |
+    | `showHealthTracker` | Off | On |
+    | `showStamina` | Off | On |
+    | `showRAMTracker` | Off | On |
+    | `showLevel` | Off | On |
+    | `showFPS` | Off | On |
+    | `hideVanillaCounters` | Off | On |
+    | `hideVanillaLevelBadge` | Off | On |
+    | `clockUseAMPM` | Off | On |
+    | `healthDisplay` | `Values` | `Percentage` |
 
-??? note "TF_Config"
-    Tactical flashlight/gadget battery now drains and recharges much
-    faster.
-
+??? note "Minimap Widgets"
     | Setting | Before | After |
     |---|---|---|
-    | `batteryDurationNormal` | `600s` | `30s` |
-    | `batteryDurationTac` | `60s` | `10s` |
-    | `batteryRechargeTime` | `1200s` | `60s` |
-    | `batteryFullChargeNotification` | On | Off |
+    | Circle compass | On | Off |
+    | Text compass | On | Off |
+    | Kill counter widget | On | Off |
+    | FPS widget | On | Off |
+    | Map pins | Off | On |
 
 ??? note "NightCityAllies"
     Two settings that didn't exist in this mod's config before now appear,
@@ -207,16 +153,110 @@ shifting between revisions with no record of it.
     | `mercSpawnLimit` | *(new setting)* | `6` |
     | `useDefaultRecords` | *(new setting)* | Off |
 
-## New mods (no baseline to compare against)
+??? note "NovaOptics"
+    Automatic mode is on, and the global toggles for most post-processing
+    effects are off.
 
-These were added to the collection alongside the settings above, since
-they weren't previously part of it, there's no "vanilla" state to diff
-against, just the values they ship with:
+    | Setting | Before | After |
+    |---|---|---|
+    | `enable` | Off | On |
+    | `autoMode` | Off | On |
+    | `bloomGlobeEnabled` | On | Off |
+    | `chromaticAberrationGlobeEnabled` | On | Off |
+    | `colorGradingGlobeEnabled` | On | Off |
+    | `exposureAdaptGlobeEnabled` | On | Off |
+    | `exposureOverrideGlobeEnabled` | On | Off |
+    | `lensFlareGlobeEnabled` | On | Off |
+    | `vignetteGlobeEnabled` | On | Off |
+    | `volFogGlobeEnabled` | On | Off |
 
-- **PayToGo**: Night City Railroad fast-travel pricing tuned (district
-  rate and inflation scaling both raised from their low placeholder
-  values).
-- **True Night Vision**: new cybernetic night-vision overlay. Keybinds:
-  `P` to toggle, `H` for heat-vision mode. Ships with its own extensive
-  custom color-grading preset.
+??? note "PayToGo"
+    | Setting | Before | After |
+    |---|---|---|
+    | `bMS_BusEnabled` | On | Off |
+    | `fMS_TravelDistrictRate` | `0.075` | `0.6` |
 
+??? note "Reinforcements Gang Vs Gang"
+    | Setting | Before | After |
+    |---|---|---|
+    | `presetMode` | `Balanced` | `RareBigFight` |
+
+??? note "ResponsiveVModSettings"
+    | Setting | Before | After |
+    |---|---|---|
+    | `vehHitReactionFrequency` | `Balanced` | `MostlyResigned` |
+    | `npcBumpGruntFrequency` | `Often` | `Sometimes` |
+
+??? note "RTLightingFixes"
+    Path tracing mode is enabled.
+
+    | Setting | Before | After |
+    |---|---|---|
+    | `ptMode` | Off | On |
+
+??? note "Shift"
+    Driving camera/immersion mod. Several immersion features are turned
+    **on**, the field of view is raised, and camera shake is retuned.
+
+    | Setting | Before | After |
+    |---|---|---|
+    | `aggressiveRidingMode` | Off | On |
+    | `cornerLookAheadMode` | Off | On |
+    | `dynamicSteeringSensitivityMode` | Off | On |
+    | `immersiveCameraEnabled` | Off | On |
+    | `responsiveDrivingMode` | Off | On |
+    | `speedAffectsFOV` | Off | On |
+    | `speedAffectsCameraShake` | Off | On |
+    | `speedObserverThrottleEnabled` | Off | On |
+    | `crashShakeEnabled` | Off | On |
+    | `damageShakeEnabled` | Off | On |
+    | `weaponFireShakeEnabled` | Off | On |
+    | `vehicleWeaponCameraShake` | Off | On |
+    | `vehicleWeaponFOV` | Off | On |
+    | `cameraFOV` / `baseFOV` | `50.5°` | `67.7°` |
+    | `fovCarMaxIncreasePercent` | `0.25` | `0.45` |
+    | `fovBikeMaxIncreasePercent` | `0.35` | `0.45` |
+    | `shakePreset` | `realistic` | `vibrations` |
+    | `damageShakePreset` | `default` | `subtle` |
+    | `damageShakeMasterIntensity` | `1.0` | `0.5` |
+    | `damageShakeMasterFrequency` | `1.0` | `1.2` |
+    | `passengerFOVMode` | `none` | `global` |
+    | `weaponInVehicleFOVMode` | `none` | `vehicle` |
+
+??? note "SimpleXPMultiplier"
+    XP gain reduced across the board to slow down leveling.
+
+    | Setting | Before | After |
+    |---|---|---|
+    | `Level` | `1.0×` | `0.6×` |
+    | `StreetCred` | `1.0×` | `0.3×` |
+    | `CoolSkill` / `IntelligenceSkill` / `ReflexesSkill` / `StrengthSkill` / `TechnicalAbilitySkill` | `1.0×` | `0.6×` |
+
+??? note "TrueFlashlight"
+    The flashlight battery drains and recharges much faster.
+
+    | Setting | Before | After |
+    |---|---|---|
+    | `batteryDurationNormal` | `600s` | `120s` |
+    | `batteryRechargeTime` | `1200s` | `30s` |
+    | `vehicleChargeMultiplier` | `10×` | `5×` |
+    | `enableWeaponEfficiency` | On | Off |
+
+??? note "VendorPreview"
+    | Setting | Before | After |
+    |---|---|---|
+    | `enableDangerZoneChecker` | Off | On |
+
+## New configs (no stock baseline)
+
+These settings files ship with the config mod, but no untouched default
+was captured for them, so only the shipped values are listed:
+
+- **MuchBetterAmmo**: raised carry capacity (for example pistol `200`,
+  SMG and assault rifle `300`, machine gun `400`, sniper `50`).
+- **CourierJobSettings**: longer timers and fast reinforcements on.
+- **MuchBetterAI**, **Christmas with the Aldecaldos** (alternate trees
+  on) and **Climbable Tower Variants** (water landing variant).
+- **Arasaka Daisho** and **Whisperer**: item tweak files.
+- **True Night Vision**: ships on the mod's default tuning. Keybinds:
+  `P` to toggle, `H` for heat-vision mode.

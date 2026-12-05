@@ -123,7 +123,9 @@
     "version": "1.7",
     "previousVersion": "1.6",
     "modsAdded": [
-      "AdaptiveSlidersConfig"
+      "AdaptiveSlidersConfig",
+      "DigitalVixenCore",
+      "TrueNightVision"
     ],
     "modsRemoved": [
       "MainMenuMusic.MainMenuMusicConfig"
@@ -194,6 +196,1632 @@
         "setting": "batteryRechargeTime",
         "before": "1200.000000",
         "after": "60.000000"
+      }
+    ]
+  },
+  {
+    "version": "1.24",
+    "previousVersion": "1.7",
+    "modsAdded": [
+      "A3ChristmasDecorations.A3ChristmasDecorationsSettings",
+      "A3_Christmas_Decorations.A3_Christmas_Decorations",
+      "ArasakaDaisho",
+      "AshResidueModSettings",
+      "BeWithYou.BeWithYouSettings",
+      "BetterVZoom.BetterVZoomSettings",
+      "CARLSettings",
+      "CazanuLimbSurvival.RelentlessOptions",
+      "Christmas_with_the_Aldecaldos",
+      "ContactsRedux.ContactsReduxSettings",
+      "CourierJobSettings",
+      "CrowdUmbrellasRestored.CUR_Settings",
+      "CrowdVarietyRestored.CVR_Settings",
+      "CrowdVoiceUnlocked.CVU_Settings",
+      "CtoCameraSettings",
+      "CtoHoloEyesSettings",
+      "CtoKatTestSettings",
+      "CtoPickupSettings",
+      "CtoTalkSettings",
+      "DigitalVixenCoreSettings",
+      "EmreHQ.HoloGirl.HoloGirlCfg_",
+      "EmreHQ.HoloGirl.HoloGirlCfg_hq_community",
+      "EmreHQ.HoloGirl.HoloGirlCfg_hq_core",
+      "EmreHQ.HoloGirl.HoloGirlCfg_hq_nsfw",
+      "EndgameRewardsExpanded.EndgameRewardsSS",
+      "EnemyWeaponVariety.EWV_Settings",
+      "EquipmentEx.WardrobeTabsSettings",
+      "ExplosionKnockback.Settings.SettingsSystem",
+      "FXBegone.FXBegoneSettings",
+      "Gibbon.RGH.Settings.RGHSettings",
+      "ImmersiveAudioDistance.IAD_Settings",
+      "ImmersiveVDialogueExpanded.ImmersiveVDialogueExpandedModSettings",
+      "LFExprIntensitySettings",
+      "LFFaceRig.ShadowSync.LFShadowSyncSettings",
+      "LootingQoL.LootingQOLSSX",
+      "MWPort.Core.MWPortFireSelectSettings",
+      "MantisBladesAerialTakedownLethal.MBATLSettings",
+      "MuchBetterAI",
+      "MuchBetterAmmo",
+      "NO_ImpalaAuto_ClimbableTower_Variants",
+      "NeverFadeAway.NeverFadeAwaySettings",
+      "NovaCity.NovaCitySettings",
+      "PhotoModeUIImprovements.PMUISettings",
+      "QuickhackGore.QHG_Settings",
+      "QuickhackKillSparks.QHKS_Settings",
+      "QuickhackLoadouts.QuickhackLoadoutSettings",
+      "RagdollPhysicsOverhaul.RPODeathSettings",
+      "RagdollPhysicsOverhaul.RPOPresetSettings",
+      "ReWIRE.Settings",
+      "RespectYourWeapon",
+      "StreetVendorsUnlocked.SVUSettings",
+      "TheGrid.GridSettings",
+      "Torrent.TorrentBasic",
+      "TrueFlashlight",
+      "VMotionFaceSettings",
+      "VanillaHudScale.VHSSettings",
+      "WWCMMixerMenu",
+      "Whisperer",
+      "XnTkSettings",
+      "robber804.ReImagined.ReImaginedConfig"
+    ],
+    "modsRemoved": [
+      "EnhancedVehicleCollisionFX",
+      "FilterSaves",
+      "HudPainter.HudPainterWorldMapSettings",
+      "HudPainterModSettings",
+      "ImmersiveVDialogueExpanded",
+      "KdspDeepScanSettings",
+      "TF_Config",
+      "robber804.ReImagined.ReImagined"
+    ],
+    "settingsChanged": [
+      {
+        "mod": "AlwaysFirstEquip.FirstEquipConfig",
+        "setting": "bindToHotkeyIdleBreak",
+        "before": "true",
+        "after": "false"
+      },
+      {
+        "mod": "AlwaysFirstEquip.FirstEquipConfig",
+        "setting": "excludeArmsCyberware",
+        "before": "true",
+        "after": "false"
+      },
+      {
+        "mod": "AlwaysFirstEquip.FirstEquipConfig",
+        "setting": "replayOnSlotHold",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "breachMode",
+        "before": "Minigame",
+        "after": "Both"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "deflateTiresEconomyCategory",
+        "before": "Standard",
+        "after": "Premium"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "jamBrakesEconomyCategory",
+        "before": "Economy",
+        "after": "Standard"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "magnaVoltEconomyCategory",
+        "before": "(not set)",
+        "after": "Premium"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "magnaVoltEnabled",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "magnaVoltMaxHealthDamage",
+        "before": "(not set)",
+        "after": "25.000000"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "magnaVoltProbability",
+        "before": "(not set)",
+        "after": "100"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "malfunctionProbability",
+        "before": "10",
+        "after": "15"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "moneyCounterhackEnabled",
+        "before": "true",
+        "after": "false"
+      },
+      {
+        "mod": "AntiTheftMeasures.Settings.SettingsSystem",
+        "setting": "quickHacksGatedBehindSecurity",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "AutoDriveEnhanced.Settings",
+        "setting": "drivingAI",
+        "before": "ModdedNormal",
+        "after": "Vanilla"
+      },
+      {
+        "mod": "DamageScaling",
+        "setting": "playerPreset",
+        "before": "Default",
+        "after": "Custom"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "DFVehicleSleepButtonMain",
+        "before": "IK_X",
+        "after": "IK_LShift"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionAdvancedSettings",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionBackoffDurationStage1",
+        "before": "(not set)",
+        "after": "8.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionBackoffDurationStage2",
+        "before": "(not set)",
+        "after": "6.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionBackoffDurationStage3",
+        "before": "(not set)",
+        "after": "5.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionBackoffDurationStage4",
+        "before": "(not set)",
+        "after": "4.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionCessationDurationInGameTimeHours",
+        "before": "(not set)",
+        "after": "48"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionEnabled",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionStage1WithdrawalDurationInGameTimeHoursV2",
+        "before": "(not set)",
+        "after": "24"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionStage2WithdrawalDurationInGameTimeHoursV2",
+        "before": "(not set)",
+        "after": "36"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionStage3WithdrawalDurationInGameTimeHoursV2",
+        "before": "(not set)",
+        "after": "48"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "addictionStage4WithdrawalDurationInGameTimeHoursV2",
+        "before": "(not set)",
+        "after": "60"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionAdvancedSettings",
+        "before": "false",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionAmountOnUsePerStack",
+        "before": "1.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionBackoffDurationStage1",
+        "before": "30.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionBackoffDurationStage2",
+        "before": "22.500000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionBackoffDurationStage3",
+        "before": "15.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionBackoffDurationStage4",
+        "before": "10.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionCessationDurationInGameTimeHours",
+        "before": "24",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionEnabled",
+        "before": "true",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionLossPerDay",
+        "before": "2.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionLossPerDayRev2",
+        "before": "(not set)",
+        "after": "1.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionMinAmountStage1",
+        "before": "6.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionMinAmountStage2",
+        "before": "12.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionMinAmountStage3",
+        "before": "18.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionMinAmountStage4",
+        "before": "24.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionProgressChance",
+        "before": "50.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionProgressChanceRev2",
+        "before": "(not set)",
+        "after": "85.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionStage1WithdrawalDurationInGameTimeHours",
+        "before": "12",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionStage2WithdrawalDurationInGameTimeHours",
+        "before": "24",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionStage3WithdrawalDurationInGameTimeHours",
+        "before": "36",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "alcoholAddictionStage4WithdrawalDurationInGameTimeHours",
+        "before": "48",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue1",
+        "before": "85.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue1V2",
+        "before": "(not set)",
+        "after": "70.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue2",
+        "before": "75.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue2V2",
+        "before": "(not set)",
+        "after": "60.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue3",
+        "before": "50.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue3V2",
+        "before": "(not set)",
+        "after": "50.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue4",
+        "before": "25.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "basicNeedThresholdValue4V2",
+        "before": "(not set)",
+        "after": "25.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "biocorruptionConditionEnabled",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "blackoutEnabled",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "conditionMessagesEnabled",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "conditionsIndicatorHUDUIColorTheme",
+        "before": "(not set)",
+        "after": "MainRed"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "consumableAnimationQueueDepth",
+        "before": "(not set)",
+        "after": "2"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "crashAnimationSetting",
+        "before": "(not set)",
+        "after": "On"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyAlcoholTier1",
+        "before": "(not set)",
+        "after": "10.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyCaffeineTier1",
+        "before": "(not set)",
+        "after": "10.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyLossIsFatal",
+        "before": "false",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyLossRatePct",
+        "before": "70.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyLossRatePctV2",
+        "before": "(not set)",
+        "after": "70.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyNarcoticTier1",
+        "before": "(not set)",
+        "after": "10.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyNicotineTier1",
+        "before": "(not set)",
+        "after": "10.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "energyPerEnergizedStack",
+        "before": "10.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "hideFastTravelMarkers",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "hidePersistentStatusIconsV2",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossNerveLossAccumulationRate",
+        "before": "65.000000",
+        "after": "50.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountOneTimeMajor",
+        "before": "30.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountOneTimeMajorRev2",
+        "before": "(not set)",
+        "after": "60.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountOneTimeMinor",
+        "before": "20.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountOneTimeMinorRev2",
+        "before": "(not set)",
+        "after": "40.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountOneTimePivotal",
+        "before": "40.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountOneTimePivotalRev2",
+        "before": "(not set)",
+        "after": "80.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountRepeatableMajor",
+        "before": "10.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountRepeatableMajorRev2",
+        "before": "(not set)",
+        "after": "20.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountRepeatableMinor",
+        "before": "5.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountRepeatableMinorRev2",
+        "before": "(not set)",
+        "after": "10.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountRepeatablePivotal",
+        "before": "15.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "humanityLossRegenerationAmountRepeatablePivotalRev2",
+        "before": "(not set)",
+        "after": "30.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "hydrationLossIsFatal",
+        "before": "false",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "impairedDrivingEnabled",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "increasedStaminaRecoveryTime",
+        "before": "true",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "interfaceAdvancedSettings",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionAdvancedSettings",
+        "before": "false",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionAmountOnUseHigh",
+        "before": "2.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionAmountOnUseLow",
+        "before": "1.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionBackoffDurationStage1",
+        "before": "30.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionBackoffDurationStage2",
+        "before": "22.500000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionBackoffDurationStage3",
+        "before": "15.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionBackoffDurationStage4",
+        "before": "10.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionCessationDurationInGameTimeHours",
+        "before": "24",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionEnabled",
+        "before": "true",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionLossPerDay",
+        "before": "0.500000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionLossPerDayRev2",
+        "before": "(not set)",
+        "after": "0.500000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionMinAmountStage1",
+        "before": "3.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionMinAmountStage2",
+        "before": "5.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionMinAmountStage3",
+        "before": "7.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionMinAmountStage4",
+        "before": "9.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionProgressChance",
+        "before": "85.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionProgressChanceRev2",
+        "before": "(not set)",
+        "after": "85.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionStage1WithdrawalDurationInGameTimeHours",
+        "before": "12",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionStage2WithdrawalDurationInGameTimeHours",
+        "before": "24",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionStage3WithdrawalDurationInGameTimeHours",
+        "before": "36",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticAddictionStage4WithdrawalDurationInGameTimeHours",
+        "before": "48",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "narcoticsSFXEnabled",
+        "before": "true",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nauseaInteractableEffectEnabled",
+        "before": "true",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "needHUDUIAlwaysOnThreshold",
+        "before": "75.000000",
+        "after": "70.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveAlcoholTier1Rev2",
+        "before": "5.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveAlcoholTier1Rev4",
+        "before": "(not set)",
+        "after": "8.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveAlcoholTier2Rev2",
+        "before": "6.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveAlcoholTier2Rev4",
+        "before": "(not set)",
+        "after": "9.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveAlcoholTier3Rev2",
+        "before": "7.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveAlcoholTier3Rev4",
+        "before": "(not set)",
+        "after": "10.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveCigarettes",
+        "before": "15.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveCigarettesRev3",
+        "before": "(not set)",
+        "after": "10.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveLossRateInCombatPct",
+        "before": "100.000000",
+        "after": "70.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveLossRateWhenTracedPct",
+        "before": "200.000000",
+        "after": "150.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveLowQualityConsumablePenaltyFactor",
+        "before": "50.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveLowQualityConsumablePenaltyLimit",
+        "before": "70.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveNarcoticsRev2",
+        "before": "(not set)",
+        "after": "12.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveStrongNarcoticsRev2",
+        "before": "20.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nerveWeakNarcoticsRev2",
+        "before": "10.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionAdvancedSettings",
+        "before": "false",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionAmountOnUse",
+        "before": "1.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionBackoffDurationStage1",
+        "before": "30.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionBackoffDurationStage2",
+        "before": "22.500000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionBackoffDurationStage3",
+        "before": "15.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionBackoffDurationStage4",
+        "before": "10.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionCessationDurationInGameTimeHours",
+        "before": "24",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionEnabled",
+        "before": "true",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionLossPerDay",
+        "before": "1.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionLossPerDayRev2",
+        "before": "(not set)",
+        "after": "1.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionMinAmountStage1",
+        "before": "4.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionMinAmountStage2",
+        "before": "8.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionMinAmountStage3",
+        "before": "12.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionMinAmountStage4",
+        "before": "16.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionProgressChance",
+        "before": "75.000000",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionProgressChanceRev2",
+        "before": "(not set)",
+        "after": "85.000000"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionStage1WithdrawalDurationInGameTimeHours",
+        "before": "12",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionStage2WithdrawalDurationInGameTimeHours",
+        "before": "24",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionStage3WithdrawalDurationInGameTimeHours",
+        "before": "36",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nicotineAddictionStage4WithdrawalDurationInGameTimeHours",
+        "before": "48",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "nutritionLossIsFatal",
+        "before": "false",
+        "after": "(not set)"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "relaxActionEnableMultiStepConsumption",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "relaxActionHotkeyEnabled",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "relaxActionKeyController",
+        "before": "(not set)",
+        "after": "IK_Pad_LeftThumb"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "relaxActionKeyKBM",
+        "before": "(not set)",
+        "after": "IK_LControl"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "relaxActionShowInputHint",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "showConditionsIndicatorHUDUI",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "DarkFuture.Settings.DFSettings",
+        "setting": "syncConditionsUIWithHealthStamina",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "EasierCounterAttackSettings",
+        "setting": "easierCounterAttackTime",
+        "before": "0.400000",
+        "after": "0.600000"
+      },
+      {
+        "mod": "FlashbackFixer",
+        "setting": "DPSMultiplier_InBike",
+        "before": "(not set)",
+        "after": 1.0
+      },
+      {
+        "mod": "FlashbackFixer",
+        "setting": "MaxValue_DPSMultiplier",
+        "before": "(not set)",
+        "after": 10.0
+      },
+      {
+        "mod": "FlashbackFixer",
+        "setting": "MaxValue_ReductionMultiplier",
+        "before": "(not set)",
+        "after": 3.0
+      },
+      {
+        "mod": "FlashbackFixer",
+        "setting": "MissMultiplier_InBike",
+        "before": "(not set)",
+        "after": 0.0
+      },
+      {
+        "mod": "FlashbackFixer",
+        "setting": "ReductionMultiplier_InBike",
+        "before": "(not set)",
+        "after": 0.7
+      },
+      {
+        "mod": "GeneralShadowsFixes",
+        "setting": "playerShadows",
+        "before": "Disabled",
+        "after": "DrivingAndScenes"
+      },
+      {
+        "mod": "Gibbon.GR.Settings.GRSettings",
+        "setting": "presetMode",
+        "before": "Balanced",
+        "after": "RareBigFight"
+      },
+      {
+        "mod": "IAHConfig.IAHModSettings",
+        "setting": "modsWrappingCount",
+        "before": "(not set)",
+        "after": "4"
+      },
+      {
+        "mod": "IAHConfig.IAHModSettings",
+        "setting": "showWeaponManufacturer",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "clockUseAMPM",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "debuffStyle",
+        "before": "FullColor",
+        "after": "IconsOnly"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "fps_use_framegen",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "healthDisplay",
+        "before": "Values",
+        "after": "Percentage"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "healthTextMode",
+        "before": "(not set)",
+        "after": "Points"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "hideVanillaCounters",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "hideVanillaLevelBadge",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "showFPS",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "showHealthTracker",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "showLevel",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "showLifepath",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "showRAMTracker",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "InformativeHealthbar.InformativeHealthbarSettings",
+        "setting": "showStamina",
+        "before": "false",
+        "after": "true"
+      },
+      {
+        "mod": "LootIconsExtension.LootIconsExtensionSSX",
+        "setting": "bMS_IconsScannerOnly",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "LootIconsExtension.LootIconsExtensionSSX",
+        "setting": "eMS_VisibleThroughWalls",
+        "before": "(not set)",
+        "after": "Never"
+      },
+      {
+        "mod": "LootIconsExtension.LootIconsExtensionSSX",
+        "setting": "fMS_DefaultOpacity",
+        "before": "(not set)",
+        "after": "100.000000"
+      },
+      {
+        "mod": "LootIconsExtension.LootIconsExtensionSSX",
+        "setting": "fMS_VisibilityCutoff",
+        "before": "(not set)",
+        "after": "50.000000"
+      },
+      {
+        "mod": "Minimap Widgets",
+        "setting": "(settings file)",
+        "before": "minimapwidgetsconfig.json",
+        "after": "Redscript Config Framework"
+      },
+      {
+        "mod": "NightCityAllies.Settings.NCASettings",
+        "setting": "freeVehicles",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "NightCityAllies.Settings.NCASettings",
+        "setting": "loadExampleModules",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "NightCityAllies.Settings.NCASettings",
+        "setting": "roamingCharacters",
+        "before": "(not set)",
+        "after": "true"
+      },
+      {
+        "mod": "NightCityAllies.Settings.NCASettings",
+        "setting": "unlockAllInteractions",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "NightCityAllies.Settings.NCASettings",
+        "setting": "unlockAllVehicles",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "NightlyNow.Settings.SettingsSystem",
+        "setting": "uiScale",
+        "before": "(not set)",
+        "after": "1.000000"
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "bloomGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "chromaticAberrationGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "colorGradingGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "exposureAdaptGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "exposureOverrideGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "lensFlareGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "modVersion",
+        "before": "1.4.1",
+        "after": "1.4.2"
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "vignetteGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "NovaOptics",
+        "setting": "volFogGlobeEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "PayToGo.PayToGoSSX",
+        "setting": "bMS_BusEnabled",
+        "before": "true",
+        "after": "false"
+      },
+      {
+        "mod": "PayToGo.PayToGoSSX",
+        "setting": "fMS_TravelDistrictRate",
+        "before": "1.000000",
+        "after": "0.600000"
+      },
+      {
+        "mod": "PayToGo.PayToGoSSX",
+        "setting": "fMS_TravelRateInflation",
+        "before": "0.002500",
+        "after": "0.000500"
+      },
+      {
+        "mod": "QHF.BetterQualitySort.Settings",
+        "setting": "favorites_disabled",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "ResponsiveVModSettings",
+        "setting": "npcBumpGruntFrequency",
+        "before": "Often",
+        "after": "Sometimes"
+      },
+      {
+        "mod": "Shift",
+        "setting": "cameraSettings.steeringSensitivity",
+        "before": 50,
+        "after": 100
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.crashShakeEnabled",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeEnabled",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeFrequencyRX",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeFrequencyRY",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeFrequencyRZ",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeFrequencyX",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeFrequencyY",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeFrequencyZ",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeIntensityRX",
+        "before": 0.015,
+        "after": 0.008
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeIntensityRY",
+        "before": 0.005,
+        "after": 0.003
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeIntensityRZ",
+        "before": 0.012,
+        "after": 0.006
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeIntensityX",
+        "before": 0.005,
+        "after": 0.003
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeIntensityY",
+        "before": 0.004,
+        "after": 0.002
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeIntensityZ",
+        "before": 0.003,
+        "after": 0.001
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeInterpTypeRX",
+        "before": 3,
+        "after": 2
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeInterpTypeRZ",
+        "before": 3,
+        "after": 2
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeInterpTypeX",
+        "before": 2,
+        "after": 3
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeInterpTypeZ",
+        "before": 2,
+        "after": 3
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeMasterFrequency",
+        "before": 1,
+        "after": 1.2
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakeMasterIntensity",
+        "before": 1,
+        "after": 0.5
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.damageShakePreset",
+        "before": "default",
+        "after": "subtle"
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.firstEquipCameraEnabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.fovBikeMaxIncreasePercent",
+        "before": 0.35,
+        "after": 0.44999998807907
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.fovCarMaxIncreasePercent",
+        "before": 0.25,
+        "after": 0.44999998807907
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.immersiveCameraFOVChange",
+        "before": 10,
+        "after": 0
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.immersiveCameraShiftZ",
+        "before": -0.25,
+        "after": -0.20000000298023
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.maxFOVLimit",
+        "before": 130,
+        "after": "(not set)"
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.minFOVLimit",
+        "before": 30,
+        "after": "(not set)"
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.originalDamageShakePreset",
+        "before": "default",
+        "after": "subtle"
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.passengerFOVMode",
+        "before": "none",
+        "after": "global"
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.shakePreset",
+        "before": "realistic",
+        "after": "vibrations"
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.speedObserverThrottleEnabled",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.vehicleWeaponCameraShake",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.vehicleWeaponFOV",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.weaponFireShakeEnabled",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "Shift",
+        "setting": "settings.weaponInVehicleFOVMode",
+        "before": "none",
+        "after": "vehicle"
+      },
+      {
+        "mod": "Shift",
+        "setting": "version",
+        "before": "1.13.2",
+        "after": "1.14.0"
+      },
+      {
+        "mod": "TriggerModeControl.Config.TMCSettings",
+        "setting": "overrideDWAuto",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "TriggerModeControl.Config.TMCSettings",
+        "setting": "overrideWidget",
+        "before": "(not set)",
+        "after": "false"
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "batDrainScale",
+        "before": 2,
+        "after": 1.0
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "batMinutesT1",
+        "before": 1,
+        "after": 2.0
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "batMinutesT2",
+        "before": 1,
+        "after": 3.0
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "batMinutesT3",
+        "before": 1,
+        "after": 4.0
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "batMinutesT4",
+        "before": 2,
+        "after": 5.0
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "batRegenScale",
+        "before": 0.5,
+        "after": 2.0
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "debugON",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "minCwTier",
+        "before": "(not set)",
+        "after": 2
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "minHvTier",
+        "before": "(not set)",
+        "after": 4
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "opt_advkiroshi_hv",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "opt_advkiroshi_st",
+        "before": 0,
+        "after": 9
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "opt_omnitech_hv",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "opt_raven_hv",
+        "before": false,
+        "after": true
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "pickOwnColours",
+        "before": true,
+        "after": false
+      },
+      {
+        "mod": "TrueNightVision",
+        "setting": "tuningON",
+        "before": "(not set)",
+        "after": true
       }
     ]
   }

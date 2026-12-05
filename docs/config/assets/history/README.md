@@ -23,4 +23,4 @@ behind the [Version History](../../version_history.md) page.
 4. Commit both the new `vX.Y/` folder and the regenerated
    `version-history.json`.
 
-Versions currently tracked: 1.0 through 1.6.
+Versions currently tracked: 1.0 through 1.7, and 1.24.
