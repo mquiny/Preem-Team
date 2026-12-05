@@ -24,6 +24,14 @@ the guide for you, no need to reinstall from scratch every time.
     changed so you can reapply them after the update, the Preem Config
     mod will overwrite any config changes made since the last update.
 
+!!! warning "Disable your anti-virus while updating"
+    Some anti-virus software flags certain mods as false positives, and
+    blocking or quarantining those files will cause the collection update to
+    fail or break. Temporarily disable your anti-virus before you start, and
+    **turn it back on as soon as the update has finished**. If it still removes
+    files afterwards, add exclusions for your Cyberpunk 2077 folder and your
+    Vortex downloads and staging folders.
+
 !!! info "No personal mods installed?"
     If you haven't added any additional mods of your own, skip Steps 2
     and 3, those are just there to help you identify and highlight your
@@ -112,6 +120,10 @@ them once the collection update is done.
 <span class="pt-step-title">Step 4: Start the collection update</span>
 </span>
 </summary>
+
+!!! warning "Anti-virus"
+    Make sure your anti-virus is temporarily disabled before you start the
+    update, and turn it back on once it has finished.
 
 In Vortex, select the **Collections** tab. Under "Added Collections"
 you'll find Preem Edition, if an update is available, a button will

@@ -20,6 +20,14 @@ you'll have a stable, modded Night City by the end of it.
     wrong, you may need to perform a [Clean Install](../guides/clean_install.md)
     to revert your game installation back to a pre-modded state.
 
+!!! warning "Disable your anti-virus while installing"
+    Some anti-virus software flags certain mods as false positives, and
+    blocking or quarantining those files will cause the collection install to
+    fail or break. Temporarily disable your anti-virus before you start, and
+    **turn it back on as soon as the install has finished**. If it still removes
+    files afterwards, add exclusions for your Cyberpunk 2077 folder and your
+    Vortex downloads and staging folders.
+
 !!! danger "We do not support Pirated copies"
     We do not support, endorse or recommend you mod Cyberpunk with a pirated copy of the game, Please make sure you have a legitimate copy of the game aquired through Steam/GOG/Epic Games, we will not offer support to those who are running non-legit copies of the game.
 
@@ -177,6 +185,10 @@ Now it's time to select the collection to be downloaded/installed
 <span class="pt-step-title">Step 4: Vortex - Install Collection</span>
 </span>
 </summary>
+
+!!! warning "Anti-virus"
+    Make sure your anti-virus is temporarily disabled before you click
+    "Install now", and turn it back on once the collection has finished.
 
 1. **Confirm Installation.**
 

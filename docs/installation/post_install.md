@@ -22,6 +22,21 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
 !!! tip "Credit"
     This guide was written by **mquiny**, thank you for putting it together!
 	
+!!! danger "Careful adding your own gameplay mods"
+    Preem Edition already includes gameplay overhaul mods, and adding your
+    own on top can clash with them and break your game. Be very careful
+    with anything that affects core systems, such as:
+
+    - AI
+    - Damage
+    - Difficulty
+    - Needs and survival
+    - Camera
+
+    Check the [mod menus](#check_mod_menus) first, what you want to change
+    may already be there. If you still want to add mods, follow
+    [Adding Personal Mods to Preem Edition](../guides/adding_personal_mods.md).
+
 ## Before you start
 
 !!! tip
@@ -101,11 +116,31 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
 <details class="pt-step" markdown="1" data-pt-step="4" id="check_mod_menus">
 <summary>
 <span class="pt-step-label">
-<span class="pt-step-title">Check Mod/Mod Settings Menu</span>
+<span class="pt-step-title">Review the Three Mod Menus</span>
 </span>
-</summary>	
+</summary>
 
-- These menus will come with toggles/settings for a wide variety of mods in the collection, not every mod will show here so you can typically expect to find around 20-30 mods listed that can be configured. Others might have config files to change (check mod page), or require specific mod versions that will need swapping out.
+Before you start a game, or decide to add a mod of your own, have a look
+through the three mod menus on the main menu:
+
+- **Mods**
+- **Mod Settings**
+- **Configure Mods**
+
+Just about anything you could want to tweak is already in there, whether
+that's increasing or reducing damage, changing carry limits, or adjusting
+survival meter degradation rates.
+
+!!! warning "Preem Config updates overwrite your settings"
+    Any time Preem Config is updated, it will overwrite settings you've
+    changed manually. Make a note of your changes, as you'll need to
+    re-apply them after the update.
+
+!!! info "Not every mod has settings"
+    Not every mod in the collection has configurable settings, so not all of
+    them will show up in these menus. You can typically expect to find around
+    20-30 mods listed. Others might have config files to change (check the mod
+    page), or require specific mod versions that will need swapping out.
 
 ??? example "📷 Show me"
     ![Main Menu Mods Options](../guides/assets/main_menu_mods.png){ width="500" }
@@ -118,7 +153,53 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
 	
 </details>
 
-<details class="pt-step" markdown="1" data-pt-step="5" id="vs_apartment">
+<details class="pt-step" markdown="1" data-pt-step="5" id="flashlight_night_vision">
+<summary>
+<span class="pt-step-label">
+<span class="pt-step-title">Flashlight, Night Vision and Dark Scenes</span>
+</span>
+</summary>
+
+Yes, choom, a flashlight and night vision are both built into the
+collection.
+
+| Keybind | What it does |
+|---|---|
+| ++ctrl+f++ | Flashlight |
+| ++ctrl+shift+f++ | Blinding flashlight |
+| ++p++ | Night vision |
+
+!!! info "Night vision needs the right eyes"
+    Night vision requires optics cyberware that has the feature, such as
+    Kiroshi optics.
+
+### Still too dark?
+
+If the flashlight and night vision aren't cutting it, you can brighten the
+shadows with Nova Optics:
+
+1. Open the CET menu and select **Nova Optics**.
+2. Expand **Exposure Overrides**.
+3. Tick **Override**.
+4. Raise the **Shadow boost amount** slider (the lower one) a little at a time.
+
+!!! tip "Less is more"
+    Use the smallest value you can get away with, so the visuals aren't harmed
+    and the flashlight and night vision still have a purpose. Around `1.0` is
+    a good reference.
+
+??? example "🎬 Watch: Nova Optics shadow boost"
+    Only the **Exposure Overrides** part (roughly the first 27 seconds) is
+    needed, you can ignore the settings changed after that.
+
+    <iframe src="https://streamable.com/e/5b2daj" title="Nova Optics shadow boost demo" loading="lazy" allow="fullscreen" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0"></iframe>
+
+    Video not loading? [Watch it on Streamable](https://streamable.com/5b2daj).
+    Thanks to **Cyanide** for letting us use it as an example!
+
+</details>
+
+<details class="pt-step" markdown="1" data-pt-step="6" id="vs_apartment">
 <summary>
 <span class="pt-step-label">
 <span class="pt-step-title">Enter Vs Apartment</span>
@@ -135,7 +216,7 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
 
 </details>
 
-<details class="pt-step" markdown="1" data-pt-step="6" id="interact_apartment_tv">
+<details class="pt-step" markdown="1" data-pt-step="7" id="interact_apartment_tv">
 <summary>
 <span class="pt-step-label">
 <span class="pt-step-title">Interact with Vs TV</span>
