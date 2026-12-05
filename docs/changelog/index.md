@@ -37,8 +37,8 @@ stay exactly as they are. Older revisions roll off into the
 <button type="button" class="pt-changelog-card" data-pt-changelog-open="changelog-current-buqwx3">
 <img class="pt-changelog-card-thumb" src="assets/preem_edition.webp" alt="">
 <span class="pt-changelog-card-body">
-<span class="pt-changelog-card-version">Preem Edition-31</span>
-<span class="pt-changelog-card-date">2026-12-01 · CP2077 2.5</span>
+<span class="pt-changelog-card-version">Preem Edition-32</span>
+<span class="pt-changelog-card-date">2026-12-05 · CP2077 2.5</span>
 <span class="pt-changelog-card-chips"><span class="pt-chip pt-chip--added">Added</span>
 <span class="pt-chip pt-chip--updated">Updated</span>
 <span class="pt-chip pt-chip--removed">Removed</span></span>
@@ -50,67 +50,65 @@ stay exactly as they are. Older revisions roll off into the
 
 <button type="button" class="pt-changelog-modal-close" data-pt-changelog-close aria-label="Close changelog">×</button>
 
-## Preem Edition-31
+## Preem Edition-32
 
 <span class="pt-chip pt-chip--added">Added</span>
 <span class="pt-chip pt-chip--updated">Updated</span>
 <span class="pt-chip pt-chip--removed">Removed</span>
 
-`2026-12-01` · Game Version `2.5` · Posted by **Choomba** · Synced from `#CPE`
+`2026-12-05` · Game Version `2.5` · Posted by **Choomba** · Synced from `#CPE`
 
 ### Added {: .pt-changelog-h-added }
 
-- [Axellysse -  Grunge Outfit](https://www.nexusmods.com/cyberpunk2077/mods/39220) (v1)
-- [Axellysse - Clear Overall Dress](https://www.nexusmods.com/cyberpunk2077/mods/39822) (v1)
-- [Dark Roots Hair Colors CCXL](https://www.nexusmods.com/cyberpunk2077/mods/40006) (v1)
-- [Extended Character Creation](https://www.nexusmods.com/cyberpunk2077/mods/39232) (v1.18.1)
-- [Freight Trains Unlocked](https://www.nexusmods.com/cyberpunk2077/mods/39532) (v1.0.0)
-- [HQ Holo Girl](https://www.nexusmods.com/cyberpunk2077/mods/11859) (v2.25)
-- [Kriostech Bombita Swimsuit - Archive XL](https://www.nexusmods.com/cyberpunk2077/mods/39709) (v1.0)
-- [Milfgaard ad extended or replaced](https://www.nexusmods.com/cyberpunk2077/mods/22903) (v1)
-- [Quickhack Sparks on Kill](https://www.nexusmods.com/cyberpunk2077/mods/38850) (v1.1)
-- [Replace the creepy food body AD from All Foods](https://www.nexusmods.com/cyberpunk2077/mods/37064) (v2)
-- [ReWIRE](https://www.nexusmods.com/cyberpunk2077/mods/36560) (v1.2.1)
-- [Talia Yang Custom Cyberware - VTK - Archive XL](https://www.nexusmods.com/cyberpunk2077/mods/39911) (v1.0)
-- [The Rescue - Wheelchair Scene Restored](https://www.nexusmods.com/cyberpunk2077/mods/39920) (v1.1)
+- [Basic Kiroshi Grey - CCXL Version](https://www.nexusmods.com/cyberpunk2077/mods/40453) (v1)
+- [CCXL - Body Scars - Fem](https://www.nexusmods.com/cyberpunk2077/mods/40376) (v1)
+- [Grenade Trajectory Preview Fix](https://www.nexusmods.com/cyberpunk2077/mods/40560) (v1.0.0)
+- [Heist Escape - Pedantic Correction](https://www.nexusmods.com/cyberpunk2077/mods/40197) (v1.0)
+- [Hold To Inspect](https://www.nexusmods.com/cyberpunk2077/mods/40410) (v1.0.0)
+- [Immersive Rippers - Dogtown](https://www.nexusmods.com/cyberpunk2077/mods/10255) (v1.3.1)
+- [N Vision 74 Hyundai NV74](https://www.nexusmods.com/cyberpunk2077/mods/40420) (v1.0.4)
+- [Natural Poses Unlocked - 2.3 Poses Retargets and Fixes](https://www.nexusmods.com/cyberpunk2077/mods/22839) (v2.5)
+- [Partial Eclipse - BG3 Hair for Female V CCXL](https://www.nexusmods.com/cyberpunk2077/mods/40601) (v1)
+- [Stats Screen Unlocked](https://www.nexusmods.com/cyberpunk2077/mods/40222) (v1.0.0)
+- [Tattoo 14 Fix](https://www.nexusmods.com/cyberpunk2077/mods/21245) (v1.0)
+- [Vehicle Manufacturers Resource](https://www.nexusmods.com/cyberpunk2077/mods/7855) (v1.1)
+- [Vik's Monitor Screen Fix E3 2018 Restoration](https://www.nexusmods.com/cyberpunk2077/mods/40338) (v1)
+- [What Troubles Little Angie](https://www.nexusmods.com/cyberpunk2077/mods/40490) (v1.0.0)
 
 ### Updated
 
-- [AKA Cosmetics](https://www.nexusmods.com/cyberpunk2077/mods/28187) (v1.10 → v1.11)
-- [AudioXL](https://www.nexusmods.com/cyberpunk2077/mods/33442) (v0.11.0 → v0.11.1)
-- [Christmas Trees](https://www.nexusmods.com/cyberpunk2077/mods/26089) (v1.09 → v1.10)
-- [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780) (v1.21.5 → v1.21.6)
-- [DEADLINK_Atelier Store](https://www.nexusmods.com/cyberpunk2077/mods/27589) (v12 → v13)
-- [Enemy Weapon Variety - More NPC Guns for Gangs and Corps Faction Weapon Loadouts](https://www.nexusmods.com/cyberpunk2077/mods/39009) (v1.1.1 → v1.1.2)
-- [Iconic Boar Carver](https://www.nexusmods.com/cyberpunk2077/mods/36413) (v1.0.0 → v1.0.2)
-- [Immersion Patch - Cyberpunk Story Quest Fixes](https://www.nexusmods.com/cyberpunk2077/mods/29152) (v1.21.3 → v1.22.1)
-- [Immersive Night City Fixes](https://www.nexusmods.com/cyberpunk2077/mods/20588) (v0.37 → v0.38)
-- [Immersive V Dialogue Expanded](https://www.nexusmods.com/cyberpunk2077/mods/24377) (v2.0.0 → v2.0.3)
-- [Improved Aldecaldos Camp](https://www.nexusmods.com/cyberpunk2077/mods/13821) (vchristmas-1.0.2 → v1.6.1)
-- [Inventory Adjustments Hub](https://www.nexusmods.com/cyberpunk2077/mods/19632) (v1.5 → v1.5.1)
-- [MedCenter tunnel fix](https://www.nexusmods.com/cyberpunk2077/mods/39154) (v1.0 → v1.1)
-- [Mod Settings](https://www.nexusmods.com/cyberpunk2077/mods/4885) (v0.2.35 → v0.2.38)
-- [Much Better AI](https://www.nexusmods.com/cyberpunk2077/mods/31402) (v3.1.1 → v3.21)
-- [NC Fashion Virtual Atelier](https://www.nexusmods.com/cyberpunk2077/mods/4805) (v10.1.n → v10.1.o)
-- [Preem Edition Config](https://www.nexusmods.com/cyberpunk2077/mods/33680) (v1.21 → v1.22)
-- [Preem Menu Background Blur  -  Pause Menu  -  Animated Snow](https://www.nexusmods.com/cyberpunk2077/mods/18382) (v1.4.0n → v1.3.0s)
-- [Quickhack Gore](https://www.nexusmods.com/cyberpunk2077/mods/39032) (v2.02 → v2.05)
-- [Real Vendor Names](https://www.nexusmods.com/cyberpunk2077/mods/4941) (v2.1.1 → v2.2.0)
-- [RedFunctions](https://www.nexusmods.com/cyberpunk2077/mods/32312) (v0.19.0 → v0.19.1)
-- [SneakyBlackCat Boutique](https://www.nexusmods.com/cyberpunk2077/mods/23646) (v14.0 → v15.0)
-- [Spawned NPC Post Combat Fix](https://www.nexusmods.com/cyberpunk2077/mods/32862) (v1.2 → v1.3)
-- [V Focus - Zoom Pan Tilt Rotate V in Inventory Wardrobe CC VA](https://www.nexusmods.com/cyberpunk2077/mods/33527) (v1.2.0 → v2.0.5)
-- [Valentino Cyber Arms for Masc and Fem V with support for UV and VTK body mods](https://www.nexusmods.com/cyberpunk2077/mods/15123) (v2.2.4 → v3.0.0)
-- [Vectors of Joi](https://www.nexusmods.com/cyberpunk2077/mods/25613) (v3.1 → v3.2)
-- [Veegee Shop 4](https://www.nexusmods.com/cyberpunk2077/mods/30021) (v1.1.4 → v1.1.6)
-- [Virtual Car Dealer](https://www.nexusmods.com/cyberpunk2077/mods/4454) (v2.3.0 → v3.0.1)
+- [Axellysse Virtual Atelier 2](https://www.nexusmods.com/cyberpunk2077/mods/28924) (v27 → v28)
+- [Character Creator UI Improvements](https://www.nexusmods.com/cyberpunk2077/mods/34310) (v1.1.0 → v1.1.1)
+- [Clothing Shadows Fix](https://www.nexusmods.com/cyberpunk2077/mods/39031) (v1.1 → v1.2)
+- [Cyberware Bonus Stats Fix](https://www.nexusmods.com/cyberpunk2077/mods/39119) (v1.0.3 → v1.0.4)
+- [DigitalVixen Core](https://www.nexusmods.com/cyberpunk2077/mods/28390) (v5.0.2 → v5.0.3)
+- [High Fashion Netrunner - more than 150 suits - regular and unzipped - toggleable arms and legs](https://www.nexusmods.com/cyberpunk2077/mods/9314) (v4.0.2 → v4.0.3)
+- [HUD Scaler](https://www.nexusmods.com/cyberpunk2077/mods/39094) (v1.0.1 → v1.0.2)
+- [Immersive V Dialogue Expanded](https://www.nexusmods.com/cyberpunk2077/mods/24377) (v2.0.3 → v2.0.4)
+- [Informative Healthbar](https://www.nexusmods.com/cyberpunk2077/mods/29625) (v1.15 → v1.16)
+- [Looting QoL](https://www.nexusmods.com/cyberpunk2077/mods/14730) (v2.1 → v2.2)
+- [Minimap Widgets](https://www.nexusmods.com/cyberpunk2077/mods/17477) (v3.1.7 → v3.3.0.0)
+- [Much Better AI](https://www.nexusmods.com/cyberpunk2077/mods/31402) (v3.21 → v3.3)
+- [Nova City 2 Custom Weather and Lighting - Exposure Overhaul](https://www.nexusmods.com/cyberpunk2077/mods/12490) (v2.3.2 → v2.5.1)
+- [Panam Conversations Addon](https://www.nexusmods.com/cyberpunk2077/mods/32507) (v1.2.0 → v1.2.1)
+- [Photomode UI Improvements](https://www.nexusmods.com/cyberpunk2077/mods/34353) (v1.5.1 → v1.5.2)
+- [PMU - Zwei x Rev - Boudoir Set](https://www.nexusmods.com/cyberpunk2077/mods/8053) (v2.31 → v2.5)
+- [PMU - Zwei x Rev - Fashion Set](https://www.nexusmods.com/cyberpunk2077/mods/7156) (v2.31 → v2.5)
+- [Preem Edition Config](https://www.nexusmods.com/cyberpunk2077/mods/33680) (v1.22 → v1.23)
+- [Quickhack Gore](https://www.nexusmods.com/cyberpunk2077/mods/39032) (v2.05 → v2.0.6)
+- [Raetelier 4 - Raenef's Atelier](https://www.nexusmods.com/cyberpunk2077/mods/28870) (v1.4 → v1.5)
+- [Ragdoll Physics Overhaul](https://www.nexusmods.com/cyberpunk2077/mods/3858) (v3.0 → v3.1)
+- [RedFileSystem](https://www.nexusmods.com/cyberpunk2077/mods/13378) (v0.16.0 → v0.16.1)
+- [RedFunctions](https://www.nexusmods.com/cyberpunk2077/mods/32312) (v0.19.1 → v0.20.0)
+- [ReWIRE](https://www.nexusmods.com/cyberpunk2077/mods/36560) (v1.2.1 → v1.3.0)
+- [Torrent Rain - Snow - Water - Lightning](https://www.nexusmods.com/cyberpunk2077/mods/37031) (v1.3.0 → v1.5.0)
+- [Virtual Car Dealer](https://www.nexusmods.com/cyberpunk2077/mods/4454) (v3.0.1 → v3.0.2)
+- [Zwei Custom PMU Pose Packs - Core](https://www.nexusmods.com/cyberpunk2077/mods/7165) (v2.31 → v2.5)
 
 ### Removed {: .pt-changelog-h-removed }
 
-- [0-Engine](https://www.nexusmods.com/cyberpunk2077/mods/27967) (v0.18.6)
-- [0-Engine Enhanced Mods](https://www.nexusmods.com/cyberpunk2077/mods/28443) (v1.0.0)
-- [Ray Traced Lighting Fixes](https://www.nexusmods.com/cyberpunk2077/mods/29720) (v0.5)
-- [Reds Logging Headers](https://www.nexusmods.com/cyberpunk2077/mods/18588) (v1.0.0)
+- [Cyber Neck for V -CCXL-](https://www.nexusmods.com/cyberpunk2077/mods/26675) (v2)
+- [Extended Character Creation](https://www.nexusmods.com/cyberpunk2077/mods/39232) (v1.18.1)
 
 </div>
 </dialog>
