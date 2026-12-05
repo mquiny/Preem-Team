@@ -4,7 +4,7 @@
    sub-pages by itself (only the left sidebar shows them, and only once
    you're already inside that section) -- this adds one for sections that
    have more than a single page, so e.g. hovering "Installation" from
-   anywhere on the site shows every install guide, not just after you've
+   anywhere on the site shows every installation page, not just after you've
    clicked into that section.
 
    SECTIONS below mirrors mkdocs.yml's nav tree by hand (same approach
@@ -29,16 +29,14 @@
 (function () {
   var SECTIONS = {
     "Installation": [
-      { label: "Installing the CPE Collection", href: "" },
-      { label: "Updating the CPE Collection", href: "updating_cpe_collection/" },
-      { label: "Installing the Subnautica 2 Collection", href: "subnautica2_collection/" },
-      { label: "Installing the Expedition 33 Collection", href: "expedition33_collection/" }
+      { label: "Install the PE Collection", href: "" },
+      { label: "Update the PE Collection", href: "updating_cpe_collection/" },
+      { label: "Post Install", href: "post_install/" }
     ],
     "Guides": [
       { label: "Guides", href: "" },
       { label: "Clean Install", href: "clean_install/" },
       { label: "Let's Go Nuclear", href: "nuclear_install/" },
-      { label: "First Boot", href: "first_time_boot/" },
       { label: "CET Setup", href: "cet_setup/" },
       { label: "Changing Your Body Mod", href: "changing_body_mod/" },
       { label: "How to Use Ultra Plus Mod", href: "ultra_plus_mod/" },

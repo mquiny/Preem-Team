@@ -30,12 +30,6 @@ beyond the basic [Installation](../installation/index.md) steps.
     The full wipe: Mod Remover plus deleting leftover folders from your
     Cyberpunk 2077 install by hand.
 
--   :material-tools:{ .lg .middle } **[First Boot](first_time_boot.md)**
-
-    ---
-
-    What to do during first boot.
-	
 -   :material-tools:{ .lg .middle } **[CET Setup](cet_setup.md)**
 
     ---

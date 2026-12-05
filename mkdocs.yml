@@ -93,15 +93,13 @@ nav:
   - Features: features/index.md
   - Commands: commands/index.md
   - Installation:
-      - installation/index.md
-      - Updating the CPE Collection: installation/updating_cpe_collection.md
-      - Installing the Subnautica 2 Collection: installation/subnautica2_collection.md
-      - Installing the Expedition 33 Collection: installation/expedition33_collection.md
+      - Install the PE Collection: installation/index.md
+      - Update the PE Collection: installation/updating_cpe_collection.md
+      - Post Install: installation/post_install.md
   - Guides:
       - guides/index.md
       - Clean Install: guides/clean_install.md
       - Let's Go Nuclear: guides/nuclear_install.md
-      - First Boot: guides/first_time_boot.md
       - CET Setup: guides/cet_setup.md
       - Changing Your Body Mod: guides/changing_body_mod.md
       - How to Use Ultra Plus Mod: guides/ultra_plus_mod.md
@@ -155,6 +153,7 @@ plugins:
 
 hooks:
   - scripts/pt_mdx_block_html.py
+  - scripts/pt_nav_listed_index.py
 
 markdown_extensions:
   - abbr
@@ -214,5 +213,5 @@ extra_javascript:
   - javascripts/spawn-commands.js?v=1
   - javascripts/mod-history.js?v=1
   - javascripts/config-version-history.js?v=1
-  - javascripts/nav-dropdown.js?v=3
+  - javascripts/nav-dropdown.js?v=4
   - javascripts/nav-tabs-scroll.js?v=1

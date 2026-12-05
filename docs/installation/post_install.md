@@ -1,15 +1,15 @@
 ---
-title: First time booting - After collection install
-description: What to do when after you install the collection.
+title: Post Install
+description: What to do after you install the collection.
 ---
 
-# First Time Boot // What do I do now?
+# POST INSTALL // WHAT DO I DO NOW?
 
 > `> loading directory....`
 > `> what do i do now chief?`
 
 <div class="pt-mascot" markdown="1">
-![Judy Alvarez](assets/judy3.png)
+![Judy Alvarez](../guides/assets/judy3.png)
 </div>
 
 Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me walk you through what you should expect when you first load up this raw BD.
@@ -44,7 +44,7 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
 - If you have previously set keybinds and don't want to lose them, open up bindings.json in the directory below, search for "overlay_key", and set the value after the : to 0"
 
 ??? example "📷 Show me"
-    ![CET Key Bind](assets/cetsetbind.png){ width="500" }
+    ![CET Key Bind](../guides/assets/cetsetbind.png){ width="500" }
 
 </details>
 
@@ -60,7 +60,7 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
     Many mods will not be editable until you load a save up, so if you want access to change all the settings in CET menu load a save file and then open it up
 
 ??? example "📷 Show me"
-    ![CET Menu](assets/checkcetmenu.png){ width="500" }
+    ![CET Menu](../guides/assets/checkcetmenu.png){ width="500" }
 	
 </details>
 
@@ -94,7 +94,7 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
     ```
 	
 ??? example "📷 Show me"
-    ![Using CET Menu](assets/using_cet_menu.png){ width="500" }
+    ![Using CET Menu](../guides/assets/using_cet_menu.png){ width="500" }
 	
 </details>
 
@@ -108,13 +108,13 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
 - These menus will come with toggles/settings for a wide variety of mods in the collection, not every mod will show here so you can typically expect to find around 20-30 mods listed that can be configured. Others might have config files to change (check mod page), or require specific mod versions that will need swapping out.
 
 ??? example "📷 Show me"
-    ![Main Menu Mods Options](assets/main_menu_mods.png){ width="500" }
+    ![Main Menu Mods Options](../guides/assets/main_menu_mods.png){ width="500" }
 	
 ??? example "📷 Show me"
-    ![Mods Menu](assets/mod_menu.png){ width="500" }
+    ![Mods Menu](../guides/assets/mod_menu.png){ width="500" }
 	
 ??? example "📷 Show me"
-    ![Mods Settings Menu](assets/mod_settings_menu.png){ width="500" }
+    ![Mods Settings Menu](../guides/assets/mod_settings_menu.png){ width="500" }
 	
 </details>
 
@@ -128,10 +128,10 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
 - Entering Vs apartment will be a trigger for many mods (mainly deceptious core), simply enter Vs apartment and a popup and a few text messages will come up with confirmation.
 
 ??? example "📷 Show me"
-    ![Enter Vs Apartment](assets/enter_vs_apartment.png){ width="500" }
+    ![Enter Vs Apartment](../guides/assets/enter_vs_apartment.png){ width="500" }
 	
 ??? example "📷 Show me"
-    ![Deceptious Text Messages](assets/decep_confirm.png){ width="500" }	
+    ![Deceptious Text Messages](../guides/assets/decep_confirm.png){ width="500" }	
 
 </details>
 
@@ -147,6 +147,6 @@ Hey, choom. It's Judy, so I see you've got yourself a Preem collection, let me w
     - This might not trigger if no mods are activated this way, so if you do switch on the TV and nothing appears this is normal. As no mods that require TV activation are present
 
 ??? example "📷 Show me"
-    ![Interacting Vs TV](assets/apartment_tv.png){ width="500" }	
+    ![Interacting Vs TV](../guides/assets/apartment_tv.png){ width="500" }	
 	
 </details>

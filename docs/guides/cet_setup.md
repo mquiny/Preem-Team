@@ -37,7 +37,7 @@ and configured correctly.
 ## Opening the console
 
 1. Launch the game with the collection installed.
-2. From the main menu or in-game, press the default bind: `` ` `` (backtick) or `~`. Or whatever key you used when the [First Boot - Set CET Keybinds](https://mquiny.github.io/Preem-Team/guides/first_time_boot/) prompt appeared "
+2. From the main menu or in-game, press the default bind: `` ` `` (backtick) or `~`. Or whatever key you used when the [Post Install - Set CET Keybinds](../installation/post_install.md#set_cet_binds) prompt appeared "
 3. The CET overlay should appear over the game, dimming the background.
 
 - [ ] Console opens with the default hotkey or the hotkey you set

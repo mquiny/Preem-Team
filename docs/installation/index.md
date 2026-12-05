@@ -1,6 +1,6 @@
 ---
-title: Installing the CPE Collection
-description: Step-by-step installation guide for the Preem Team CPE collection.
+title: Install the PE Collection
+description: Step-by-step installation guide for the Preem Team PE collection.
 ---
 
 # INSTALLATION // JACKING IN

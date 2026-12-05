@@ -1,9 +1,9 @@
 ---
-title: Updating the CPE Collection
-description: Guide for updating an existing Preem Team CPE collection install.
+title: Update the PE Collection
+description: Guide for updating an existing Preem Team PE collection install.
 ---
 
-# CPE // UPDATING
+# PE // UPDATING
 
 > `> INITIATING SETUP SEQUENCE...`
 > `> TARGET: EXISTING INSTALL, LATEST REVISION`
