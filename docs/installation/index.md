@@ -275,6 +275,24 @@ you're not sure whether to worry about it.
 
     ![Mod Installed But May Need Manual Adjustment popup](assets/manual_adjustment.png){ width="500" }
 
+## Moving your save away from Preem Edition
+
+Saves made while Preem Edition is installed can depend on **Nova City 2**, the
+custom weather and lighting mod in the collection. If you want to take your
+save to a different collection, or play without Preem Edition, it will **not
+load properly** unless you follow the steps below first.
+
+!!! warning "Saves made during one of Nova City's weathers crash on load without it"
+    If you're removing Nova City, install the **Nova City Uninstall** file in
+    its place (and keep RED4ext) so those saves load as sunny instead.
+
+1. Download **Nova City Uninstall** from the
+   [Nova City files page](https://www.nexusmods.com/cyberpunk2077/mods/12490?tab=files).
+2. Install it **in place of** Nova City 2 (remove Nova City 2 first).
+3. Keep **RED4ext** installed.
+4. Load your save once to confirm it opens (the weather will be sunny).
+   After that, you can move it to your other collection.
+
 <div class="pt-flavor">
 "First rule of netrunning: always know your exit. Second rule: always back up your save." - Preem Team install notes
 </div>
