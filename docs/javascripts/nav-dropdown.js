@@ -36,6 +36,7 @@
     "Guides": [
       { label: "Guides", href: "" },
       { label: "Clean Install", href: "clean_install/" },
+      { label: "How to Downgrade", href: "downgrading/" },
       { label: "Let's Go Nuclear", href: "nuclear_install/" },
       { label: "CET Setup", href: "cet_setup/" },
       { label: "Changing Your Body Mod", href: "changing_body_mod/" },
