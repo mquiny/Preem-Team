@@ -522,23 +522,284 @@ Everything is in the **Redscript Configuration Framework** hub:
 </div>
 </dialog>
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-judyconversations" data-tags="judy alvarez romance conversations dialogue">
-<span class="pt-mod-card-name">Judy Conversations Addon</span>
-<span class="pt-mod-card-tagline">More conversations with Judy Alvarez.</span>
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-simplexp" data-tags="xp experience level street cred skills progression multiplier slower levelling config">
+<span class="pt-mod-card-name">Simple XP Multiplier</span>
+<span class="pt-mod-card-tagline">Slower levelling in Preem Edition, adjustable to taste.</span>
 </button>
 
-<dialog class="pt-feature-modal" id="mod-judyconversations" markdown="1">
+<dialog class="pt-feature-modal" id="mod-simplexp" markdown="1">
 <div class="pt-feature-modal-inner" markdown="1">
 <button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">Judy Conversations Addon</p>
+<p class="pt-mod-modal-title">Simple XP Multiplier</p>
 <div class="pt-mod-tabs" markdown="1">
 
 <section class="pt-mod-tab" data-label="Overview" markdown="1">
 
-More time with Judy Alvarez: new conversations that add to her story
-and your relationship with her.
+Sets how fast you earn each type of XP. A multiplier of **1.0** is the same as
+the unmodded game, and **2.0** doubles it. Preem Edition turns it down so you
+level up more slowly.
 
-- **Mod page:** [Judy Conversations Addon on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31463)
+### Preem Edition's values
+| XP type | Multiplier |
+| --- | --- |
+| Level | **0.6×** |
+| Street Cred | **0.3×** |
+| Headhunter, Netrunner, Shinobi, Solo and Engineer skills | **0.6×** |
+
+<span class="pt-feature-caption">Set by the PE Config Mod. See the [Config page](../config/index.md) for all of its changes.</span>
+
+- **Mod page:** [Simple XP Multiplier on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/3136), by [rmk1234](https://www.nexusmods.com/cyberpunk2077/users/84555803)
+
+</section>
+
+<section class="pt-mod-tab" data-label="Changing it" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/simple_xp_multiplier.webp" alt="Simple XP Multiplier sliders under the RMK Mods tab">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Open the **Mods** menu and look under the **RMK** or **RMK MODS** tab. You can
+change the values at any time, even mid-game.
+
+- **Combat XP** is rounded down on every hit, so weapons that do lots of small
+  hits (shotguns, for example) won't change as much.
+
+<span class="pt-feature-caption">Image by [rmk1234](https://www.nexusmods.com/cyberpunk2077/users/84555803), from the mod page. The values in it are an example, not Preem Edition's.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-saysomething" data-tags="v voice dialogue thank you goodbye vendors manners immersion">
+<span class="pt-mod-card-name">Say Something Damn It</span>
+<span class="pt-mod-card-tagline">V finally says thanks and goodbye.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-saysomething" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Say Something Damn It</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/say_something_title.webp" alt="V saying "Thank you" after dealing with a vendor">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+No more silent walk-offs. V says a short, natural line after doing business or
+leaving someone's place, using the game's own voice lines in every spoken
+language.
+
+- **Vendors:** V says thanks when you close their menu, and may say goodbye as
+  you leave.
+- **Friends and others:** V may say bye to Judy, Misty, Kerry, River, Panam and
+  the Aldecaldos, fixers and more.
+- **Mod page:** [Say Something Damn It on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/22228), by [anygoodname](https://www.nexusmods.com/cyberpunk2077/users/105393778)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Turning it on" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/say_something_settings.webp" alt="Say Something Damn It options in the Mods menu">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+The mod needs activating once per playthrough. It happens by itself when you
+visit one of V's Night City apartments (the Dogtown hideout doesn't count), or
+you can call Regina Jones and hang up.
+
+- The settings menu shows **Talking Support is Active** once it's on.
+- Loading a save from before that means activating it again.
+
+<span class="pt-feature-caption">Images by [anygoodname](https://www.nexusmods.com/cyberpunk2077/users/105393778), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-noncanonromances" data-tags="romance panam judy kerry river fem v masc v relationships sun ending">
+<span class="pt-mod-card-name">Non-Canon Romances Enhanced</span>
+<span class="pt-mod-card-tagline">Opens up romances the base game locks to one V.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-noncanonromances" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Non-Canon Romances Enhanced</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/noncanon_romances_title.webp" alt="Non-Canon Romances Enhanced title image showing Panam">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds animation support for non-canon romances in several scenes, and an easy
+menu to turn them on. Canon romances aren't affected.
+
+- **Endings:** all four partners' penthouse scenes in The Sun ending work with
+  either V, as does holding Judy in The Star ending for masc V.
+- **Panam:** fem V gets a separate version of her romance scene.
+- **Mod page:** [Non-Canon Romances Enhanced on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/20466), by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Turning it on" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/noncanon_romances_settings.webp" alt="Partner settings with a toggle to let masc V romance River">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Load a save, open **Non-Canon Romances Enhanced** in the Mods menu and switch on
+the partners you want. All are off by default, and the choice is stored per save.
+
+- In-game text isn't rewritten, so some messages may use the wrong pronouns for
+  V.
+
+<span class="pt-feature-caption">Images by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-hangoutromances" data-tags="hangout romance partner apartment date panam judy river kerry make love">
+<span class="pt-mod-card-name">Hangout Romances</span>
+<span class="pt-mod-card-tagline">Adds a romantic option to apartment hangouts with your partner.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-hangoutromances" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Hangout Romances</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/hangout_romances_option.webp" style="width: auto; max-width: 100%; display: block; margin-inline: auto;" alt="The Make love option during an apartment hangout">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds a romance option to hangouts, so you can enjoy intimate moments with your
+partner again.
+
+1. Invite your partner to your apartment. The mod is on automatically.
+2. Take a shower and cuddle with your partner.
+3. Choose **Make love** when the option appears.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/hangout_romances_balcony.webp" style="width: auto; max-width: 100%; display: block; margin-inline: auto;" alt="Judy at the apartment railing during a hangout">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+The scene counts as sleeping: afterwards you wake up in bed, which ends the
+date.
+
+- **Mod page:** [Hangout Romances on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/18972), by [sfasvafvadevrtar](https://www.nexusmods.com/cyberpunk2077/users/137133258) (Nexus asks you to verify your age to view it)
+
+<span class="pt-feature-caption">Images by [sfasvafvadevrtar](https://www.nexusmods.com/cyberpunk2077/users/137133258), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Settings" markdown="1">
+
+Optional. Enter any of these into the **CET console**.
+
+**Shorter scenes**, with some parts cut:
+
+```lua
+Game.GetQuestsSystem():SetFactStr("a3_hangout_romances_short", 1)
+```
+
+**Turn off moaning** in the Joytoy scenes:
+
+```lua
+Game.GetQuestsSystem():SetFactStr("a3_hangout_romances_moans", 1)
+```
+
+**Joytoy animations:** `1` for male, `2` for female, `0` to follow your V:
+
+```lua
+Game.GetQuestsSystem():SetFactStr("a3_hangout_romances_anim_type", 1)
+```
+
+**Shorter ending for Panam**, without the cigarette:
+
+```lua
+Game.GetQuestsSystem():SetFactStr("a3_hangout_romances_panam_shorter", 1)
+```
+
+**No time skip prompt** after the scene:
+
+```lua
+Game.GetQuestsSystem():SetFactStr("a3_hangout_romances_time", 1)
+```
+
+**No extra scene lights:**
+
+```lua
+Game.GetQuestsSystem():SetFactStr("a3_hangout_romances_lights", 1)
+```
+
+</section>
+
+<section class="pt-mod-tab" data-label="Troubleshooting" markdown="1">
+
+If **Make love** doesn't appear, run this in the CET console during a hangout:
+
+```lua
+print(Game.GetQuestsSystem():GetFactStr("a3_hangout_romances_running"))
+```
+
+| Result | Meaning |
+| --- | --- |
+| `0` | The mod hasn't run, or the scene has ended |
+| `1` | Active, waiting for the scene to launch and a hangout partner |
+| `2` | Active, waiting for the hangout conditions |
+
+For every condition and whether you've met it:
+
+```lua
+Game.HangoutsRomancesDebug()
+```
 
 </section>
 
@@ -587,12 +848,52 @@ Switches back to first person instantly whenever you want it in the CET Menu.
 </div>
 </dialog>
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-autodriveenhanced" data-tags="auto drive autodrive vehicle car passenger back seat switch seats window shooting driving">
+<span class="pt-mod-card-name">Auto Drive Enhanced</span>
+<span class="pt-mod-card-tagline">Ride in any seat and let the car do the driving.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-autodriveenhanced" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Auto Drive Enhanced</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/auto_drive_enhanced.webp" alt="Riding in the passenger seat while Auto Drive is in free roam">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Switch seats** with ++v++ (controller: press ++"X / Square"++ and
+  ++"A / Cross"++ together).
+- **Get in the back** by interacting with your vehicle's rear door.
+- **Lean out of the window** by drawing a weapon in a passenger or back seat.
+- **Start Auto Drive** from a passenger or back seat.
+- **Scanner friendly:** accelerating or braking while scanning no longer turns
+  Auto Drive off.
+- **Mod Settings:** lift some of Auto Drive's restrictions (combat, player
+  vehicles only, vehicle health, valid lane) or try a different driving AI
+  (experimental).
+- **Mod page:** [Auto Drive Enhanced on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/23157), by [noborudesu](https://www.nexusmods.com/cyberpunk2077/users/3659521)
+
+<span class="pt-feature-caption">Image by [noborudesu](https://www.nexusmods.com/cyberpunk2077/users/3659521), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
 </div>
 </details>
 
 <!-- ===================================================================== -->
 <details class="pt-mod-group" open markdown="1">
-<summary><span class="pt-mod-group-icon">🚗</span><span class="pt-mod-group-name">Vehicles</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
+<summary><span class="pt-mod-group-icon">🚗</span><span class="pt-mod-group-name">Vehicles & Driving</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
 <button type="button" class="pt-mod-card" data-pt-feature-open="mod-supra" data-tags="car toyota tuner">
@@ -620,6 +921,192 @@ Cruise around the City of Dreams in style.
 
 </div>
 </div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-gpsimprovements" data-tags="gps navigation route pathfinding highway driving map minimap">
+<span class="pt-mod-card-name">GPS Improvements</span>
+<span class="pt-mod-card-tagline">Routes that take the faster road, not just the shortest one.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-gpsimprovements" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">GPS Improvements</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/gps_improvements.webp" alt="A red car on a Night City highway heading towards City Center">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Sick of the GPS sending you zig-zagging down every side street? The base game
+always picks the shortest route, no matter what. This mod makes it favour
+highways and large roads instead, so you get where you're going faster.
+
+- **Driving only:** it changes your vehicle's navigation. Walking routes are
+  left alone.
+- **Tweakable:** the route weighting can be edited in `GPSImprovements.ini`.
+- **Mod page:** [GPS improvements - Faster not shorter navigation on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40659), by [KanarieWilfried](https://www.nexusmods.com/cyberpunk2077/users/5912278)
+
+<span class="pt-feature-caption">Image by [KanarieWilfried](https://www.nexusmods.com/cyberpunk2077/users/5912278), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-ncto" data-tags="traffic ncto vehicles gangs ncpd taxi delamain bus districts modded cars streets">
+<span class="pt-mod-card-name">Night City Traffic Overhaul</span>
+<span class="pt-mod-card-tagline">Shape what drives the streets, district by district.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-ncto" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Night City Traffic Overhaul</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Model your own vision of Night City's streets, with every district tuned to
+your taste. Fill them with dangerous gangers, step up the NCPD presence for an
+oppressive feel, add public transport and utility vehicles for a calmer,
+prettier city, or all of it at once.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/ncto_districts.webp" alt="A busy Night City road full of varied cars and buses">
+</div>
+
+<span class="pt-feature-caption">Image by [cradilyex](https://www.nexusmods.com/cyberpunk2077/users/185475933), from the mod page.</span>
+
+- **Mod page:** [Night City Traffic Overhaul on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/25552), by [cradilyex](https://www.nexusmods.com/cyberpunk2077/users/185475933)
+
+</section>
+
+<section class="pt-mod-tab" data-label="Customisation" markdown="1">
+
+Each district has a slider for every kind of vehicle that can spawn there:
+gang vehicles on their turf, NCPD patrols, taxi cabs, Delamains, buses,
+utility vehicles and your modded vehicles.
+
+- **1** is very rare and **20** is very common. Set a gang to 20 and driving
+  through their turf becomes a nightmare.
+- Each value is that vehicle's weight in the street's spawn pool.
+- Apply your settings, then **load a save** for them to take effect.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/ncto_settings.webp" alt="Mod settings showing vehicle sliders for the Japantown district">
+</div>
+
+<span class="pt-feature-caption">Image by [cradilyex](https://www.nexusmods.com/cyberpunk2077/users/185475933), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Modded vehicles" markdown="1">
+
+You can put your own modded vehicles into traffic, district by district.
+
+1. Open `r6/scripts/NightCityTrafficOverhaul/NCTOmoddedVehicles.reds`.
+2. Add the vehicle's entity name (for example
+   `Vehicle.oranje3_militech_legatus`) to the district lists, keeping the
+   format that's there.
+3. Adjust the Modded Vehicles sliders for each district in the mod settings.
+
+The author's full instructions are in the sticky post on the Nexus page.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/ncto_modded.webp" alt="A modded Militech vehicle driving through the Badlands">
+</div>
+
+<span class="pt-feature-caption">Image by [cradilyex](https://www.nexusmods.com/cyberpunk2077/users/185475933), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Performance" markdown="1">
+
+- The performance impact is negligible.
+- Vehicles are added each time the game loads, so there's no cost while you play.
+- Some modded vehicles can affect performance on their own.
+- Heavy traffic with lots of occupied vehicles and street fights needs more
+  from your PC. If your system handles the base game, you should be fine.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Credits" markdown="1">
+
+By [cradilyex](https://www.nexusmods.com/cyberpunk2077/users/185475933). The mod repurposes the traffic replacement system from **Taxi
+Work in Night City** by RollermineC, shared with permission, and the author
+gives them full credit for that stable, smooth base.
+
+The author also thanks Katane1991 and TheRealGibbon for their support,
+Roms8313 for knowledge and tools that helped shape the traffic, and the
+RedMod Wiki, WolvenKit and Red Hot Tools.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-reacttohorn" data-tags="horn honk pedestrians traffic dodge vehicles driving get out of my way">
+<span class="pt-mod-card-name">React To Horn</span>
+<span class="pt-mod-card-tagline">Honk, and Night City gets out of your way.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-reacttohorn" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">React To Horn</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/react_to_horn.webp" alt="Pedestrians moving aside from a car on the pavement">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **On the pavement:** honk and pedestrians dodge out of the way.
+- **Off the pavement:** they walk off, run or have words with you.
+- **Other drivers:** they panic, honk back or shout.
+- **Mod page:** [React To Horn - Get out of my way NPC on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/16965), by [CozmiNU](https://www.nexusmods.com/cyberpunk2077/users/25354714)
+
+<span class="pt-feature-caption">Image by [CozmiNU](https://www.nexusmods.com/cyberpunk2077/users/25354714), from the mod page (cropped).</span>
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Settings" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/react_to_horn_settings.webp" alt="React To Horn options in the Mods menu">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Radius, intensity, type of reaction and how likely it is can all be set in the
+**Mods** menu.
+
+- There are also joke options, such as exploding things with your horn. The
+  author warns that popping tyres might crash your game.
+
+<span class="pt-feature-caption">Image by [CozmiNU](https://www.nexusmods.com/cyberpunk2077/users/25354714), from the mod page.</span>
+
+</div>
+</div>
+
 </section>
 
 </div>
@@ -670,6 +1157,294 @@ a **Cyberdeck, Sandevistan and Berserk at the same time**.
 - **Sandevistan:** the ability key (while not blocking, if you also have Berserk).
 - **Berserk:** the ability key while blocking, if you also have a Sandevistan.
 - **Overclock:** hold the ability key (or press the left stick while scanning on a controller).
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-quickhackloadouts" data-tags="quickhacks netrunner cyberdeck loadouts presets save load stealth combat quality of life">
+<span class="pt-mod-card-name">Quickhack Loadouts</span>
+<span class="pt-mod-card-tagline">Swap your whole set of quickhacks in one click.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-quickhackloadouts" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Quickhack Loadouts</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/quickhack_loadouts_demo.webp" alt="Saving and loading sets of quickhacks from the loadout list">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+No more changing quickhacks one at a time every time you want to switch from
+combat to stealth. Save each set as a loadout and swap in one click.
+
+- **6 loadout slots:** click a slot's title and type to rename it. On a
+  controller, turn on the preset-name dropdowns in **Mod Settings** instead.
+  The animation shows the first release, which had 5 slots.
+- **Save:** stores your equipped quickhacks and the slot's name. You can
+  overwrite a slot at any time.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/quickhack_loadouts_tooltip.webp" style="width: auto; max-width: 100%; display: block; margin-inline: auto;" alt="Tooltip over a Load button listing the quickhacks in the Stealth loadout">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Load:** equips that set in the order you saved it. Hover over the button to
+  see what's in it first.
+- **Unequip All:** removes every equipped quickhack.
+- **Loot notifications:** a stack of them in the bottom right while swapping is
+  normal. The base game does the same, one at a time.
+- **Mod page:** [Quickhack Loadouts on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/11682), by [rmk1234](https://www.nexusmods.com/cyberpunk2077/users/84555803)
+
+<span class="pt-feature-caption">Images by [rmk1234](https://www.nexusmods.com/cyberpunk2077/users/84555803), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+</div>
+</details>
+
+<!-- ===================================================================== -->
+<details class="pt-mod-group" open markdown="1">
+<summary><span class="pt-mod-group-icon">📊</span><span class="pt-mod-group-name">Interface & HUD</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
+<div class="pt-mod-grid" markdown="1">
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-statsscreen" data-tags="stats character screen build quickhacks netrunner cyberware sandevistan damage armor health crit ui">
+<span class="pt-mod-card-name">Stats Screen Unlocked</span>
+<span class="pt-mod-card-tagline">See what your build really does, with two new tabs of stats.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-statsscreen" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Stats Screen Unlocked</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+The base game's Stats screen has 31 stats on 4 tabs. None of them cover your
+Operating System cyberware, there isn't enough to work out whether a stealth
+hit will kill, and your netrunner numbers are nowhere to be seen. Stats
+Screen Unlocked adds **2 new tabs and 100 more rows**.
+
+- **Works with:** Cyberware-EX and its extra OS slots, and [Cyberware Bonus Stats Fix](https://www.nexusmods.com/cyberpunk2077/mods/39119). Both are in the collection.
+- **Mod page:** [Stats Screen Unlocked on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40222), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</section>
+
+<section class="pt-mod-tab" data-label="Quickhacks" markdown="1">
+
+RAM, RAM recovery, quickhack slots, max queue, spread range and trace time,
+plus Overclock duration and cooldown, quickhack damage and crits, durations,
+upload times and RAM costs.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/stats_screen_quickhacks.webp" alt="The new Quickhacks tab on the character stats screen">
+</div>
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Cyberware" markdown="1">
+
+Sandevistan, Berserk, Kerenzikov, Optical Camo, Second Heart and Projectile
+Launcher: duration, cooldown, time slow and charges. Each implant only shows
+while it's equipped.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/stats_screen_cyberware.webp" alt="The new Cyberware tab on the character stats screen">
+</div>
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="More stats" markdown="1">
+
+### Fuller Damage, Armor, Health and Other tabs
+
+- **Damage:** weakspot, elemental, damage over time, grenade and vehicle damage.
+- **Defence:** damage reduction per type, Pain Editor, and how much of each hit your armor blocks.
+- **Everything else:** health item charges, regen, reload, recoil and vendor prices.
+
+Key stats like mitigation and armor reduction always show. Bonus rows appear
+once you have the bonus.
+
+### Your weapon, counted right
+
+Crit Chance and Crit Damage show your own numbers, with a second row adding
+the weapon in your hands.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-dynamicwantedstars" data-tags="wanted stars police ncpd barghest badlands dogtown hud minimap colour color">
+<span class="pt-mod-card-name">Dynamic Wanted Stars</span>
+<span class="pt-mod-card-tagline">Your wanted stars change colour with who's coming after you.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-dynamicwantedstars" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Dynamic Wanted Stars</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/dynamic_wanted_stars_title.webp" alt="Dynamic Wanted Stars title card showing green, blue and yellow wanted stars">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Wanted stars change colour as you move around, based on who responds in that
+area.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/dynamic_wanted_stars_areas.webp" alt="Wanted stars next to the minimap: green in Dogtown, blue in Night City, yellow in the Badlands">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Dogtown:** green
+- **Night City:** blue
+- **Badlands:** yellow
+- **Mod page:** [Dynamic Wanted Stars on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/15449), by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609)
+
+<span class="pt-feature-caption">Images by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-scannablestash" data-tags="stash weapons wall scan iconic apartment collection checklist">
+<span class="pt-mod-card-name">Scannable Stash</span>
+<span class="pt-mod-card-tagline">Scan your weapon wall to see what's there and what's missing.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-scannablestash" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Scannable Stash</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/scannable_stash_rifle.webp" alt="Scanning the Psalm 11:6 assault rifle on the stash wall">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Scan the weapons displayed in any of V's stashes: H10, the motel, Japantown,
+Corpo Plaza and The Glen.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/scannable_stash_pistol.webp" alt="Scanning La Chingona Dorada, Jackie's pistol">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Weapons you have:** show their name, type and iconic description.
+- **Empty slots:** show the name of the weapon that belongs there, so you know
+  what you're still missing.
+- **Languages:** uses the game's own text, so every language works.
+- **Mod page:** [Scannable Stash on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31128), by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601)
+
+<span class="pt-feature-caption">Images by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-examineanything" data-tags="examine inspect loot props rotate zoom items clothing weapons junk">
+<span class="pt-mod-card-name">Examine Anything</span>
+<span class="pt-mod-card-tagline">Pick things up with your eyes: rotate and zoom on almost anything.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-examineanything" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Examine Anything</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Pulls an item into a clean, focused view you can rotate with the mouse and
+zoom with the scroll wheel. Nothing in the world is moved or changed.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/x27zlfBM4Us" title="Examine Anything" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Mod page:** [Examine Anything on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/32335), by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609)
+
+</section>
+
+<section class="pt-mod-tab" data-label="How to use" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/examine_anything_prompt.webp" alt="Examine prompt next to Take and Eat on a burrito">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Loot** (clothing, weapons, food, junk): press ++g++ (controller: ++"L3"++) on
+the new **Examine** prompt next to Take or Equip.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/examine_anything_prop.webp" alt="Rotating a small dragon sculpture picked from a shop display">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Decorations you can't pick up:** hold zoom (right mouse button, or
+++"LT"++) on one until the Examine prompt appears.
+
+- The list of props is picked by hand, so not everything offers it.
+- Keys and options can be changed in **Mod Settings**.
+
+<span class="pt-feature-caption">Images by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609), from the mod page.</span>
+
+</div>
+</div>
 
 </section>
 
@@ -1016,6 +1791,403 @@ Most of the faction behaviours can be adjusted in the mod's settings.
 </div>
 </dialog>
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-grenadebounce" data-tags="grenades physics surfaces sound audio throwing">
+<span class="pt-mod-card-name">Immersive Grenade Bounce</span>
+<span class="pt-mod-card-tagline">Every surface gives your grenade its own bounce and sound.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-grenadebounce" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Immersive Grenade Bounce</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+In the base game, grenades treat every surface the same: metal, concrete,
+grass or trash bags, they all bounce the same height and distance. This mod
+gives different surfaces their own bounce and their own sound.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/WZLkfV_mmkQ" title="Immersive Grenade Bounce video by dnbnhlp" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Pairs with:** [Grenade Trajectory Preview Fix](https://www.nexusmods.com/cyberpunk2077/mods/40560), also in the collection, so the aim line follows these bounces off walls.
+- **Mod page:** [Immersive Grenade Bounce on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40651), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Videos and images by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Bounce" markdown="1">
+
+### Hard and springy
+
+Car tyres and rubber bounce the most, then metal and glass. Concrete, stone,
+tiles and asphalt keep a solid bounce. Wood, plastic and wet floors are a
+little softer.
+
+### Soft and sticky
+
+Dirt, sand, grass and leaves take the bounce out. Mud stops a grenade almost
+dead. Carpet, trash bags, cardboard and padded furniture catch it too.
+
+### Enemy grenades too
+
+Grenades thrown by NPCs bounce and sound by the same rules.
+
+### Before and after
+
+Drag across each image to compare.
+
+<p class="pt-compare-title">Throwing onto sand</p>
+<div class="pt-compare">
+<img class="pt-feature-modal-img" data-src="assets/grenade_bounce_sand_after.webp" alt="A grenade aimed across sand, with the mod">
+<img class="pt-feature-modal-img pt-compare-before" data-src="assets/grenade_bounce_sand_before.webp" alt="A grenade aimed across sand, without the mod">
+<span class="pt-compare-tag pt-compare-tag--before">Before</span>
+<span class="pt-compare-tag pt-compare-tag--after">After</span>
+<input type="range" min="0" max="100" value="50" data-pt-compare-range aria-label="Throwing onto sand: drag to compare before and after">
+</div>
+
+<p class="pt-compare-title">Throwing into wetland</p>
+<div class="pt-compare">
+<img class="pt-feature-modal-img" data-src="assets/grenade_bounce_wetland_after.webp" alt="A grenade aimed over wetland, with the mod">
+<img class="pt-feature-modal-img pt-compare-before" data-src="assets/grenade_bounce_wetland_before.webp" alt="A grenade aimed over wetland, without the mod">
+<span class="pt-compare-tag pt-compare-tag--before">Before</span>
+<span class="pt-compare-tag pt-compare-tag--after">After</span>
+<input type="range" min="0" max="100" value="50" data-pt-compare-range aria-label="Throwing into wetland: drag to compare before and after">
+</div>
+
+<span class="pt-feature-caption">Images by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Sound" markdown="1">
+
+Different surfaces each make their own sound when a grenade hits them. These
+are sounds CD Projekt Red designed for the game but doesn't use here.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/3W2h4wLazgM" title="Immersive Grenade Bounce surface sounds by dnbnhlp" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+<span class="pt-feature-caption">Video by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-holdtoinspect" data-tags="weapon gun inspect animation holster reload gamepad">
+<span class="pt-mod-card-name">Hold To Inspect</span>
+<span class="pt-mod-card-tagline">Hold a key and V inspects the gun, any time you want.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-holdtoinspect" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Hold To Inspect</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/hold_to_inspect.webp" alt="V holding a rifle on a Night City rooftop">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+In the base game, V only inspects a gun after standing still for 30 seconds,
+and in public areas your weapon is lowered after 15, so you never get to see
+it. This mod lets you trigger the animation yourself.
+
+- **Hold to inspect:** hold **Holster**, or hold the **Select Weapon** key for
+  the gun in your hands. On a gamepad, hold **Reload**. Tapping the key still
+  works as normal.
+- **Holstered weapon:** holding draws it with the first equip animation. Hold
+  again to inspect.
+- **Lowered weapon:** holding brings it up, inspects it, and stops the game
+  lowering it partway through.
+- **Your key:** the inspect key can be changed in Mod Settings.
+- **Works with:** [Always First Equip](https://www.nexusmods.com/cyberpunk2077/mods/2557), also in the collection.
+- **Mod page:** [Hold To Inspect on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40410), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-muchbetterammo" data-tags="ammo ammunition pistol revolver smg rifle machine gun sniper shotgun crafting loot capacity limit">
+<span class="pt-mod-card-name">Much Better Ammo</span>
+<span class="pt-mod-card-tagline">Eight separate ammo reserves, each with its own limit.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-muchbetterammo" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Much Better Ammo</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+The base game makes pistols and revolvers share ammo, lumps assault rifles,
+SMGs and machine guns together, and does the same with sniper and precision
+rifles. Much Better Ammo splits them into **eight reserves**: Pistol,
+Revolver, SMG, Assault Rifle, Machine Gun, Precision Rifle, Sniper and
+Shotgun.
+
+- Hard carry limits for each type.
+- Its own crafting yield for each type.
+- Loot that scales with your capacity.
+- Modded weapons work automatically when they use a base game ammo type.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/much_better_ammo_vendor.webp" alt="A gun vendor selling separate ammo types, including revolver ammo">
+</div>
+
+<span class="pt-feature-caption">Image by [0nlyQ](https://www.nexusmods.com/cyberpunk2077/users/24453889), from the mod page.</span>
+
+- **Mod page:** [Much Better Ammo on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/32447), by [0nlyQ](https://www.nexusmods.com/cyberpunk2077/users/24453889)
+
+</section>
+
+<section class="pt-mod-tab" data-label="Settings" markdown="1">
+
+Open **Mods → Much Better Ammo**. Changes apply straight away, and lowering a
+limit also trims what you're already carrying.
+
+- **Ammo Limits:** a hard capacity for each of the eight types.
+- **Loot Drops:** how much drops from combat and ammo caches.
+- **Crafting:** the component cost and yield for each type.
+- **Debug:** logging for troubleshooting.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/much_better_ammo_crafting.webp" alt="Crafting shotgun ammo">
+</div>
+
+<span class="pt-feature-caption">Image by [0nlyQ](https://www.nexusmods.com/cyberpunk2077/users/24453889), from the mod page.</span>
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/much_better_ammo_limit.webp" alt="Crafting revolver ammo blocked because the maximum has been reached">
+</div>
+
+<span class="pt-feature-caption">Image by [0nlyQ](https://www.nexusmods.com/cyberpunk2077/users/24453889), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Good to know" markdown="1">
+
+- **Dark Future** still controls ammo weight, crafting visibility and the Ammo Handicap Drops choice.
+- **Don't add Ammo Limiter.** Use one ammo limit system, not both.
+- **Before uninstalling,** use up or discard all Revolver, SMG, Machine Gun and Precision Rifle ammo. Those four belong to this mod and aren't converted back to base game ammo.
+
+<span class="pt-feature-caption">By [0nlyQ](https://www.nexusmods.com/cyberpunk2077/users/24453889), inspired by Ammo Limiter. Russian translation by k0sh09.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-immersiveexplosions" data-tags="explosions grenades frag launcher barrels cars blast radius damage falloff cover knockdown">
+<span class="pt-mod-card-name">Immersive Explosions</span>
+<span class="pt-mod-card-tagline">Bigger blasts, real falloff, no more curb immunity.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-immersiveexplosions" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Immersive Explosions</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/immersive_explosions.webp" alt="Diagram of the base game's blast: full damage at the centre, 45% at the rim, none just outside it, and none behind a low piece of cover">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+<span class="pt-feature-caption">The base game's problem, as drawn by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158) on the mod page.</span>
+
+Land a grenade at a ganger's feet and they can walk away thanks to a curb. Stand
+at the very edge of a blast and you still take a big chunk of its damage. This
+mod ends both, and makes blasts bigger.
+
+- **Mod page:** [Immersive Explosions on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31624), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</div>
+</div>
+</section>
+
+<section class="pt-mod-tab" data-label="What changes" markdown="1">
+
+### Bigger, deadlier blasts
+| Explosion | Base game | With the mod |
+| --- | --- | --- |
+| Frag grenades (yours and theirs) | about 5m | about 8.5m |
+| Launchers | 5m, 7.5m charged | 8.5m, 9.7m charged |
+| Exploding cars | 3.7m | 7m |
+| Explosive barrels | 4m | 8m |
+
+Explosions from bullets are improved too.
+
+### Real damage falloff
+The base game does full damage out to about a third of the radius, and still
+about 45% at the rim. Now it's a smooth curve: **100% at the core, about 45% at
+half radius, nothing at the edge**, so the bigger radius isn't a death zone.
+
+### No more curb immunity
+The base game only checks whether the blast can see an NPC's feet, so a
+knee-high prop blocks everything. Blocked targets now get a second check at the
+chest. An exposed torso takes proper damage, and full cover still protects.
+
+### Bodies react
+Knockdown now scales with the blast radius, and low-tier grenades and launcher
+blasts throw bodies too.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-damagescaling" data-tags="damage difficulty level scaling enemies tougher presets balance multipliers">
+<span class="pt-mod-card-name">Damage Scaling and Balance</span>
+<span class="pt-mod-card-tagline">Shape your own difficulty curve.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-damagescaling" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Damage Scaling and Balance</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Make enemies easier or harder to kill, or V easier or harder to kill, with
+multipliers that change as levels rise.
+
+### Preem Edition's setting
+The PE Config Mod uses the **RMK Balanced** preset for enemies. This is how much
+of your damage gets through, by level:
+
+| Level | 1 | 10 | 20 | 30 | 40 | 50 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage to enemies | 1.00× | 1.00× | 0.85× | 0.72× | 0.60× | 0.50× | 0.40× |
+
+So enemies get tougher as the levels climb.
+
+- **Mod page:** [Damage Scaling and Balance on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/1712), by [rmk1234](https://www.nexusmods.com/cyberpunk2077/users/84555803)
+
+</section>
+
+<section class="pt-mod-tab" data-label="Changing it" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/damage_scaling_level.webp" alt="Damage to NPC multiplier by level, set to RMK Balanced">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Go to **Mods**, then **Dmg. Scaling**.
+
+- **By level:** separate curves for damage to enemies and damage to V, with
+  presets, and it remembers your custom values.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/damage_scaling_tier.webp" alt="Damage to NPC multipliers by enemy tier">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **By enemy tier** and by damage type, such as headshots, quickhacks, grenades
+  and melee.
+- **Extras:** vehicle damage and V's stamina costs.
+
+<span class="pt-feature-caption">Images by [rmk1234](https://www.nexusmods.com/cyberpunk2077/users/84555803), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-easiercounter" data-tags="melee block parry perfect counter attack timing beat on the brat">
+<span class="pt-mod-card-name">Easier Counter Attack</span>
+<span class="pt-mod-card-tagline">A perfect block window you can actually hit.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-easiercounter" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Easier Counter Attack</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+The base game gives you 0.2 seconds to land a perfect block. Blink and it's
+gone.
+
+- **Wider timing:** the perfect block and counter attack window goes from 0.2s
+  to 0.6s.
+- **Always Counter Attack:** an option that makes every block a counter, even
+  while holding the button. Handy for **Beat on the Brat**.
+- **Mod Settings:** set the window, or turn either feature off.
+
+- **Mod page:** [Easier Counter Attack on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/21923), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-enemymeleemoves" data-tags="enemy melee combos kicks mantis blades gorilla arms bats animations">
+<span class="pt-mod-card-name">Enemy Melee Moves Unlocked</span>
+<span class="pt-mod-card-tagline">Enemies get their missing melee moves back.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-enemymeleemoves" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Enemy Melee Moves Unlocked</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Plenty of attack animations exist that almost no enemy uses: a Maelstrom elite
+with Mantis Blades has exactly two attacks. This gives enemies the moves they
+seem to have been meant to have.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/lemyCjvgyJI" title="Enemy Melee Moves Unlocked" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **25 attacks and combos restored,** including kicks, charge attacks and a
+  leap attack.
+- **12 weapon types,** from fists, Gorilla Arms and Mantis Blades to bats,
+  machetes and sledgehammers.
+- **444 enemy types,** almost 90% of Night City's melee enemies.
+
+- **Mod page:** [Enemy Melee Moves Unlocked on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34153), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
 </div>
 </details>
 
@@ -1023,6 +2195,42 @@ Most of the faction behaviours can be adjusted in the mod's settings.
 <details class="pt-mod-group" open markdown="1">
 <summary><span class="pt-mod-group-icon">🧑</span><span class="pt-mod-group-name">Character Creator</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-evb" data-tags="body mod evb enhanced vanilla fem v character creator">
+<span class="pt-mod-card-name">Enhanced Vanilla Body (EVB)</span>
+<span class="pt-mod-card-tagline">Preem Edition's body mod of choice.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-evb" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Enhanced Vanilla Body (EVB)</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/evb_body.webp" style="width: auto; max-width: min(100%, 420px); display: block; margin-inline: auto;" alt="Fem V in a black top and skirt, showing the EVB body shape">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Enhanced Vanilla Body (EVB)** is the body mod Preem Edition uses.
+
+Its mod page contains adult material, so we don't show it here. If you want to
+know more, view it yourself on Nexus Mods, which asks you to verify your age.
+
+- **Mod page:** [Enhanced Vanilla Body on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/11489)
+- **Prefer another body?** See [Changing Your Body Mod](../guides/changing_body_mod.md).
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
 
 <button type="button" class="pt-mod-card" data-pt-feature-open="mod-charactercreator" data-tags="cc body hair tattoos makeup skin">
 <span class="pt-mod-card-name">New Character Creator Options</span>
@@ -1041,6 +2249,487 @@ A huge expansion to character creation, more body options, skin and makeup
 detail, tattoos, hairstyles, and cyberware variants than base-game V ever
 had. The result is a lot more of *your* V and a lot less "everyone in Night
 City looks the same."
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-ccxlcyberware" data-tags="character creator head face cyberware two slots ccxl fem v masc v">
+<span class="pt-mod-card-name">CCXL - More Cyberware</span>
+<span class="pt-mod-card-tagline">Wear two head cyberware options at once.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-ccxlcyberware" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">CCXL - More Cyberware</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/ccxl_cyberware_banner.webp" alt="Three V characters showing different face cyberware">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds a second head cyberware category to the character creator, so you can use
+two options at the same time. Works for both fem and masc V.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/ccxl_cyberware_portrait.webp" alt="Portrait of a V with layered face cyberware">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Mix and match** two designs for combinations the base game can't do.
+- **Mod page:** [CCXL - More Cyberware on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/21935), by [rockergirlfriend](https://www.nexusmods.com/cyberpunk2077/users/128581808)
+
+<span class="pt-feature-caption">Images by [rockergirlfriend](https://www.nexusmods.com/cyberpunk2077/users/128581808), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-customizationanywhere" data-tags="character creator appearance change hotkey anytime hair mirror cet">
+<span class="pt-mod-card-name">Character Customization Anywhere</span>
+<span class="pt-mod-card-tagline">Change V's look at any time with a hotkey.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-customizationanywhere" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Character Customization Anywhere</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/customization_anywhere.webp" alt="Opening the appearance screen and changing V's hairstyle">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Opens the character customisation screen at any point in the game.
+
+1. Open the **CET** overlay and go to **Bindings**.
+2. Give the mod a hotkey.
+3. Press it whenever you fancy a new look.
+- **Mod page:** [Character Customization Anywhere on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/3930), by [NexusGuy999](https://www.nexusmods.com/cyberpunk2077/users/77476393)
+
+<span class="pt-feature-caption">Image by [NexusGuy999](https://www.nexusmods.com/cyberpunk2077/users/77476393), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-haircolorprofiles" data-tags="hair colour color eyebrow eyelash beard dye ccxl character creator">
+<span class="pt-mod-card-name">Hair Color Profiles CCXL</span>
+<span class="pt-mod-card-tagline">45 new colours for hair, brows, lashes and beards.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-haircolorprofiles" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Hair Color Profiles CCXL</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/hair_profiles_banner.webp" alt="Hair Profiles CCXL banner showing a V with purple hair and the new swatches">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds **45 new hair, eyelash, eyebrow and beard colours** for both V, in the
+character creator, at mirrors and at ripperdocs.
+
+- Works with every base game hairstyle, hats included.
+- Replaces no game files.
+- **Mod page:** [Hair Color Profiles CCXL on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/19115), by [IslandDancer](https://www.nexusmods.com/cyberpunk2077/users/116639838)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Good to know" markdown="1">
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/81AEO6A2Jso" title="Hair Color Profiles CCXL" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/hair_profiles_swatches.webp" alt="The grid of new hair colour swatches with their names">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Modded hair:** works with CCXL hairstyles. Older ones that replace a base
+  game style may turn black, white or invisible.
+- **Removing it:** a new colour you've selected will leave that hair invisible
+  until you pick another at a mirror or ripperdoc.
+
+<span class="pt-feature-caption">Images by [IslandDancer](https://www.nexusmods.com/cyberpunk2077/users/116639838), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-heterochromia" data-tags="eyes heterochromia two colours color character creator ccxl">
+<span class="pt-mod-card-name">Heterochromia Eyes - CCXL</span>
+<span class="pt-mod-card-tagline">A different colour for each eye.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-heterochromia" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Heterochromia Eyes - CCXL</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/heterochromia_title.webp" alt="Close-up of a V with one violet eye and one blue eye">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds a heterochromia switcher to character creation, with every base game eye
+colour available: over 4800 combinations.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/heterochromia_portrait.webp" alt="A V with one grey eye and one amber eye">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Off or complete:** toggle it as you like.
+- **Both V,** and CCXL eye colours work too.
+- **Mod page:** [Heterochromia Eyes - CCXL on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/20349), by [icxrus](https://www.nexusmods.com/cyberpunk2077/users/103603868)
+
+<span class="pt-feature-caption">Images by [icxrus](https://www.nexusmods.com/cyberpunk2077/users/103603868), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-piercingcolours" data-tags="piercings colours colors earrings tunnel metal wood plastic prc">
+<span class="pt-mod-card-name">CCXL Piercing Colours</span>
+<span class="pt-mod-card-tagline">14 new finishes for your piercings.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-piercingcolours" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">CCXL Piercing Colours</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/piercing_colours_banner.webp" alt="Three V characters wearing piercings in different finishes">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds **14 new piercing colours**, from oak and walnut through coloured steels,
+gold and brushed steel to black and white plastic.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/piercing_colours_closeup.webp" alt="Close-up of a V with several dark facial piercings">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- Works with PRC piercings and Tunnel Earrings.
+- The new colours **don't appear** on vanilla piercing 12 (fem V) or 14
+  (masc V).
+- **Mod page:** [CCXL Piercing Colours on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/27914), by [visages](https://www.nexusmods.com/cyberpunk2077/users/1597021)
+
+<span class="pt-feature-caption">Images by [visages](https://www.nexusmods.com/cyberpunk2077/users/1597021), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-beautifuleyebrows" data-tags="eyebrows brows hand drawn realistic character creator ccxl">
+<span class="pt-mod-card-name">Beautiful Eyebrows</span>
+<span class="pt-mod-card-tagline">40 hand-drawn, realistic eyebrows.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-beautifuleyebrows" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Beautiful Eyebrows</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/eyebrows_title.webp" alt="Beautiful Eyebrows title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**40 new hand-drawn eyebrows** for both V, added as extra options in the
+character creator. They work with base game and CCXL hair colours.
+
+- Their shape depends on your V's gender and eye preset.
+- If you remove the mod, pick another eyebrow in the character creator.
+- **Mod page:** [Beautiful EYEBROWS - CCXL on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/18783), by [Arkhe0](https://www.nexusmods.com/cyberpunk2077/users/2500197)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Two styles" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/eyebrows_default.webp" alt="The default, natural eyebrow style">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Default:** a natural look.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/eyebrows_fuller.webp" alt="The fuller eyebrow style">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Fuller:** like eyebrow pencil. The mod uses one style or the other, not both.
+
+<span class="pt-feature-caption">Images by [Arkhe0](https://www.nexusmods.com/cyberpunk2077/users/2500197), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nailspack" data-tags="nails square short long hands mantis blades gorilla arms monowire cyberware">
+<span class="pt-mod-card-name">Enhanced Morph Nails Pack</span>
+<span class="pt-mod-card-tagline">Realistic square nails, short or long.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nailspack" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Enhanced Morph Nails Pack</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/nails_pack_title.webp" alt="Enhanced Nails Pack title image showing long square nails">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Replaces the original nails with square-shaped ones in short and long versions,
+following the natural shape of the nail.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/nails_pack_black.webp" alt="Long square nails in black">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Hand cyberware** (Mantis Blades, Projectile Launch System, Monowire) gets
+  matching nails.
+- **Mod page:** [CC Cyberpunk. Enhanced Morph. Nails Pack on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34868), by [BenedictClarkson](https://www.nexusmods.com/cyberpunk2077/users/103089408)
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/nails_pack_gorilla.webp" alt="The redesigned Gorilla Arms claws">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Gorilla Arms** are revamped too, with slimmer claws made for fem V.
+
+<span class="pt-feature-caption">Images by [BenedictClarkson](https://www.nexusmods.com/cyberpunk2077/users/103089408), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-beautifulfreckles" data-tags="freckles cheek makeup face skin metallic character creator">
+<span class="pt-mod-card-name">Beautiful Freckles</span>
+<span class="pt-mod-card-tagline">Hand-drawn freckles, subtle or bold.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-beautifulfreckles" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Beautiful Freckles</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/freckles_title.webp" alt="Beautiful Freckles title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Hand-drawn freckles** for both V, found under **Cheek Makeup** in the
+character creator. They don't change any NPC's makeup.
+
+- The mod offers 27 designs in three sets of nine, with one set installed at a
+  time.
+- **Mod page:** [Beautiful FRECKLES on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/18979), by [Arkhe0](https://www.nexusmods.com/cyberpunk2077/users/2500197)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Variations" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/freckles_strength.webp" alt="The same freckles at 100, 80, 60, 40 and 20 percent strength">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Strength:** optional files set them anywhere from 100% down to 20%. What looks
+right depends on skin tone.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/freckles_metallic.webp" alt="Metallic freckles in black, white, gold and silver">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**Metallic:** optional files swap one cheek makeup colour for metallic shades.
+
+<span class="pt-feature-caption">Images by [Arkhe0](https://www.nexusmods.com/cyberpunk2077/users/2500197), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-universalskintone" data-tags="skin tone textures complexion realistic fem v body face character creator">
+<span class="pt-mod-card-name">Universal Skin Tone Remaster</span>
+<span class="pt-mod-card-tagline">Ultra-realistic skin for fem V, in hundreds of tones.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-universalskintone" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Universal Skin Tone Remaster</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/universal_skin_tone_title.webp" alt="Universal Skin Tone Remaster title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+An ultra-realistic overhaul of all of fem V's skin textures, with hundreds of
+skin tone variations covering a broad range of natural complexions.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/universal_skin_tone_closeup.webp" alt="Close-ups of fem V's face showing the skin detail">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Mod page:** [Universal Skin Tone Remaster on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/32693) (Nexus asks you to verify your age to view it)
+
+<span class="pt-feature-caption">Images from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="What changes" markdown="1">
+
+### Reworked textures
+Every colour, normal, micro-detail and roughness map has been redone, for a more
+natural, physically convincing surface without obvious repetition.
+
+### Better skin tone blending
+An optional file reworks how skin tone tints are applied, so areas such as palms
+and soles keep their natural contrast, and darker tones look less uniform. It
+gives lighter results in the character creator, which is why it's optional.
+
+### Fixes
+- Corrects file paths that could cause texture mismatches with the VTK and UV
+  frameworks.
+- With UV Framework, the micro-detail is now unique to V and no longer affects
+  NPCs.
 
 </section>
 
@@ -1082,6 +2771,296 @@ them.
 
 </div>
 </div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-naturalposes" data-tags="photomode poses natural fem v masc v npcs retarget">
+<span class="pt-mod-card-name">Natural Poses Unlocked</span>
+<span class="pt-mod-card-tagline">The game's Natural poses, for everyone.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-naturalposes" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Natural Poses Unlocked</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/natural_poses_title.webp" alt="Natural Photo Mode Category Unlocked title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Patch 2.3 added a **Natural** pose category to Photo Mode, with some poses for
+fem and others for masc. This shares them both ways and tweaks a few.
+
+- Works for both V and average-build Photo Mode NPCs.
+- Some poses gain props, such as a cigarette or a phone.
+- **Mod page:** [Natural Poses Unlocked on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/22839), by [rockergirlfriend](https://www.nexusmods.com/cyberpunk2077/users/128581808)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="The poses" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/natural_poses_fem.webp" alt="A grid of the Natural poses on a fem character">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+The poses on a fem character.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/natural_poses_masc.webp" alt="A grid of the Natural poses on a masc character">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+The poses on a masc character.
+
+<span class="pt-feature-caption">Images by [rockergirlfriend](https://www.nexusmods.com/cyberpunk2077/users/128581808), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-tacticalposes" data-tags="photomode poses tactical weapons soldier military amm both v">
+<span class="pt-mod-card-name">Assorted Tactical Poses</span>
+<span class="pt-mod-card-tagline">20 military-style poses for both V.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-tacticalposes" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Assorted Tactical Poses</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/tactical_poses_title.webp" alt="Assorted Tactical Poses: both Vs, 20 poses">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**20 tactical poses** for both V, usable in Photo Mode and AMM.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/tactical_poses_squad.webp" alt="A Militech squad posed together with their gear">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- Includes weapon props you can place with AMM.
+- **Mod page:** [Assorted Tactical Poses on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/23006), by [Grovac](https://www.nexusmods.com/cyberpunk2077/users/3488936)
+
+<span class="pt-feature-caption">Images by [Grovac](https://www.nexusmods.com/cyberpunk2077/users/3488936), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-solovol8" data-tags="photomode poses solo fem amm npcs">
+<span class="pt-mod-card-name">SOLO Vol.8 Pose Pack</span>
+<span class="pt-mod-card-tagline">60 solo poses for fem characters.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-solovol8" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">SOLO Vol.8 Pose Pack</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/solo_vol8_title.webp" alt="SOLO Vol.8 pose pack title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**60 poses** for fem characters, for AMM and Photo Mode NPCs.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/solo_vol8_poses.webp" alt="Three example poses from the pack">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- Some poses may clip with clothes, body or face shape.
+- Couches, beds and cars sit at different heights, so adjust as needed.
+- **Mod page:** [SOLO Vol.8 pose pack on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/24029), by [yuyu69](https://www.nexusmods.com/cyberpunk2077/users/89231058)
+
+<span class="pt-feature-caption">Images by [yuyu69](https://www.nexusmods.com/cyberpunk2077/users/89231058), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-skateboardposes" data-tags="photomode poses skateboard hoverboard tricks duo amm props">
+<span class="pt-mod-card-name">RxD Edge of Speed Skateboard Poses</span>
+<span class="pt-mod-card-tagline">Skateboard and hoverboard poses, solo or duo.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-skateboardposes" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">RxD Edge of Speed Skateboard Poses</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/skateboard_poses_title.webp" alt="RxD Edge of Speed pose pack title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**26 poses plus 2 duo sets** for fem and masc characters, for Photo Mode and AMM.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/skateboard_poses_tricks.webp" alt="A character posed mid-trick on a skateboard">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Props:** uses a skateboard or hoverboard prop. The author recommends Photo
+  Mode.
+- **Footwear:** shoes with thin soles look best.
+- **Mod page:** [RxD Edge of Speed skateboard pose pack on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/20731), by [yuyu69](https://www.nexusmods.com/cyberpunk2077/users/89231058)
+
+<span class="pt-feature-caption">Images by [yuyu69](https://www.nexusmods.com/cyberpunk2077/users/89231058), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-sittingcollection" data-tags="photomode poses sitting seated group fem v masc v jackie river reed amm">
+<span class="pt-mod-card-name">The Sitting Collection Part 7</span>
+<span class="pt-mod-card-tagline">30 sitting poses, including for the big lads.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-sittingcollection" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">The Sitting Collection Part 7</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/sitting_collection_title.webp" alt="The Sitting Collection Part 7 title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**30 sitting poses** for fem V, masc V and the larger masc build (Jackie, Reed,
+River and so on), for Photo Mode and AMM.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/sitting_collection_sheet.webp" alt="A sheet of example sitting poses for three characters">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Props aren't included,** drinks too, so you can choose your own with AMM or
+  World Builder.
+- Some clipping with clothes can happen.
+- **Mod page:** [The Sitting Collection Part 7 on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/25167), by [DeavenExe](https://www.nexusmods.com/cyberpunk2077/users/76661073)
+
+<span class="pt-feature-caption">Images by [DeavenExe](https://www.nexusmods.com/cyberpunk2077/users/76661073), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-rideordie" data-tags="photomode poses duo friends amm">
+<span class="pt-mod-card-name">Ride or Die - Besties Pose Pack</span>
+<span class="pt-mod-card-tagline">12 duo poses for V and a best friend.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-rideordie" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Ride or Die - Besties Pose Pack</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/ride_or_die_title.webp" alt="Ride or Die Pose Pack title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+**12 best-friend themed duo poses** for FF, FM, MM and MBF pairings, for Photo
+Mode and AMM. MBM isn't supported.
+
+- The props for *Friend Date* and *Just Friend Things* are included
+- *Friend Date* comes with and without coffee cups, so you can swap in your own
+  drink
+
+- **Mod page:** [Ride or Die on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/29095), by [DeavenExe](https://www.nexusmods.com/cyberpunk2077/users/76661073), from an idea by Breezypunk
+
+</div>
+</div>
+
+<img class="pt-feature-modal-img" data-src="assets/ride_or_die_page_1.webp" alt="Scrapbook page of duo pose screenshots by Breezypunk">
+
+<img class="pt-feature-modal-img" data-src="assets/ride_or_die_page_2.webp" alt="Scrapbook page of duo pose screenshots by NightCitySteve">
+
+<img class="pt-feature-modal-img" data-src="assets/ride_or_die_page_3.webp" alt="Scrapbook page of duo pose screenshots by DeavenExe">
+
+<span class="pt-feature-caption">Images from the mod page. Each scrapbook page names who took its screenshots.</span>
+
 </section>
 
 </div>
@@ -1175,6 +3154,1333 @@ Works with both female and male V.
 
 Everything is in the in-game **Mods** menu. You can switch off any
 category of voice lines, or turn down how often V (and Johnny) speak up.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-judyconversations" data-tags="judy alvarez romance conversations dialogue">
+<span class="pt-mod-card-name">Judy Conversations Addon</span>
+<span class="pt-mod-card-tagline">More conversations with Judy Alvarez.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-judyconversations" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Judy Conversations Addon</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+More time with Judy Alvarez: new conversations that add to her story
+and your relationship with her.
+
+- **Mod page:** [Judy Conversations Addon on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31463)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-rippersdogtown" data-tags="ripperdoc ripper chair clinic dogtown phantom liberty cyberware farida">
+<span class="pt-mod-card-name">Immersive Rippers - Dogtown</span>
+<span class="pt-mod-card-tagline">Take a seat in the chair when Dogtown's rippers get to work.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-rippersdogtown" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Immersive Rippers - Dogtown</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/immersive_rippers_dogtown.webp" alt="Talking to Farida, a Dogtown ripperdoc, with the option to stand up from the chair">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Dogtown's ripperdocs no longer swap your chrome while you stand around. You
+sit down in their chair to get the work done.
+
+- **How to use it:** visit a Dogtown ripper and talk to them about getting some
+  work done. The lines are all from the base game, so they match your language.
+- **First visit:** a ripper may still be in their old spot. They move when you
+  first sit down, and stay put after that.
+- **Night City rippers:** covered by [Immersive Rippers](https://www.nexusmods.com/cyberpunk2077/mods/7064), also in the collection.
+- **Mod page:** [Immersive Rippers - Dogtown on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/10255), by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601)
+
+<span class="pt-feature-caption">Image by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-respectyourweapon" data-tags="weapon gun melee aim holster crowd civilians gangs ncpd police guards reactions surrender panic immersion">
+<span class="pt-mod-card-name">Respect Your Weapon 2.0</span>
+<span class="pt-mod-card-tagline">Draw it, point it, aim it. Night City reacts.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-respectyourweapon" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Respect Your Weapon 2.0</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+In the base game you can wave a gun at a gang and get nothing, and aiming at the
+NCPD earns a polite request to calm down. With this mod Night City reacts to your
+weapon, and it turns into a fight if you don't holster in time.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/7faZ6TgPmgY" title="Respect Your Weapon 2.0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Weapon out, tension up:** gangs, guards and cops get tense, faster if you
+  point or aim at them. Guns are noticed at 20m and feel dangerous at 10m; melee
+  weapons at 10m and 5m. Blocking with a melee weapon isn't treated as a threat.
+- **A warning first:** NCPD, gangs and guards tell you to holster, and only
+  attack if you don't do it in time.
+- **Not everyone is patient:** faction and rank decide how long you get.
+  Scavengers, Wraiths, Barghest, MaxTac and high ranks give far less than the
+  Mox, the Aldecaldos or low-rank grunts. At full tension, some dangerous
+  high-rank types may open fire on the spot.
+- **Crowds panic:** civilians drift away uneasily at range and flee up close,
+  and the panic spreads. Aim down sights and your target surrenders and begs.
+- **Fair play:** only NPCs who could actually see the weapon react. Hostages and
+  quest, gig and NCPD hustle characters ignore it, and there are no reactions in
+  safe zones, scenes or (by default) once you're already in combat.
+- **Mod page:** [Respect Your Weapon 2.0 on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/27287), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</section>
+
+<section class="pt-mod-tab" data-label="Settings" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/respect_your_weapon_settings.webp" alt="Respect Your Weapon options in the Mod Settings menu">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Every multiplier, range, angle and timer can be changed in **Mod Settings**,
+including how long you get to holster and whether crowds react at all.
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-auroreromanced" data-tags="aurore romance lady marmalade quest black sapphire phantom liberty dogtown">
+<span class="pt-mod-card-name">Aurore Romanced (Lady Marmalade)</span>
+<span class="pt-mod-card-tagline">A small quest to romance Aurore after the Black Sapphire.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-auroreromanced" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Aurore Romanced (Lady Marmalade)</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/aurore_romanced.webp" alt="Aurore Romanced (Lady Marmalade) title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds an opportunity to "romance" Aurore after the events at the Black Sapphire,
+through a very small quest called **Lady Marmalade**.
+
+- **Who it works for:** both masc and fem V, though it works better with fem V
+  because of the animations and scenes used.
+- **Mod page:** [Aurore Romanced (Lady Marmalade) on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/11097), by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601) (Nexus asks you to verify your age to view it)
+
+<span class="pt-feature-caption">Image by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601), from the mod page.</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-gangvsgang" data-tags="gangs backup reinforcements turf ncpd militech barghest arasaka street fights">
+<span class="pt-mod-card-name">Reinforcements - Gang Vs Gang</span>
+<span class="pt-mod-card-tagline">Gangs call for backup when they fight each other.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-gangvsgang" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Reinforcements - Gang Vs Gang</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Gangs can now call for backup in fights with each other. It sits alongside
+**Reinforcements System** (see Combat), which covers enemies calling for help
+against *you*.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/yeontv8li7o" title="Reinforcements - Gang Vs Gang" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Mod page:** [Reinforcements - Gang Vs Gang on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/24243), by [TheRealGibbon](https://www.nexusmods.com/cyberpunk2077/users/57481911)
+
+</section>
+
+<section class="pt-mod-tab" data-label="How it works" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/gang_vs_gang_brawl.webp" alt="Two gang members brawling on a street">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Heat:** each call raises a gang's heat, bringing more and tougher backup.
+- **Home turf:** calls from a gang's own turf are far more likely to be
+  answered.
+- **Cooldowns:** gangs must wait between calls, and longer after several, so
+  fights don't run forever.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/gang_vs_gang_street.webp" alt="A shootout between gangs across a wide junction">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **The law may show up:** big fights can draw NCPD, Militech, Barghest,
+  Arasaka or Kang Tao instead, depending on whose turf it is. This can be turned
+  off.
+- **NCPD counts as a gang,** and sends heavily armed units at high heat.
+
+<span class="pt-feature-caption">Images by [TheRealGibbon](https://www.nexusmods.com/cyberpunk2077/users/57481911), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nightcityallies" data-tags="companions allies mercenaries squad followers contracts fixer panam judy">
+<span class="pt-mod-card-name">Night City Allies</span>
+<span class="pt-mod-card-tagline">Bring companions and hired mercs along anywhere in Night City.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nightcityallies" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Night City Allies</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/night_city_allies_companion.webp" alt="A companion holding a rifle, with her status and weapon panel open">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+An immersive companion system: story characters can join you anywhere in Night
+City, and mercenaries can be hired at bars.
+
+- **Their gear:** choose the weapons your companions carry.
+- **Places to hang out:** companions can interact with apartments and bars.
+- **Mod page:** [Night City Allies - Immersive Companion System on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/27625), by [DrayStation](https://www.nexusmods.com/cyberpunk2077/users/190202343)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Managing your crew" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/night_city_allies_database.webp" alt="The Night City Allies website listing friends and mercenaries">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+The in-game **Night City Allies** website lists your friends and mercs, along
+with their weapons and vehicles.
+
+- **Contracts:** pay a deposit and send mercs on small gigs. Succeed and you get
+  it back, and build your Fixer Rank (up to 10).
+- **Recovery:** companions heal after five in-game minutes out of combat.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/night_city_allies_bikes.webp" alt="Two companions on motorbikes at night">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+!!! warning "Before uninstalling"
+    Take your weapons back from your companions first, or they're lost.
+
+<span class="pt-feature-caption">Images by [DrayStation](https://www.nexusmods.com/cyberpunk2077/users/190202343), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-responsivev" data-tags="v voice reactions bumped hit vehicles johnny maxtac stealing middle finger dialogue">
+<span class="pt-mod-card-name">Responsive V</span>
+<span class="pt-mod-card-tagline">V reacts out loud, and finally answers Johnny back.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-responsivev" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Responsive V</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+V now reacts to being bumped, run over and more, and replies to Johnny in the
+car. It mostly uses V's own unused voice lines and grunts from the base game.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/IPyNvkZuaNE" title="Responsive V demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Mod page:** [Responsive V on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/22694), by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609) (Nexus asks you to verify your age to view it)
+
+</section>
+
+<section class="pt-mod-tab" data-label="Reactions" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/responsive_v_bump.webp" alt="A passer-by bumps into V, who gives them the finger">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Getting bumped:** from mild annoyance up to aggression, with a middle finger.
+- **Hit by a vehicle:** V comments after getting up, sometimes with the finger.
+- **MaxTac and Netwatch:** V reacts when MaxTac arrives, or Netwatch starts
+  hacking your vehicle.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/responsive_v_johnny.webp" alt="Driving while Johnny says "Slow down, turbo. You'll get us killed. Again."">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Stealing cars:** V has something to say about it.
+- **Your vehicle:** reactions when it's about to explode, and after it blows up
+  or ends up underwater.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/responsive_v_reply.webp" alt="V answering Johnny back while driving">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Johnny's commentary:** when Johnny rides along, V now answers instead of
+  staying silent.
+
+<span class="pt-feature-caption">Images by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Settings" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/responsive_v_settings.webp" alt="Responsive V options in Mod Settings">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Reactions can be switched on and off in **Mod Settings**.
+
+- **Preem Edition tweaks:** the PE Config Mod makes V grunt less often when
+  bumped and take being run over more calmly. See the
+  [Config page](../config/index.md).
+
+<span class="pt-feature-caption">Image by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-airdrops" data-tags="airdrops dogtown hansen loot gps markers phantom liberty hidden gems">
+<span class="pt-mod-card-name">Airdrops</span>
+<span class="pt-mod-card-tagline">Find Hansen's airdrops in Dogtown before time runs out.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-airdrops" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Airdrops</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/airdrops_flare.webp" alt="An airdrop container with its red flare burning">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Track and intercept Hansen's airdrops in Dogtown (Phantom Liberty).
+
+- **GPS markers** for active airdrops, since flares can be missing, burn out
+  quickly or sit somewhere awkward.
+- **Hidden gems:** reveals unmarked airdrops in unexpected places, with a
+  notification. Some stay silent until you're close.
+
+</div>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/airdrops_map.webp" alt="The world map showing a route through Dogtown to an airdrop">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Empty drop fix:** fixes the bug where a site keeps receiving empty
+  containers.
+- **On the map:** markers count as gigs, so check your map filters. They only
+  show on the minimap when tracked.
+- **Options:** open the mod's menu in the CET overlay.
+- **Mod page:** [Airdrops on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/21836), by [anygoodname](https://www.nexusmods.com/cyberpunk2077/users/105393778)
+
+<span class="pt-feature-caption">Images by [anygoodname](https://www.nexusmods.com/cyberpunk2077/users/105393778), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-holograms" data-tags="holograms holo girl animations night city ambience advertising">
+<span class="pt-mod-card-name">HQ Holo Girl</span>
+<span class="pt-mod-card-tagline">More animated holograms around Night City.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-holograms" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">HQ Holo Girl</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/holo_girl_title.webp" alt="HQ Holo Girl title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Adds a range of holograms that appear at random as you travel Night City,
+building on the single one used in Green Walking Man. Available in 2K or 4K.
+
+</div>
+</div>
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/vPzAnN3JjPk" title="HQ Holo Girl preview" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/holo_girl_hologram.webp" alt="A blue hologram dancing on a rainy rooftop">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Pick what you see:** turn off whole sets or single holograms in
+  **Mod Settings**. Hovering shows a picture of each, so you don't need to know
+  their names.
+- **Mod page:** [HQ Holo Girl on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/11859), by [EmreHQ](https://www.nexusmods.com/cyberpunk2077/users/89775888)
+
+<span class="pt-feature-caption">Images by [EmreHQ](https://www.nexusmods.com/cyberpunk2077/users/89775888), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-orbitalair" data-tags="shuttle rocket spaceport launch landing world sky dogtown">
+<span class="pt-mod-card-name">Orbital Air Traffic Enhanced</span>
+<span class="pt-mod-card-tagline">Shuttles that launch, and now land.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-orbitalair" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Orbital Air Traffic Enhanced</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/orbital_air_shuttle.webp" alt="A shuttle taking off from the spaceport">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Fixes and expands the **Orbital Air shuttle traffic** at the spaceport.
+
+- Shuttles now land, with launch towers that open and catch them
+- A second shuttle at Pad 01 launches between 5-7, morning or evening, and
+  lands between 10-1
+- Fixes rocket effects getting stuck in the sky
+- Shuttles no longer use low detail models at almost any distance
+- Traffic no longer stops too early in *Dog Eat Dog*, and resumes sooner after
+  *The Killing Moon*
+
+- **Mod page:** [Orbital Air Traffic Enhanced on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31355), by [deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601)
+
+</div>
+</div>
+
+<span class="pt-feature-caption">Image by [deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+</div>
+</details>
+
+<!-- ===================================================================== -->
+<details class="pt-mod-group" open markdown="1">
+<summary><span class="pt-mod-group-icon">🎨</span><span class="pt-mod-group-name">Visuals & Graphics</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
+<div class="pt-mod-grid" markdown="1">
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-renderingeditor" data-tags="visuals graphics skin hair eyes shaders cet presets npcs">
+<span class="pt-mod-card-name">Character Rendering Editor</span>
+<span class="pt-mod-card-tagline">Better-looking skin, eyes and hair, with live sliders.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-renderingeditor" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Character Rendering Editor</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/rendering_editor_title.webp" alt="Character Rendering Editor title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Rebalances how **skin, eyes and hair** are rendered, on V and NPCs, to fix skin
+that looks waxy or yellowish and hair that looks too shiny.
+
+- The author's *Arkhe Balanced* preset applies automatically
+- To tweak it, open the CET overlay. Sliders update the game live, and you can
+  save your own presets
+- Some sliders do little with ray or path tracing, or in certain lighting
+
+- **Mod page:** [Character Rendering Editor on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/32842), by [Arkhe0](https://www.nexusmods.com/cyberpunk2077/users/2500197)
+
+</div>
+</div>
+
+<p class="pt-compare-title">With the mod</p>
+
+<img class="pt-feature-modal-img" data-src="assets/rendering_editor_v.webp" alt="V in a neon-lit alley with the mod">
+
+<img class="pt-feature-modal-img" data-src="assets/rendering_editor_judy.webp" alt="Judy in a neon-lit alley with the mod">
+
+<img class="pt-feature-modal-img" data-src="assets/rendering_editor_npc.webp" alt="Solomon Reed in a neon-lit alley with the mod">
+
+<span class="pt-feature-caption">Images by [Arkhe0](https://www.nexusmods.com/cyberpunk2077/users/2500197), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-buildingwindows" data-tags="visuals graphics textures windows interiors high resolution">
+<span class="pt-mod-card-name">Better Building Windows</span>
+<span class="pt-mod-card-tagline">Sharper rooms behind building windows.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-buildingwindows" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Better Building Windows</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/building_windows_title.webp" alt="A tower block at night with lit windows">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Replaces the textures of the **rooms you see through building windows** with
+higher resolution ones. Not an AI upscale.
+
+- **Mod page:** [Better Building Windows on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/7160), by [sosuine](https://www.nexusmods.com/cyberpunk2077/users/75442863)
+
+</div>
+</div>
+
+<p class="pt-compare-title">Through a window</p>
+
+<div class="pt-compare">
+<img class="pt-feature-modal-img" data-src="assets/building_windows_after.webp" alt="A lobby seen through a window, with the mod">
+<img class="pt-feature-modal-img pt-compare-before" data-src="assets/building_windows_before.webp" alt="A lobby seen through a window, without the mod">
+<span class="pt-compare-tag pt-compare-tag--before">Before</span>
+<span class="pt-compare-tag pt-compare-tag--after">After</span>
+<input type="range" min="0" max="100" value="50" data-pt-compare-range aria-label="Through a window: drag to compare before and after">
+</div>
+
+<span class="pt-feature-caption">Images by [sosuine](https://www.nexusmods.com/cyberpunk2077/users/75442863), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-lutswitcher" data-tags="visuals graphics lut colour grading color filter photo mode hdr sdr">
+<span class="pt-mod-card-name">LUT Switcher 3</span>
+<span class="pt-mod-card-tagline">Change the colour grading on the fly.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-lutswitcher" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">LUT Switcher 3</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/lut_switcher_title.webp" alt="LUT Switcher 3 title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Swap **LUTs** (colour grading looks) in real time while you play.
+
+- Open the CET overlay to find the LUT Switcher window
+- Favourites, grouped packs and hotkeys to toggle or cycle them
+- Separate LUTs for photo mode and menus
+- Your choice is remembered across saves and reloads
+
+LUTs come in packs from the mod page's optional files.
+
+- **Mod page:** [LUT Switcher 3 on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/16310), by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399)
+
+</div>
+</div>
+
+<p class="pt-compare-title">One street, different looks</p>
+
+<img class="pt-feature-modal-img" data-src="assets/lut_switcher_a.webp" alt="A city view with a green-grey LUT">
+
+<img class="pt-feature-modal-img" data-src="assets/lut_switcher_b.webp" alt="The same city view with a warm LUT">
+
+<img class="pt-feature-modal-img" data-src="assets/lut_switcher_c.webp" alt="The same city view with a cool LUT">
+
+<span class="pt-feature-caption">Images by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-bestquality" data-tags="visuals graphics blurry ads signs hud map menus icons textures resolution">
+<span class="pt-mod-card-name">Always Best Quality</span>
+<span class="pt-mod-card-tagline">No more blurry ads, signs and icons.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-bestquality" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Always Best Quality</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/best_quality_title.webp" alt="Always Best Quality title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Makes the game always load the **highest resolution** version of its 2D art,
+which it sometimes fails to do. It doesn't change the art itself.
+
+It covers ads and street signs, the HUD, map, menus, inventory icons, loading
+screens, photo mode, vending machines and more.
+
+- **Mod page:** [Always Best Quality on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/12700), by [EmreHQ](https://www.nexusmods.com/cyberpunk2077/users/89775888)
+
+</div>
+</div>
+
+<img class="pt-feature-modal-img" data-src="assets/best_quality_signs.webp" alt="Neon signs and billboards on a busy street">
+
+<img class="pt-feature-modal-img" data-src="assets/best_quality_street.webp" alt="A road lined with billboards at night">
+
+<span class="pt-feature-caption">Images by [EmreHQ](https://www.nexusmods.com/cyberpunk2077/users/89775888), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-novacity" data-tags="visuals graphics weather lighting exposure env fog rain night">
+<span class="pt-mod-card-name">Nova City 2</span>
+<span class="pt-mod-card-tagline">Over 50 new weathers and reworked lighting.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-novacity" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Nova City 2</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/nova_city_title.webp" alt="Nova City 2.5 title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Replaces the game's weather with **over 50 custom states** and reworks exposure.
+
+- No more getting blinded driving in first person, or wild brightness swings
+  when you turn a corner
+- Shadows keep their detail
+- Signs light the walls around them and headlights light the road
+- Nights are properly dark, so bring a flashlight
+
+- **Mod page:** [Nova City 2 on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/12490), by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399)
+
+</div>
+</div>
+
+<img class="pt-feature-modal-img" data-src="assets/nova_city_sunset.webp" alt="Low sun over the water with Nova City">
+
+<img class="pt-feature-modal-img" data-src="assets/nova_city_fog.webp" alt="A foggy road at night with Nova City">
+
+<img class="pt-feature-modal-img" data-src="assets/nova_city_day.webp" alt="A busy street in daylight with Nova City">
+
+<span class="pt-feature-caption">Images by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Settings" markdown="1">
+
+Found in **Mod Settings > Nova City**, including:
+
+- **Day Exposure** and **Night Exposure:** make the image brighter or darker
+- **Interior Adjustment** and **Interior Exposure:** how lighting behaves indoors
+- **Time Speed:** how fast the day passes
+
+!!! warning "Removing Nova City"
+    Saves made during one of its weathers crash on load without it. Follow
+    [the removal steps](../installation/index.md) first.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-thegrid" data-tags="visuals graphics street lights lamps blackout power storm weather schedule">
+<span class="pt-mod-card-name">The Grid</span>
+<span class="pt-mod-card-tagline">Your own street light hours, plus storm blackouts.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-thegrid" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">The Grid</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/the_grid_title.webp" alt="The Grid title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Decide when Night City's **street lights** turn on and off.
+
+- Set times to the minute. Tunnels and other all-day lights stay on
+- Cloudy or rainy weather brings the lamps on earlier
+- Lamps can switch on across the city over a few seconds, not all at once
+- **Optional blackouts:** storms can cut the power for a few minutes
+- Missions that control the lights are left alone
+
+- **Mod page:** [The Grid on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34592), by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399)
+
+</div>
+</div>
+
+<img class="pt-feature-modal-img" data-src="assets/the_grid_street.webp" alt="A dark, rainy road with The Grid">
+
+<span class="pt-feature-caption">Images by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Settings" markdown="1">
+
+Found in **Mod Settings > The Grid**.
+
+!!! warning "Experimental settings"
+    These change power states that are written into your save. If anything
+    stays dark, use **Restore Fuses** under Debug, and do so before removing the
+    mod.
+
+<img class="pt-feature-modal-img" data-src="assets/the_grid_settings_1.webp" alt="The Grid general and weather settings">
+
+<img class="pt-feature-modal-img" data-src="assets/the_grid_settings_2.webp" alt="The Grid blackout and experimental settings">
+
+<span class="pt-feature-caption">Images by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-novaoptics" data-tags="visuals graphics exposure driving first person vehicle bloom vignette env cet">
+<span class="pt-mod-card-name">Nova Optics</span>
+<span class="pt-mod-card-tagline">Fixes glare and dimness when driving in first person.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-novaoptics" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Nova Optics</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/nova_optics_title.webp" alt="Nova Optics title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Fixes the game's **first-person driving exposure**: blown-out highlights, crushed
+shadows and sudden brightness spikes.
+
+- In the CET overlay, tick **Enable Mod** and **Auto**
+- The vehicle fix only applies in first person in cars, not on bikes
+- Turn Auto off to adjust exposure, bloom, vignette, fog and colour yourself
+
+- **Mod page:** [Nova Optics on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/29190), by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399)
+
+</div>
+</div>
+
+<p class="pt-compare-title">From the driver's seat</p>
+
+<div class="pt-compare">
+<img class="pt-feature-modal-img" data-src="assets/nova_optics_after.webp" alt="The view from a car on an overcast road, with the mod">
+<img class="pt-feature-modal-img pt-compare-before" data-src="assets/nova_optics_before.webp" alt="The view from a car on an overcast road, without the mod">
+<span class="pt-compare-tag pt-compare-tag--before">Before</span>
+<span class="pt-compare-tag pt-compare-tag--after">After</span>
+<input type="range" min="0" max="100" value="50" data-pt-compare-range aria-label="From the driver's seat: drag to compare before and after">
+</div>
+
+<p class="pt-compare-title">Manual editor</p>
+
+<img class="pt-feature-modal-img" data-src="assets/nova_optics_editor.webp" alt="The Nova Optics editor open over a parked car">
+
+<span class="pt-feature-caption">Images by [theCyanideX](https://www.nexusmods.com/cyberpunk2077/users/24735399), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+</div>
+</details>
+
+<!-- ===================================================================== -->
+<details class="pt-mod-group" open markdown="1">
+<summary><span class="pt-mod-group-icon">🔧</span><span class="pt-mod-group-name">Bug Fixes</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
+<div class="pt-mod-grid" markdown="1">
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-grenadetrajectory" data-tags="bug fix grenades frag aim line arc fuse preview">
+<span class="pt-mod-card-name">Grenade Trajectory Preview Fix</span>
+<span class="pt-mod-card-tagline">The aim line ends where the grenade actually explodes.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-grenadetrajectory" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Grenade Trajectory Preview Fix</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+The base game draws a 2.5 second flight path for every grenade, but the fuse
+is shorter than that. The preview shows a path your grenade will never
+follow, and it goes off well before the line ends. This fix makes the preview
+match the real fuse.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/iiTm-xWqb2U" title="Grenade Trajectory Preview Fix video by dnbnhlp" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **Pairs with:** [Immersive Grenade Bounce](https://www.nexusmods.com/cyberpunk2077/mods/40651), also in the collection. The aim line follows its bounces.
+- **Mod page:** [Grenade Trajectory Preview Fix on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40560), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Video and images by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="What's fixed" markdown="1">
+
+Drag across each image to compare.
+
+### In the air
+
+A frag grenade explodes after 2 seconds, but the base game draws 2.5, so the
+last half second of the preview is fake. The line now stops at the boom.
+
+<div class="pt-compare">
+<img class="pt-feature-modal-img" data-src="assets/grenade_trajectory_air_after.webp" alt="A grenade thrown through the air from a rooftop, with the fix">
+<img class="pt-feature-modal-img pt-compare-before" data-src="assets/grenade_trajectory_air_before.webp" alt="A grenade thrown through the air from a rooftop, without the fix">
+<span class="pt-compare-tag pt-compare-tag--before">Before</span>
+<span class="pt-compare-tag pt-compare-tag--after">After</span>
+<input type="range" min="0" max="100" value="50" data-pt-compare-range aria-label="In the air: drag to compare before and after">
+</div>
+
+### After a floor hit
+
+The first time a frag touches the floor, its fuse is cut in half. It explodes
+1 second after the throw, but the base game still draws 2.5 seconds. The
+preview is now reliable here too.
+
+<div class="pt-compare">
+<img class="pt-feature-modal-img" data-src="assets/grenade_trajectory_floor_after.webp" alt="A grenade thrown down at a street, with the fix">
+<img class="pt-feature-modal-img pt-compare-before" data-src="assets/grenade_trajectory_floor_before.webp" alt="A grenade thrown down at a street, without the fix">
+<span class="pt-compare-tag pt-compare-tag--before">Before</span>
+<span class="pt-compare-tag pt-compare-tag--after">After</span>
+<input type="range" min="0" max="100" value="50" data-pt-compare-range aria-label="After a floor hit: drag to compare before and after">
+</div>
+
+<span class="pt-feature-caption">Images by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-cyberwarebonusfix" data-tags="bug fix cyberware rolls headshot stealth ricochet dodge stamina crit burn sandevistan stats">
+<span class="pt-mod-card-name">Cyberware Bonus Stats Fix</span>
+<span class="pt-mod-card-tagline">Your cyberware rolls count again.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-cyberwarebonusfix" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Cyberware Bonus Stats Fix</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/cyberware_bonus_fix.webp" alt="Stats screen with headshot, stealth and ricochet bonuses crossed out and marked 0%">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+On game version 2.5, your Headshot, Stealth, Ricochet Damage and Dodge
+Stamina Cost Reduction cyberware rolls do nothing. A build stacked with
+headshot bonuses hits like a build with none. This fix makes them count.
+
+- **Works with:** Stats Screen Unlocked, also in the collection.
+- **Mod page:** [Cyberware Bonus Stats Fix on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39119), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page, showing the bug.</span>
+
+</div>
+</div>
+</section>
+
+<section class="pt-mod-tab" data-label="What's fixed" markdown="1">
+
+<span class="pt-feature-caption">For game version 2.5. Patch 2.51 changes which of these are needed, see the Nexus page.</span>
+
+### Bonuses that did nothing
+
+- Headshot, Stealth and Ricochet Damage bonuses now apply correctly.
+- Dodge Stamina Cost Reduction rolls now lower your Dodge / Dash stamina cost.
+- The Apogee and Zetatech Sandevistan headshot bonus now applies with your gun's own headshot damage counted.
+- Crit Chance against burning enemies now gives crit chance, not flat bonus damage.
+
+### Stats screen
+
+- Your drawn gun's Headshot, Bonus Stealth and Ricochet damage are now counted.
+- Dodge Stamina Cost Reduction shows as a reduction (-X% Dodge / Dash Stamina Cost).
+- Bonus Stealth Damage shows without the %, since it's flat damage.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-threatenwoodman" data-tags="bug fix quest dialogue automatic love clouds woodman river ward ncpd">
+<span class="pt-mod-card-name">Threaten Woodman with River Ward</span>
+<span class="pt-mod-card-tagline">Restores a dialogue threat lost to a typo in Automatic Love.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-threatenwoodman" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Threaten Woodman with River Ward</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/threaten_woodman.webp" alt="Interrogating Woodman in Automatic Love, with the option to call NCPD vice">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+If you've met River Ward, you should be able to threaten Woodman with his
+attention during **Automatic Love**. In the base game you can't.
+
+- **The cause:** the scene checks for a story flag under the wrong name
+  (`sq012_fact_river_met` instead of `sq012_river_met`), so the game never sees
+  that you've met River.
+- **The fix:** corrects that name in the scene, so the option shows up.
+- **Mod page:** [Threaten Woodman with River Ward on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/13260), by [notalphanine](https://www.nexusmods.com/cyberpunk2077/users/38499075)
+
+<span class="pt-feature-caption">Image by [notalphanine](https://www.nexusmods.com/cyberpunk2077/users/38499075), from the mod page (cropped).</span>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-highthreatfix" data-tags="bug fix iconic pride prejudice malorian jinchu-maru rare elite cyberware damage">
+<span class="pt-mod-card-name">Bonus Damage Against High Threat Enemies Fix</span>
+<span class="pt-mod-card-tagline">An iconic bonus that finally does something.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-highthreatfix" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Bonus Damage Against High Threat Enemies Fix</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/high_threat_fix.webp" alt="Graphic of the affected weapons labelled bonus damage vs Rare and Elite fix">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Pride, Prejudice, the Malorian Arms 3516 and Jinchu-maru all list **Bonus Damage
+Against High Threat Enemies**, and cyberware can roll it too. In the base game
+it does nothing.
+
+- **Now it works** on those weapons, on cyberware and on every other item that
+  has it.
+- **Mod page:** [Bonus Damage Against High Threat Enemies Fix on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/29117), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-deceptiousfixes" data-tags="bug fix misty jackie bobby tv adverts lipsync nightmare lighting stanley radio dogtown">
+<span class="pt-mod-card-name">Deceptious Bug Fixes</span>
+<span class="pt-mod-card-tagline">A bundle of clear-cut fixes in one.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-deceptiousfixes" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Deceptious Bug Fixes</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/deceptious_fixes_title.webp" alt="Deceptious Bug Fixes title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+A collection of straightforward bug fixes, merging several older fix mods into
+one for compatibility.
+
+- **Calling Jackie:** talking to Misty no longer blocks his answerphone after
+  Act 1. If you're already blocked, call or talk to her again.
+- **Bob at the fuse box:** no longer stays stuck there when he should be at the
+  camp fire.
+- **Bennett announcement:** stops appearing on random screens around Night City.
+- **Mod page:** [Deceptious Bug Fixes on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/18318), by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601)
+
+</div>
+</div>
+
+</section>
+
+<section class="pt-mod-tab" data-label="Also fixes" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/deceptious_fixes_nightmare.webp" alt="Johnny lit in red during a nightmare scene">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **TV and adverts:** channel audio overlapping, small TV channels and the
+  volume of V's apartment TV.
+- **Scenes:** missing lip sync and the nightmare lighting.
+- **Odds and ends:** Stanley's morning audio, the Japantown cleaver and holotext
+  shadows with ray or path tracing.
+
+<span class="pt-feature-caption">Images by [Deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601), from the mod page.</span>
+
+</div>
+</div>
+
+If TV channels misbehave, run this in the CET console, wait a few seconds, then
+run it again with `1` in place of `0`:
+
+```lua
+Game.GetQuestsSystem():SetFactStr("tv_on", 0)
+```
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-enemyquickhackfixes" data-tags="bug fix netrunners quickhacks short circuit overheat weapon jam maxtac cooldown smasher">
+<span class="pt-mod-card-name">Enemy Quickhack Fixes</span>
+<span class="pt-mod-card-tagline">Enemy netrunners play by the same rules as you.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-enemyquickhackfixes" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Enemy Quickhack Fixes</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Adds nothing new and rebalances nothing: it makes enemy quickhacks behave
+properly, on every difficulty.
+
+- **Your defences count** against Short Circuit and Smasher's counter-hack.
+- **Effects stay sorted:** expired hacks no longer come back, and active ones no
+  longer vanish or change when a netrunner is interrupted.
+- **Weapon Jam** is actually used now.
+
+**Much Better AI** overwrites the hacking timer, so with it enemy netrunners
+hack a bit slower. The rest of the fixes still apply.
+
+- **Mod page:** [Enemy Quickhack Fixes on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34525), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</section>
+
+<section class="pt-mod-tab" data-label="All the fixes" markdown="1">
+
+### MaxTac
+- Upload speed now matches your difficulty.
+- Cooldowns match Very Hard gang netrunners, a little faster.
+- The same hacks work from cover as in the open, and Locomotion targets melee
+  players at any distance.
+
+### Who casts what
+- Top-tier netrunners can use Short Circuit, Blind and Weapon Malfunction on
+  Normal.
+- Only top-tier netrunners can cast Death, even from cover.
+- Short Circuit is used at any health.
+- Cover and open follow the same rules.
+
+### Cooldowns, labels and visuals
+- Every cooldown gets shorter as difficulty rises, and hacking from cover is
+  always a bit faster.
+- NPC shock damage counts as electric rather than burning.
+- Weapon Malfunction is labelled a debuff.
+- Overheat shows the usual hacking glitch and quickhack tags.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-enemymeleefixes" data-tags="bug fix enemy melee timing sound effects katana trails mantis blades direction">
+<span class="pt-mod-card-name">Enemies Melee Attacks Fixes</span>
+<span class="pt-mod-card-tagline">Enemy melee attacks look, sound and land as they should.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-enemymeleefixes" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Enemies Melee Attacks Fixes</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/enemy_melee_fixes.webp" alt="Enemies Melee Attacks Fixes title image">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+Affects nearly every type of enemy melee, apart from Smasher's attacks.
+
+- Adds missing attack directions.
+- Fixes attack timings.
+- Fixes missing or badly timed sound effects.
+- Fixes katana trails.
+- Fixes several broken Mantis Blades attacks.
+- **Mod page:** [Enemies Melee Attacks Fixes on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/32747), by [sosuine](https://www.nexusmods.com/cyberpunk2077/users/75442863)
+
+<span class="pt-feature-caption">Image by [sosuine](https://www.nexusmods.com/cyberpunk2077/users/75442863), from the mod page.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-eyeinthesky" data-tags="bug fix cameras access points highlight kiroshi stalker optics">
+<span class="pt-mod-card-name">Eye In The Sky Highlight Fix</span>
+<span class="pt-mod-card-tagline">Stops dead cameras and breached Access Points lighting up.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-eyeinthesky" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Eye In The Sky Highlight Fix</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-entry" markdown="1">
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/eye_in_the_sky_fix.avif" alt="Inactive cameras and breached Access Points staying highlighted">
+</div>
+<div class="pt-feature-modal-text" markdown="1">
+
+- **Eye In The Sky:** only highlights cameras and Access Points you can still
+  use, not inactive or already breached ones.
+- **Kiroshi Stalker Optics:** stops highlighting inactive cameras.
+- **Mod page:** [Eye In The Sky Highlight Fix on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/30246), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page, showing the base game problem.</span>
+
+</div>
+</div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-finishergrace" data-tags="bug fix finisher 1 hp killing blow melee throwables">
+<span class="pt-mod-card-name">Finisher Grace Fix</span>
+<span class="pt-mod-card-tagline">Your killing blow kills.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-finishergrace" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Finisher Grace Fix</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+With a finisher ready, the base game gives each killing blow a 20% chance (25%
+for throwables) to leave the enemy on exactly 1 HP. It's meant to stop below 5%
+health but almost never does, so bad luck can cost you several hits.
+
+<div class="pt-mod-videos">
+<iframe data-src="https://www.youtube-nocookie.com/embed/AxoI7FeBHvs" title="Finisher Grace Fix" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+- **The fix:** Finisher Grace no longer triggers below 5% health.
+- **Two versions** are offered: one keeps Finisher Grace with the limit working,
+  the other removes it completely.
+
+- **Mod page:** [Finisher Grace Fix on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34456), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
 
 </section>
 

@@ -281,10 +281,29 @@ you're not sure whether to worry about it.
 
 ## Moving your save away from Preem Edition
 
-Saves made while Preem Edition is installed can depend on **Nova City 2**, the
-custom weather and lighting mod in the collection. If you want to take your
-save to a different collection, or play without Preem Edition, it will **not
-load properly** unless you follow the steps below first.
+Saves made while Preem Edition is installed can depend on mods in the
+collection. If you want to take your save to a different collection, or play
+without Preem Edition, work through the boxes below **from top to bottom**,
+before you remove anything else.
+
+<details class="pt-step" markdown="1" id="clear-extra-ammo">
+<summary><span class="pt-step-title">Clear Extra Ammo</span></summary>
+
+Do this **while Preem Edition is still installed**. **Much Better Ammo** adds
+its own **Revolver, SMG, Machine Gun and Precision Rifle** ammo, which isn't
+converted back into normal ammo when the mod is removed.
+
+1. Load your save.
+2. Use up or discard all of those four ammo types.
+3. Save the game.
+
+</details>
+
+<details class="pt-step" markdown="1" id="removing-nova-city">
+<summary><span class="pt-step-title">Removing Nova City</span></summary>
+
+**Nova City 2** is the custom weather and lighting mod in the collection. Your
+save will **not load properly** without it unless you do this first.
 
 !!! warning "Saves made during one of Nova City's weathers crash on load without it"
     If you're removing Nova City, install the **Nova City Uninstall** file in
@@ -296,6 +315,8 @@ load properly** unless you follow the steps below first.
 3. Keep **RED4ext** installed.
 4. Load your save once to confirm it opens (the weather will be sunny).
    After that, you can move it to your other collection.
+
+</details>
 
 ## Stop the game updating
 

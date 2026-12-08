@@ -20,6 +20,9 @@
 (function () {
   function loadImages(scope) {
     scope.querySelectorAll("img[data-src], iframe[data-src]").forEach(function (img) {
+      // data-src already defers loading until now. Native lazy loading on
+      // top of that can leave a video blank inside a just-opened popup.
+      img.removeAttribute("loading");
       img.src = img.getAttribute("data-src");
       img.removeAttribute("data-src");
     });
@@ -132,6 +135,12 @@
   document.addEventListener("input", function (e) {
     var search = e.target.closest && e.target.closest("[data-pt-mods-search]");
     if (search) updateGroups(search.closest("[data-pt-mods]"), search.value);
+  });
+
+  /* ---- before/after comparison sliders ---- */
+  document.addEventListener("input", function (e) {
+    var range = e.target.closest && e.target.closest("[data-pt-compare-range]");
+    if (range) range.parentElement.style.setProperty("--pt-pos", range.value + "%");
   });
 
   /* ---- clicks ---- */
