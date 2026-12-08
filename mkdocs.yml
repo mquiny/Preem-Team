@@ -99,6 +99,7 @@ nav:
   - Guides:
       - guides/index.md
       - Clean Install: guides/clean_install.md
+      - How to Downgrade: guides/downgrading.md
       - Let's Go Nuclear: guides/nuclear_install.md
       - CET Setup: guides/cet_setup.md
       - Changing Your Body Mod: guides/changing_body_mod.md

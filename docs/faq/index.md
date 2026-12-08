@@ -26,9 +26,10 @@ someone's probably already answered it.
     way.
 
 ??? question "Which game version does the collection support?"
-    Always check the **Supported Game Version** listed in the collections
-    [Changelog](../changelog/index.md), it's kept in sync with the current
-    collection release.
+    The one shown on the current Preem Edition card in the
+    [Changelog](../changelog/index.md). Stay on that version, even if a newer
+    patch is out, until the Changelog lists the new one. See
+    [How to Downgrade](../guides/downgrading.md) if you've already updated.
 
 ??? question "Is Preem Team free?"
     Yes. The only cost is how you install it, as a Nexus mods free member, or upgrade to a nexus premium user, to enjoy faster download times, and near one click installations.

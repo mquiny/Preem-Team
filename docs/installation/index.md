@@ -83,12 +83,16 @@ browser, so it's still here if you close the tab and come back later.
 </span>
 </summary>
 
-1. Verify you have the most recent Cyberpunk Game Version, inside of your launcher Steam/GOG/Epic Games make sure Cyberpunk 2077 has no game updates available
+1. Open the [Changelog](../changelog/index.md) and note the game version on
+   the current Preem Edition card (for example, `CP2077 2.5`).
+2. Make sure your game is on **that version**, even if Steam/GOG/Epic Games is
+   offering a newer one.
 
-!!! note "Which version do I need?"
-    The collection is built against a specific Cyberpunk 2077 patch version.
-    Check the [Changelog](../changelog/index.md) for the "Supported Game
-    Version" note at the top of the latest entry before downloading.
+!!! warning "Newer patch available? Don't update yet"
+    Stay on the version the Changelog shows until we update it to list the new
+    one. [Turn off auto-updates](../guides/downgrading.md#stop-the-game-updating)
+    so your launcher doesn't do it for you. Already updated? See
+    [How to Downgrade](../guides/downgrading.md).
 
 !!! tip
     If you're not sure which version you're on, launch Cyberpunk 2077, go to

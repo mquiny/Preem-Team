@@ -23,6 +23,13 @@ beyond the basic [Installation](../installation/index.md) steps.
     How to strip the collection back out and restore a vanilla Cyberpunk 2077
     install.
 
+-   :material-history:{ .lg .middle } **[How to Downgrade](downgrading.md)**
+
+    ---
+
+    Stop the game auto-updating, or roll it back to the patch Preem Edition
+    supports.
+
 -   :material-nuke:{ .lg .middle } **[Let's Go Nuclear](nuclear_install.md)**
 
     ---
