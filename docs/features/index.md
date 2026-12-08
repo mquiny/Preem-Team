@@ -697,11 +697,6 @@ a **Cyberdeck, Sandevistan and Berserk at the same time**.
 <div class="pt-mod-tabs" markdown="1">
 
 <section class="pt-mod-tab" data-label="Overview" markdown="1">
-<div class="pt-feature-modal-entry" markdown="1">
-<div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/balloon_fight.avif" alt="Much Better AI enemy combat in action">
-</div>
-<div class="pt-feature-modal-text" markdown="1">
 
 No more gonks standing in the open trading shots. Much Better AI rebuilds
 how enemies aim, move, search and work together. Hide behind cover and
@@ -715,10 +710,6 @@ firefight.
 
 - **Mod page:** [Much Better AI on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31402), by 0nlyQ
 
-<span class="pt-feature-caption">Placeholder preview, final capture coming soon.</span>
-
-</div>
-</div>
 </section>
 
 <section class="pt-mod-tab" data-label="What it adds" markdown="1">
@@ -1045,21 +1036,12 @@ Most of the faction behaviours can be adjusted in the mod's settings.
 <div class="pt-mod-tabs" markdown="1">
 
 <section class="pt-mod-tab" data-label="Overview" markdown="1">
-<div class="pt-feature-modal-entry" markdown="1">
-<div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/overcharged_unleashed.avif" alt="Expanded character creator options">
-</div>
-<div class="pt-feature-modal-text" markdown="1">
 
 A huge expansion to character creation, more body options, skin and makeup
 detail, tattoos, hairstyles, and cyberware variants than base-game V ever
 had. The result is a lot more of *your* V and a lot less "everyone in Night
 City looks the same."
 
-<span class="pt-feature-caption">Censor mode enabled for this capture, placeholder preview, final capture coming soon.</span>
-
-</div>
-</div>
 </section>
 
 </div>
