@@ -297,6 +297,23 @@ load properly** unless you follow the steps below first.
 4. Load your save once to confirm it opens (the weather will be sunny).
    After that, you can move it to your other collection.
 
+## Stop the game updating
+
+Do this now, **before** the next patch drops. Steam, GOG and Epic can update
+Cyberpunk 2077 on their own, and a new patch can break your mods overnight.
+
+- **Steam:** make `appmanifest_1091500.acf` read-only.
+- **GOG Galaxy:** untick **Automatically update to newest version** in the
+  game's **Configure** window.
+- **Epic Games:** turn auto-updates off under **Settings** > **Manage Games**.
+
+[Step-by-step instructions with screenshots](../guides/downgrading.md#stop-the-game-updating){ .md-button }
+
+!!! warning "Only update when the Changelog says so"
+    Don't update the game until the current Preem Edition card in the
+    [Changelog](../changelog/index.md) lists the new version as supported.
+    Already updated? See [How to Downgrade](../guides/downgrading.md).
+
 <div class="pt-flavor">
 "First rule of netrunning: always know your exit. Second rule: always back up your save." - Preem Team install notes
 </div>

@@ -344,3 +344,20 @@ as "Disabled", simply re-enable them.
 </details>
 
 </div>
+
+## Stop the game updating
+
+Do this now, **before** the next patch drops. Steam, GOG and Epic can update
+Cyberpunk 2077 on their own, and a new patch can break your mods overnight.
+
+- **Steam:** make `appmanifest_1091500.acf` read-only.
+- **GOG Galaxy:** untick **Automatically update to newest version** in the
+  game's **Configure** window.
+- **Epic Games:** turn auto-updates off under **Settings** > **Manage Games**.
+
+[Step-by-step instructions with screenshots](../guides/downgrading.md#stop-the-game-updating){ .md-button }
+
+!!! warning "Only update when the Changelog says so"
+    Don't update the game until the current Preem Edition card in the
+    [Changelog](../changelog/index.md) lists the new version as supported.
+    Already updated? See [How to Downgrade](../guides/downgrading.md).
