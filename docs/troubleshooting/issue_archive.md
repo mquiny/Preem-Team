@@ -41,10 +41,11 @@ here if you want to see whether your issue was already dealt with.
 
 <!-- BOT-INJECT:ISSUE-ARCHIVE-TABLE:START -->
 
-**Last synced:** `2026-12-08 16:24 UTC`
+**Last synced:** `2026-12-08 21:48 UTC`
 
 | Status | Issue | Labels | Opened | Closed | Comments |
 |---|---|---|---|---|---|
+| <span class="pt-chip pt-chip--resolved">Resolved</span> | [preem edition 2.5 flatline even after restart and been installed by instructions on fresh game](https://github.com/mquiny/Preem-Team/issues/9) | `Mod Author Issue` | `2026-11-20` | `2026-12-08` | 1 |
 | <span class="pt-chip pt-chip--resolved">Resolved</span> | [Crash on headshot](https://github.com/mquiny/Preem-Team/issues/8) | `Mod Issue` | `2026-09-11` | `2026-09-20` | 1 |
 | <span class="pt-chip pt-chip--resolved">Resolved</span> | [Test Log](https://github.com/mquiny/Preem-Team/issues/7) | `Mod Issue` | `2026-09-05` | `2026-09-06` | 0 |
 

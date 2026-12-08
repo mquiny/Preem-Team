@@ -44,11 +44,11 @@ below to report it.
 
 <!-- BOT-INJECT:ISSUE-TABLE:START -->
 
-**Last synced:** `2026-12-08 16:24 UTC`
+**Last synced:** `2026-12-08 21:48 UTC`
 
 | Status | Issue | Labels | Opened | Comments |
 |---|---|---|---|---|
-| <span class="pt-chip pt-chip--open">Open</span> | [preem edition 2.5 flatline even after restart and been installed by instructions on fresh game](https://github.com/mquiny/Preem-Team/issues/9) | N/A | `2026-11-20` | 0 |
+| N/A | *No open issues right now, nice.* | N/A | N/A | N/A |
 
 <!-- BOT-INJECT:ISSUE-TABLE:END -->
 
