@@ -1,0 +1,74 @@
+[
+  {
+    "Id": "redscript-unresolved-fn",
+    "LogSource": "RedscriptCompile",
+    "MatchPattern": "\\[UNRESOLVED_FN\\]",
+    "IsRegex": true,
+    "Severity": "Error",
+    "Title": "Missing or outdated mod dependency",
+    "Description": "A script calls a function that doesn't exist. This almost always means a required dependency mod is missing entirely, is an old version, or was updated by its author in a way that removed/renamed something another mod relies on. Check every mod's required-dependency list against what's actually installed and up to date."
+  },
+  {
+    "Id": "redscript-unresolved-type",
+    "LogSource": "RedscriptCompile",
+    "MatchPattern": "\\[UNRESOLVED_TYPE\\]",
+    "IsRegex": true,
+    "Severity": "Error",
+    "Title": "Missing or outdated mod dependency",
+    "Description": "A script references a class/type that doesn't exist -- same root cause as a missing function: a required dependency mod is absent, outdated, or was updated in a way that removed something else relies on."
+  },
+  {
+    "Id": "redscript-global-let",
+    "LogSource": "RedscriptCompile",
+    "MatchPattern": "global let binding is not supported",
+    "IsRegex": false,
+    "Severity": "Error",
+    "Title": "A mod has a script bug (module-scope constant)",
+    "Description": "This is a real Redscript compiler limitation a mod author's code has run into (a module-scope `const let` isn't supported) -- it's a bug in that specific mod's code, not something fixable by cleaning up your install. Report it to that mod's author with this log."
+  },
+  {
+    "Id": "redfilesystem-storage-revoked",
+    "LogSource": "RedFileSystem",
+    "MatchPattern": "Attempt to access storage .* several times.*revoked",
+    "IsRegex": true,
+    "Severity": "Error",
+    "Title": "A mod is misusing its RedFileSystem storage",
+    "Description": "RedFileSystem only allows a mod to call FileSystem.GetStorage() for its own named storage ONCE per game session -- every call after the first, from anywhere, is denied for the rest of the session. This is a bug in the mod itself (it should cache the handle after the first fetch), not something fixable by cleaning your install. Report it to that mod's author."
+  },
+  {
+    "Id": "cet-nil-value",
+    "LogSource": "CyberEngineTweaks",
+    "MatchPattern": "attempt to call a nil value",
+    "IsRegex": false,
+    "Severity": "Error",
+    "Title": "A CET mod called something that doesn't exist",
+    "Description": "Classic Lua error meaning a CET mod tried to call a function/method that isn't there -- usually because it depends on a specific CET version, a specific game patch, or another mod that's missing or outdated."
+  },
+  {
+    "Id": "cet-mod-load-failed",
+    "LogSource": "CyberEngineTweaks",
+    "MatchPattern": "Failed to load mod",
+    "IsRegex": false,
+    "Severity": "Error",
+    "Title": "A CET mod failed to load",
+    "Description": "Cyber Engine Tweaks couldn't load one of its mods at all -- check the line for the mod's name, then check that mod's own page for known issues with your CET/game version."
+  },
+  {
+    "Id": "red4ext-plugin-load-failed",
+    "LogSource": "Red4Ext",
+    "MatchPattern": "\\[error\\].*Failed to load",
+    "IsRegex": true,
+    "Severity": "Error",
+    "Title": "A RED4ext plugin failed to load",
+    "Description": "A native RED4ext plugin (a .dll mod, not a script) failed to load -- often a version mismatch between the plugin and your game/RED4ext version after an update."
+  },
+  {
+    "Id": "redscript-generic-error",
+    "LogSource": "RedscriptCompile",
+    "MatchPattern": "\\[ERROR",
+    "IsRegex": true,
+    "Severity": "Warning",
+    "Title": "Unrecognized Redscript compile error",
+    "Description": "A compile error was found, but it didn't match any known pattern above -- read the raw line below for the actual file/message, since Redscript's own error text is usually specific enough to point at exactly which mod caused it."
+  }
+]

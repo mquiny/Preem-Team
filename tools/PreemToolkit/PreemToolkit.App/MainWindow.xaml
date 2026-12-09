@@ -1,0 +1,118 @@
+<Window x:Class="PreemToolkit.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Preem Toolkit" Height="700" Width="960"
+        MinHeight="500" MinWidth="700">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Shared game folder picker -->
+        <Border Grid.Row="0" BorderBrush="Gray" BorderThickness="0,0,0,1" Padding="0,0,0,10" Margin="0,0,0,10">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Game Folder:" VerticalAlignment="Center" Margin="0,0,8,0" FontWeight="Bold"/>
+                <TextBox x:Name="GameFolderTextBox" Width="480" IsReadOnly="True" VerticalContentAlignment="Center" Padding="4,2"/>
+                <Button Content="Browse..." Click="BrowseButton_Click" Margin="8,0,0,0" Padding="10,4"/>
+                <TextBlock x:Name="FolderStatusText" Margin="14,0,0,0" VerticalAlignment="Center" FontWeight="Bold"/>
+            </StackPanel>
+        </Border>
+
+        <TabControl x:Name="MainTabControl" Grid.Row="1">
+
+            <TabItem Header="Duplicate Scanner">
+                <DockPanel Margin="10">
+                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button x:Name="ScanDuplicatesButton" Content="Scan for Duplicates" Click="ScanDuplicatesButton_Click" Padding="10,5"/>
+                        <TextBlock x:Name="DuplicatesSummaryText" Margin="14,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <ListView x:Name="DuplicatesListView">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Category" Width="140" DisplayMemberBinding="{Binding Category}"/>
+                                <GridViewColumn Header="Likely Mod" Width="200" DisplayMemberBinding="{Binding NormalizedName}"/>
+                                <GridViewColumn Header="Reason" Width="480" DisplayMemberBinding="{Binding Reason}"/>
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+                </DockPanel>
+            </TabItem>
+
+            <TabItem Header="Log Scanner">
+                <DockPanel Margin="10">
+                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button x:Name="ScanLogsButton" Content="Scan Logs" Click="ScanLogsButton_Click" Padding="10,5"/>
+                        <TextBlock x:Name="LogsSummaryText" Margin="14,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <ListView x:Name="LogFindingsListView">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Severity" Width="70" DisplayMemberBinding="{Binding Severity}"/>
+                                <GridViewColumn Header="Source" Width="130" DisplayMemberBinding="{Binding LogSource}"/>
+                                <GridViewColumn Header="Title" Width="220" DisplayMemberBinding="{Binding Title}"/>
+                                <GridViewColumn Header="Description" Width="400" DisplayMemberBinding="{Binding Description}"/>
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+                </DockPanel>
+            </TabItem>
+
+            <TabItem Header="Cache Cleaner">
+                <StackPanel Margin="10">
+                    <TextBlock TextWrapping="Wrap" Margin="0,0,0,10">
+                        Clears r6/cache (including r6/cache/modded) -- the game rebuilds this
+                        automatically on next launch. A stale cache here is one of the most
+                        common causes of "I updated my mods and now something's broken."
+                        This is moved to a backup, not deleted, same as everything else in
+                        this app.
+                    </TextBlock>
+                    <TextBlock x:Name="CacheStatusText" Margin="0,0,0,10" FontWeight="Bold"/>
+                    <Button x:Name="ClearCacheButton" Content="Clear Cache" Click="ClearCacheButton_Click" Padding="10,5" HorizontalAlignment="Left"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Full Nuke">
+                <DockPanel Margin="10">
+                    <TextBlock DockPanel.Dock="Top" TextWrapping="Wrap" Margin="0,0,0,10" Foreground="DarkRed" FontWeight="Bold">
+                        This removes every mod-related file/folder from your install --
+                        everything below, and nothing else. Vanilla game files, DLC, saves,
+                        and your real settings/keybinds are never touched (saves and settings
+                        actually live outside the game folder entirely). Review the list below
+                        before confirming.
+                    </TextBlock>
+                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button x:Name="PreviewNukeButton" Content="Preview" Click="PreviewNukeButton_Click" Padding="10,5"/>
+                        <TextBlock x:Name="NukeSummaryText" Margin="14,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <StackPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+                        <CheckBox x:Name="ConfirmNukeCheckBox" Content="I understand this will move everything listed above into a backup folder." Margin="0,0,0,10" Checked="ConfirmNukeCheckBox_Changed" Unchecked="ConfirmNukeCheckBox_Changed"/>
+                        <Button x:Name="ExecuteNukeButton" Content="Move Everything to Backup" Click="ExecuteNukeButton_Click" IsEnabled="False" Padding="10,5" HorizontalAlignment="Left" Background="IndianRed" Foreground="White"/>
+                    </StackPanel>
+                    <ListView x:Name="NukePreviewListView">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Path" Width="500" DisplayMemberBinding="{Binding Path}"/>
+                                <GridViewColumn Header="What it is" Width="380" DisplayMemberBinding="{Binding Description}"/>
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+                </DockPanel>
+            </TabItem>
+
+            <TabItem Header="Restore Backup">
+                <DockPanel Margin="10">
+                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button x:Name="RefreshBackupsButton" Content="Refresh List" Click="RefreshBackupsButton_Click" Padding="10,5"/>
+                        <Button x:Name="RestoreBackupButton" Content="Restore Selected" Click="RestoreBackupButton_Click" Margin="8,0,0,0" Padding="10,5"/>
+                    </StackPanel>
+                    <ListBox x:Name="BackupsListBox"/>
+                </DockPanel>
+            </TabItem>
+
+        </TabControl>
+    </Grid>
+</Window>

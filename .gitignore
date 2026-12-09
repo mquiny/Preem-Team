@@ -9,3 +9,8 @@ __pycache__/
 # of Nexus API responses keyed by mod ID, purely a perf cache so re-running
 # the script doesn't re-fetch every mod every time. Not site content.
 data/
+
+# .NET build output (tools/PreemToolkit/)
+tools/PreemToolkit/**/bin/
+tools/PreemToolkit/**/obj/
+tools/PreemToolkit/**/*.user

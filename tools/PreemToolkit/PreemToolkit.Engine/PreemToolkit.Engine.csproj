@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Embedded rather than a loose copied file: a project reference
+         (PreemToolkit.App -> this project) does NOT automatically copy a
+         referenced project's CopyToOutputDirectory files into the
+         referencing project's own output folder, so a loose file here
+         would go missing from the actual shipped app. Embedding removes
+         that whole class of "did it actually get copied" problem, and
+         keeps the eventual single-file exe genuinely single-file. See
+         LogPatternLoader.LoadEmbedded().
+    -->
+    <EmbeddedResource Include="Diagnostics\LogPatterns.json" />
+  </ItemGroup>
+
+</Project>
