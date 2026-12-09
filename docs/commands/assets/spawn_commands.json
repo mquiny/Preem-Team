@@ -88,6 +88,50 @@
     ]
   },
   {
+    "modId": 17755,
+    "name": "Actual Blackwall Quickhacks",
+    "author": "yakuzadeso",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/17755",
+    "version": "1.0.0.8",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.ActualBlackwallQuickhack\")",
+      "Game.AddToInventory(\"Items.BlackwallQuickhack_MultiTarget\")"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 34396,
+    "name": "Adidas Spezial",
+    "author": "Buzzler",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/34396",
+    "version": "1.0",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_baby_blue\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_black\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_blue_orange\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_blue_pink\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_blue_red\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_brown_yellow\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_classic\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_green_orange\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_grey_red\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_multi_1\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_multi_2\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_multi_3\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_pink\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_red\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_white\")",
+      "Game.AddToInventory(\"Items.2bt_adidas_spezial_yellow_red\")"
+    ],
+    "aliases": []
+  },
+  {
     "modId": 26808,
     "name": "Almosta Teeny-Weeny Beanie",
     "author": "Buzzler",
@@ -210,6 +254,46 @@
     "aliases": []
   },
   {
+    "modId": 33853,
+    "name": "AtomiicXHyst - Night City Chic Outfit",
+    "author": "Atomiic x Hyst",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/33853",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_black\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_blue\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_brown\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_green\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_pink\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_purple\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_red\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_skirt_white\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_black\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_blue\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_brown\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_green\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_pink\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_purple\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_red\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_top_white\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_black\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_blue\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_brown\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_green\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_pink\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_purple\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_red\",1)",
+      "Game.AddToInventory(\"Items.atomiic_nightcitychic_vest_white\",1)"
+    ],
+    "aliases": [
+      "Atomiic X Hyst NightCityChic Outfit XL"
+    ]
+  },
+  {
     "modId": 32943,
     "name": "AuraFit Activewear Collection Vol. 1 by Gabriela",
     "author": "Gabriela",
@@ -321,6 +405,97 @@
       "Game.AddToInventory(\"Items.triangle_bra_warmbutter\")",
       "Game.AddToInventory(\"Items.triangle_bra_white\")",
       "Game.AddToInventory(\"Items.triangle_bra_wildrose\")"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 39220,
+    "name": "Axellysse -  Grunge Outfit",
+    "author": "Axellysse",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/39220",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.axellysse_grunge_fishnet_top_black\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_fishnet_top_camo\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_fishnet_top_v1\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_fishnet_top_v2\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_fishnet_top_v3\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_fishnet_top_v4\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_outfit_pants_black\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_outfit_pants_camo\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_outfit_pants_v1\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_outfit_pants_v2\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_outfit_pants_v3\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_outfit_pants_v4\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_top_black\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_top_camo\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_top_v1\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_top_v2\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_top_v3\")",
+      "Game.AddToInventory(\"Items.axellysse_grunge_top_v4\")"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 37143,
+    "name": "Axellysse - Basic Top",
+    "author": "Axellysse",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/37143",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_black\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_black2\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_curves\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_leo\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_paint\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_paint2\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_pink\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_red\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_swirl\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_white\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_shirt_zebra\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_black\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_black2\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_camo\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_curves\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_feral\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_leo\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_paint\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_paint2\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_pink\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_red\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_red2\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_stripes\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_swirl\")",
+      "Game.AddToInventory(\"Items.axellysse_basic_top_zebra\")"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 39822,
+    "name": "Axellysse - Clear Overall Dress",
+    "author": "Axellysse",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/39822",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_black\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_blue\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_green\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_orange\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_pink\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_purple\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_red\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_white\")",
+      "Game.AddToInventory(\"Items.axellysse_clear_overall_dress_yellow\")"
     ],
     "aliases": []
   },
@@ -554,20 +729,18 @@
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/18429",
     "version": "1.0",
     "sources": [
-      "Cyberpunk 2077"
+      "Cyberpunk 2077",
+      "mod-extra-files"
     ],
     "commands": [
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_black\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_blue\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_green\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_pink\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_white\", 1)",
       "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_black\", 1)",
       "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_brown\", 1)",
       "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_classic_denim\", 1)",
       "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_light_denim\", 1)"
     ],
-    "aliases": []
+    "aliases": [
+      "Ripped Jean Shorts"
+    ]
   },
   {
     "modId": 19877,
@@ -756,90 +929,13 @@
     "aliases": []
   },
   {
-    "modId": 16564,
-    "name": "Cassidy's Holster Shirt - Archive XL",
-    "author": "Breezypunk",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/16564",
-    "version": "2.0",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_angelsblush\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_armygreen\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_blackcamo\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_blackcherry\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_blackplaid\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_blueandgray\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_blueplaid\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_camo\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_cherrysplatter\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_creamsoda\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_crow\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_cyberpunk\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_dirtroad\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_electricpurple\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_forestgreen\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_frostedplaid\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_jori\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_orangeandblack\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_palepink\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_razorblue\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_redandgray\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_redvelvet\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_rockerpink\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_stormy\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_strawberrybanana\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_strawberrymilk\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_sunset\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_vanillacream\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_varsity\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_full_zebra\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_angelsblush\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_armygreen\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_blackcamo\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_blackcherry\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_blackplaid\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_blueandgray\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_blueplaid\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_camo\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_cherrysplatter\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_creamsoda\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_crow\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_cyberpunk\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_dirtroad\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_electricpurple\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_forestgreen\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_frostedplaid\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_jori\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_orangeandblack\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_palepink\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_razorblue\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_redandgray\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_redvelvet\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_rockerpink\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_stormy\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_strawberrybanana\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_strawberrymilk\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_sunset\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_vanillacream\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_varsity\",1)",
-      "Game.AddToInventory(\"Items.breezy_nomad_holster_shirt_sleeveless_zebra\",1)"
-    ],
-    "aliases": [
-      "Cassidy's Holster Shirt - Main File"
-    ]
-  },
-  {
     "modId": 24351,
     "name": "Casual Day Outfit - Archive XL",
     "author": "Hyst",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/24351",
     "version": "1.1",
     "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
+      "Cyberpunk 2077"
     ],
     "commands": [
       "Game.AddToInventory(\"Items.hyst_casual_day_outfit_pants_black\",1)",
@@ -992,8 +1088,7 @@
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/27689",
     "version": "1.0",
     "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
+      "Cyberpunk 2077"
     ],
     "commands": [
       "Game.AddToInventory(\"Items.veegee_casual_pt37_bodysuit_black\", 1)",
@@ -1076,8 +1171,7 @@
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/27813",
     "version": "1.0",
     "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
+      "Cyberpunk 2077"
     ],
     "commands": [
       "Game.AddToInventory(\"Items.veegee_casual_pt38_hoodies_black\", 1)",
@@ -1109,9 +1203,7 @@
       "Game.AddToInventory(\"Items.veegee_casual_pt38_pants_white_ver3\", 1)",
       "Game.AddToInventory(\"Items.veegee_casual_pt38_pants_white_ver4\", 1)"
     ],
-    "aliases": [
-      "Casual Style Outfit Pt38"
-    ]
+    "aliases": []
   },
   {
     "modId": 28218,
@@ -1194,6 +1286,42 @@
       "Game.AddToInventory(\"Items.veegee_casual_pt39_suit_red\", 1)",
       "Game.AddToInventory(\"Items.veegee_casual_pt39_suit_white\", 1)",
       "Game.AddToInventory(\"Items.veegee_casual_pt39_suit_yellow\", 1)"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 34293,
+    "name": "Casual Style Outfit Pt40",
+    "author": "Veegee",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/34293",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_black_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_brown\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_brown_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_brown_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_red\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_red_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_red_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_jacket_white_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_skirt_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_skirt_brown\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_skirt_red\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_skirt_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color1\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color2\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color3\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color4\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color5\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color6\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color7\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color8\", 1)",
+      "Game.AddToInventory(\"Items.veegee_casual_pt40_top_color9\", 1)"
     ],
     "aliases": []
   },
@@ -1726,22 +1854,38 @@
     ]
   },
   {
-    "modId": null,
-    "name": "Cross Crop Top",
-    "author": null,
-    "url": null,
-    "version": null,
+    "modId": 26225,
+    "name": "Cozy Winter (Archive XL - ACM - FemV)",
+    "author": "Dusty2077",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/26225",
+    "version": "1.2",
     "sources": [
+      "Cyberpunk 2077",
       "mod-extra-files"
     ],
     "commands": [
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_black\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_blue\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_green\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_pink\", 1)",
-      "Game.AddToInventory(\"Items.bby_cross_crop_top_white\", 1)"
+      "Game.AddToInventory(\"Items.dusty_cozywinter_boots_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_boots_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_boots_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_boots_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_boots_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_boots_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_ribbon_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_ribbon_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_ribbon_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_ribbon_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_ribbon_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_ribbon_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_sweater_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_sweater_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_sweater_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_sweater_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_sweater_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_cozywinter_sweater_06\",1)"
     ],
-    "aliases": []
+    "aliases": [
+      "Dusty_CozyWinter"
+    ]
   },
   {
     "modId": 23756,
@@ -1806,67 +1950,19 @@
     "aliases": []
   },
   {
-    "modId": 27707,
-    "name": "Dancing Night Outfit - Archive XL",
-    "author": "Atomiic",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/27707",
-    "version": "1.1",
+    "modId": 36400,
+    "name": "DAISHO - Smart Grenade",
+    "author": "Sybeeria",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/36400",
+    "version": "1.1.0",
     "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
+      "Cyberpunk 2077"
     ],
     "commands": [
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_black\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_blue\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_brown\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_green\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_nude\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_pink\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_red\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_bracelet_white\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_black\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_blue\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_brown\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_green\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_nude\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_pink\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_red\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_collar_white\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_black\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_blue\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_brown\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_green\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_nude\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_pink\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_red\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_dress_white\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_black\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_blue\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_brown\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_green\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_nude\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_pink\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_red\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_lace_bracelet_white\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_black\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_blue\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_brown\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_green\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_nude\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_pink\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_red\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_shoes_white\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_black\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_blue\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_brown\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_green\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_nude\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_pink\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_red\",1)",
-      "Game.AddToInventory(\"Items.atomiic_nightdanceoutfit_vest_white\",1)"
+      "Game.AddToInventory(\"Items.Daisho\", 1)"
     ],
     "aliases": [
-      "Dancing Night Outfit"
+      "Preem Edition Config"
     ]
   },
   {
@@ -1952,44 +2048,27 @@
     "aliases": []
   },
   {
-    "modId": 31817,
-    "name": "Distressed Denim Shorts - FemV",
-    "author": "Sanchez",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/31817",
-    "version": "1.0",
+    "modId": 35324,
+    "name": "DEADLINK_Layered Shirts AXL",
+    "author": "PeachuHime",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/35324",
+    "version": "1",
     "sources": [
       "Cyberpunk 2077",
       "mod-extra-files"
     ],
     "commands": [
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_black_1\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_black_2\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_black_3\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_black_4\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_blue_1\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_blue_2\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_blue_3\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_blue_4\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_dark_blue_1\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_dark_blue_2\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_dark_blue_3\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_dark_blue_4\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_light_blue2\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_light_blue_1\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_light_blue_3\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_light_blue_4\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_off_toggle\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_open_toggle\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_samurai_1\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_samurai_2\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_samurai_3\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_samurai_4\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_sliding_toggle\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_white_1\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_white_2\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_white_3\", 1)",
-      "Game.AddToInventory(\"Items.sanchez_distressed_denim_shorts_white_4\", 1)"
+      "Game.AddToInventory(\"Items.peachu_hide_shirt_under_toggle\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color01\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color02\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color03\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color04\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color05\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color06\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color07\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color08\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color09\")",
+      "Game.AddToInventory(\"Items.peachu_layered_shirts_color10\")"
     ],
     "aliases": []
   },
@@ -2261,7 +2340,8 @@
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/26179",
     "version": "1.0",
     "sources": [
-      "Cyberpunk 2077"
+      "Cyberpunk 2077",
+      "mod-extra-files"
     ],
     "commands": [
       "Game.AddToInventory(\"Items.hyst_freyna_christmas_bag_default\",1)",
@@ -2312,24 +2392,6 @@
     "aliases": []
   },
   {
-    "modId": 26613,
-    "name": "Go on a Date (Panam) - Side romance activity",
-    "author": "Dedra",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/26613",
-    "version": "2.1",
-    "sources": [
-      "Cyberpunk 2077"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.LowQualityAlcohol1\", 1)",
-      "Game.AddToInventory(\"Items.MediumQualityFood7\", 1)",
-      "Game.AddToInventory(\"Items.money\", -50)"
-    ],
-    "aliases": [
-      "0-Engine Enhanced Mods"
-    ]
-  },
-  {
     "modId": 21350,
     "name": "Granite - Archive XL Masc Fem",
     "author": "Raenef",
@@ -2356,46 +2418,6 @@
       "Game.AddToInventory(\"Items.raenef_granitecoat_silver\")",
       "Game.AddToInventory(\"Items.raenef_granitecoat_white\")",
       "Game.AddToInventory(\"Items.raenef_granitecoat_yellow\")"
-    ],
-    "aliases": []
-  },
-  {
-    "modId": 28260,
-    "name": "Groovy Y2K Outfit Pt2",
-    "author": "Veegee",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/28260",
-    "version": "1.0",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_boots_black\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_boots_white\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_black\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_blue\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_brown\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_green\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_grey\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_pink\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_purple\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_red\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_white\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_hoodies_yellow\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_pants_bbblue\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_pants_black\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_pants_blue\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_pants_white\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_black\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_blue\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_brown\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_green\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_grey\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_pink\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_purple\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_red\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_white\", 1)",
-      "Game.AddToInventory(\"Items.veegee_groovy_y2k_pt2_top_yellow\", 1)"
     ],
     "aliases": []
   },
@@ -2525,7 +2547,9 @@
       "Game.AddToInventory(\"Items.hyst_hailey_task_force_outfit_top_red\",1)",
       "Game.AddToInventory(\"Items.hyst_hailey_task_force_outfit_top_white\",1)"
     ],
-    "aliases": []
+    "aliases": [
+      "Hailey Task Force Outfit XL"
+    ]
   },
   {
     "modId": 33195,
@@ -2564,7 +2588,9 @@
       "Game.AddToInventory(\"Items.veegee_harley_top_blue\", 1)",
       "Game.AddToInventory(\"Items.veegee_harley_top_white\", 1)"
     ],
-    "aliases": []
+    "aliases": [
+      "Veegee Harley Outfit"
+    ]
   },
   {
     "modId": 26627,
@@ -2617,6 +2643,44 @@
     "aliases": [
       "Hide Body Parts - Body Toggles"
     ]
+  },
+  {
+    "modId": 9314,
+    "name": "High Fashion Netrunner - more than 150 suits - regular and unzipped - toggleable arms and legs",
+    "author": "manavortex and dorkasaurus_rex",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/9314",
+    "version": "4.0.3",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.mana_netrunner_suit_nylon_black_gold\")",
+      "Game.AddToInventory(\"Items.mana_netrunner_suit_unzipped_nylon_black_gold\")"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 34436,
+    "name": "High Heel Boots",
+    "author": "Buzzler",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/34436",
+    "version": "1.0",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_beige\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_black\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_black_suede\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_brown\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_creme\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_dark_red\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_grey_suede\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_red\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_white\")",
+      "Game.AddToInventory(\"Items.2bt_high_heel_boots_white_suede\")"
+    ],
+    "aliases": []
   },
   {
     "aliases": [],
@@ -2706,7 +2770,7 @@
     "name": "Immersive Third Person - Best Of Both Worlds",
     "author": "CybrDrake",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/32203",
-    "version": "1.3.0",
+    "version": "2.0.1",
     "sources": [
       "Cyberpunk 2077"
     ],
@@ -2878,45 +2942,6 @@
     "aliases": []
   },
   {
-    "modId": 27115,
-    "name": "infrab's String Bikini",
-    "author": "infrab",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/27115",
-    "version": "1.2.0",
-    "sources": [
-      "Cyberpunk 2077"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_metallicbronze\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_metallicgold\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_metallicsilver\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_patternleopard\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_patternzebra\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidblack\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidblue\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidbrown\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidcream\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidpurple\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidred\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidtan\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_bottom_solidwhite\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_metallicbronze\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_metallicgold\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_metallicsilver\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_patternleopard\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_patternzebra\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidblack\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidblue\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidbrown\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidcream\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidpurple\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidred\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidtan\")",
-      "Game.AddToInventory(\"Items.ib_micro_bikini_top_solidwhite\")"
-    ],
-    "aliases": []
-  },
-  {
     "modId": 28312,
     "name": "Judy Diving Suit (Pyramid Song Acquisition Patch)",
     "author": "Dedra",
@@ -2931,45 +2956,42 @@
     "aliases": []
   },
   {
-    "modId": 29998,
-    "name": "Karlee Bikini by HERA - ArchiveXL",
-    "author": "Heruhhh",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/29998",
-    "version": "2",
+    "modId": 39038,
+    "name": "Kingsley Military Pants - Archive XL",
+    "author": "SCOFIL",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/39038",
+    "version": "1.0",
     "sources": [
-      "Cyberpunk 2077"
+      "Cyberpunk 2077",
+      "mod-extra-files"
     ],
     "commands": [
-      "Game.AddToInventory(\"Items.karlee_bikini_1\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_2\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_3\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_4\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_black\")",
-      "Game.AddToInventory(\"Items.karlee_bikini_blue\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_brown\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_green\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_orange\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_pink\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_purple\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_red\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_white\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikini_yellow\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_1\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_2\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_3\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_4\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_black\")",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_blue\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_brown\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_green\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_orange\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_pink\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_purple\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_red\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_white\",1)",
-      "Game.AddToInventory(\"Items.karlee_bikinibot_yellow\",1)"
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_arasaka\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_armax\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_barghest\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_black\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_blackops\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_desert\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_devlon\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_digital\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_disruptor\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_fracture\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_kangtao\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_kassa\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_kriostech\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_maxtac\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_militech\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_monochrome\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_toggle_decals\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_toggle_kneepads\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_trauma\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_typhon\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_urban\", 1)",
+      "Game.AddToInventory(\"Items.scofil_king_military_pants_white\", 1)"
     ],
-    "aliases": []
+    "aliases": [
+      "SCOFIL - Kingsley Military Pants"
+    ]
   },
   {
     "modId": 28118,
@@ -3016,30 +3038,6 @@
     "aliases": [
       "KMKC's Dash Bikini"
     ]
-  },
-  {
-    "modId": 31349,
-    "name": "KMKC's 'Sports' Outfit - AXL FemV",
-    "author": "Rosslinn",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/31349",
-    "version": "1",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.rosslin_sports_bottom_black\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_bottom_blue\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_bottom_grey\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_bottom_red\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_bottom_white\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_top_black\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_top_blue\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_top_grey\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_top_red\")",
-      "Game.AddToInventory(\"Items.rosslin_sports_top_white\")"
-    ],
-    "aliases": []
   },
   {
     "modId": 11980,
@@ -3144,6 +3142,97 @@
     ]
   },
   {
+    "modId": 35404,
+    "name": "Kriostech Adaptive Bodysuit Modular - Archive XL",
+    "author": "SCOFIL",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/35404",
+    "version": "1.1",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_arasaka\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_armax\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_barghest\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_black\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_blackops\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_blue\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_desert\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_devlon\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_digital\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_disruptor\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_fracture\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_green\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_grey\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_kangtao\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_kassa\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_kriostech\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_maxtac\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_militech\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_monochrome\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_orange\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_pink\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_purple\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_red\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_toggle_left_leg\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_toggle_mesh_part\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_toggle_right_leg\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_trauma\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_typhon\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_urban\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_white\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_adaptive_bodysuit_yellow\", 1)"
+    ],
+    "aliases": [
+      "SCOFIL Kriostech Adaptive Bodysuit"
+    ]
+  },
+  {
+    "modId": 39709,
+    "name": "Kriostech Bombita Swimsuit - Archive XL",
+    "author": "SCOFIL",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/39709",
+    "version": "1.0",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_arasaka\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_armax\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_barghest\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_black\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_blackops\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_blue\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_desert\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_devlon\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_digital\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_disruptor\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_fracture\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_green\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_grey\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_kangtao\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_kassa\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_kriostech\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_maxtac\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_militech\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_monochrome\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_orange\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_pink\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_purple\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_red\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_trauma\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_typhon\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_urban\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_white\", 1)",
+      "Game.AddToInventory(\"Items.scofil_kriostech_bombita_swimsuit_yellow\", 1)"
+    ],
+    "aliases": [
+      "SCOFIL - Kriostech Bombita Swimsuit"
+    ]
+  },
+  {
     "modId": 22024,
     "name": "Kriostech Military Bodysuit and Shorts - Archive XL",
     "author": "SCOFIL",
@@ -3196,7 +3285,7 @@
     "name": "Kriostech Sportswear Modular - Archive XL",
     "author": "SCOFIL",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/26039",
-    "version": "1.2",
+    "version": "1.3",
     "sources": [
       "Cyberpunk 2077",
       "mod-extra-files"
@@ -3414,7 +3503,9 @@
       "Game.AddToInventory(\"Items.melgardens_swim_laguna_tri07\")",
       "Game.AddToInventory(\"Items.melgardens_swim_laguna_white\")"
     ],
-    "aliases": []
+    "aliases": [
+      "MAIN FILE - LAGUNA ONE PIECE"
+    ]
   },
   {
     "modId": 24156,
@@ -3471,41 +3562,6 @@
     "aliases": [
       "Laz Girl Night Set - Fem V - Main File"
     ]
-  },
-  {
-    "modId": 27673,
-    "name": "LIONA SWEATER BODYSUIT - AXL CLOTHING",
-    "author": "meluminary and veilgardens",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/27673",
-    "version": "2",
-    "sources": [
-      "Cyberpunk 2077"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_amethyst\")",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_amethyst\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_black\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_brown\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_burgundy\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_camel\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_cinnamon\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_cranberry\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_creulean\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_eucalyptus\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_green\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_navy\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_nsfw_toggle\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_olive\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_peach\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_peacock\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_plum\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_raspberry\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_rose\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_stripe01\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_stripe02\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_white\",1)"
-    ],
-    "aliases": []
   },
   {
     "modId": 21574,
@@ -3658,85 +3714,6 @@
     "aliases": [
       "Zenitex M50 Gas Mask"
     ]
-  },
-  {
-    "modId": null,
-    "name": "MAIN FILE - LIONA SWEATER BODYSUIT",
-    "author": null,
-    "url": null,
-    "version": null,
-    "sources": [
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_amethyst\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_black\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_brown\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_burgundy\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_camel\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_cinnamon\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_cranberry\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_creulean\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_eucalyptus\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_green\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_navy\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_nsfw_toggle\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_olive\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_peach\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_peacock\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_plum\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_raspberry\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_rose\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_stripe01\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_stripe02\",1)",
-      "Game.AddToInventory(\"Items.melgardens_sweaterbodysuit_white\",1)"
-    ],
-    "aliases": []
-  },
-  {
-    "modId": null,
-    "name": "main file - satin pyjama set - all sizes",
-    "author": null,
-    "url": null,
-    "version": null,
-    "sources": [
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_blackberry\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_charcoal\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_cream\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_expresso\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_garnet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_ginger\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_ivy\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_peacock\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_periwinkle\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_rose\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_saltwater\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_tan\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_ultraviolet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_v2_leopard\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_v2_pink_hearts\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_v2_red_polka_dots\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_blackberry\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_charcoal\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_cream\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_expresso\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_garnet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_ginger\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_ivy\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_peacock\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_periwinkle\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_rose\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_saltwater\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_tan\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_ultraviolet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_v2_leopard\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_v2_pink_hearts\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_v2_red_polka_dots\")"
-    ],
-    "aliases": []
   },
   {
     "modId": null,
@@ -4017,6 +3994,136 @@
     ],
     "aliases": [
       "Manta Ray Glasses - Core"
+    ]
+  },
+  {
+    "modId": 36439,
+    "name": "Mantis Blade Equippable (Archive XL - ACM - FemV)",
+    "author": "Dusty2077",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/36439",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_07\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_08\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_09\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_10\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_11\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_12\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_13\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_14\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_15\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_16\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_17\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_18\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_19\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_arm_20\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_07\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_08\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_09\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_10\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_11\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_12\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_13\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_14\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_15\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_closearm_16\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_mechanism_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_mechanism_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_mechanism_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_mechanism_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_mechanism_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_07\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_08\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_09\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_10\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_11\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_12\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_13\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_14\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_15\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_l_openarm_16\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_07\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_08\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_09\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_10\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_11\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_12\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_13\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_14\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_15\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_16\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_17\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_18\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_19\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_arm_20\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_07\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_08\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_09\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_10\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_11\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_12\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_13\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_14\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_15\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_closearm_16\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_mechanism_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_mechanism_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_mechanism_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_mechanism_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_mechanism_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_01\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_02\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_03\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_04\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_05\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_06\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_07\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_08\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_09\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_10\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_11\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_12\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_13\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_14\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_15\",1)",
+      "Game.AddToInventory(\"Items.dusty_mantisblade_01_r_openarm_16\",1)"
+    ],
+    "aliases": [
+      "Dusty MantisBladeEquippable"
     ]
   },
   {
@@ -4596,7 +4703,9 @@
       "Game.AddToInventory(\"Items.scorpion_thigh_pads_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_thigh_pads_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Armor Pads"
+    ]
   },
   {
     "modId": 17049,
@@ -4666,7 +4775,7 @@
     "name": "Military Armor-Plated Pants and Pouches - Archive XL",
     "author": "SCOFIL",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/23912",
-    "version": "1.0",
+    "version": "1.1",
     "sources": [
       "Cyberpunk 2077",
       "mod-extra-files"
@@ -4829,7 +4938,9 @@
       "Game.AddToInventory(\"Items.scorpion_viper_visor_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_viper_visor_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Combat Jacket"
+    ]
   },
   {
     "modId": 20479,
@@ -4878,7 +4989,9 @@
       "Game.AddToInventory(\"Items.scorpion_combat_pants_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_combat_pants_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Combat Pants"
+    ]
   },
   {
     "modId": 23913,
@@ -5475,7 +5588,9 @@
       "Game.AddToInventory(\"Items.tony_navel_p_zipper_gold\")",
       "Game.AddToInventory(\"Items.tony_navel_p_zipper_steel\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Navel Piercing Set"
+    ]
   },
   {
     "modId": 10690,
@@ -5550,6 +5665,67 @@
     "aliases": [
       "Nerdish X Veegee Kurt Outfit - Both V"
     ]
+  },
+  {
+    "modId": 34499,
+    "name": "Netrunner Suit Pt10",
+    "author": "Veegee",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/34499",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_boots_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_blue\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_clan\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_green\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_grey\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_og\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_pink\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_purple\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_red\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_gloves_yellow\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_harness_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_blue\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_clan\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_green\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_grey\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_og\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_pink\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_purple\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_red\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_hood_yellow\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_blue\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_clan\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_green\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_grey\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_og\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_pink\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_purple\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_red\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_pants_yellow\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_blue\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_clan\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_green\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_grey\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_og\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_pink\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_purple\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_red\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_top_yellow\", 1)",
+      "Game.AddToInventory(\"Items.veegee_netrunner_pt10_waist_black\", 1)"
+    ],
+    "aliases": []
   },
   {
     "modId": 7665,
@@ -6015,7 +6191,7 @@
     "name": "Nola Dreamer's High-End Luxury Jewelry - Chanel - Van Cleef Arpels - Yves Saint Laurent inspired - Archive XL",
     "author": "NolaDreamer",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/34188",
-    "version": "1.0",
+    "version": "1.1",
     "sources": [
       "Cyberpunk 2077",
       "mod-extra-files"
@@ -6064,7 +6240,9 @@
       "Game.AddToInventory(\"Items.nd_accessories_chanel_vca_ysl_necklace_ysl_rosegold\", 1)",
       "Game.AddToInventory(\"Items.nd_accessories_chanel_vca_ysl_necklace_ysl_silver\", 1)"
     ],
-    "aliases": []
+    "aliases": [
+      "ND Chanel VCA YSL Accessories FemV"
+    ]
   },
   {
     "modId": 32021,
@@ -6105,38 +6283,8 @@
       "Game.AddToInventory(\"Items.nd_cartier_necklace3_rosegold\", 1)",
       "Game.AddToInventory(\"Items.nd_cartier_necklace3_silver\", 1)"
     ],
-    "aliases": []
-  },
-  {
-    "modId": 19048,
-    "name": "Nola Dreamer's Lingerie Bodysuit - archive XL",
-    "author": "NolaDreamer",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/19048",
-    "version": "1.1",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_black\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_blue\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_brown\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_green\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_black\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_blue\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_brown\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_green\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_pink\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_red\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_white\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_natural_yellow\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_pink\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_red\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_white\", 1)",
-      "Game.AddToInventory(\"Items.nd_lingerie_bodysuit_yellow\", 1)"
-    ],
     "aliases": [
-      "ND_Lingerie_Bodysuit_FemV"
+      "ND Cartier Accessories FemV"
     ]
   },
   {
@@ -6429,7 +6577,7 @@
     "name": "North Oak Nail Spa - Pedicures and Nails",
     "author": "lovewich",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/24993",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "sources": [
       "Cyberpunk 2077",
       "mod-extra-files"
@@ -6546,7 +6694,9 @@
       "Game.AddToInventory(\"Items.lw_pedi_zap\")",
       "Game.AddToInventory(\"Items.lw_pedi_zygzag\")"
     ],
-    "aliases": []
+    "aliases": [
+      "North Oak Nail Spa - FemV Pedicures and Nails"
+    ]
   },
   {
     "modId": 12076,
@@ -6640,6 +6790,31 @@
     "aliases": []
   },
   {
+    "modId": 36720,
+    "name": "Olymp Outfit",
+    "author": "Veegee",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/36720",
+    "version": "3",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.veegee_olymp_arrow_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_cloak_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_gloves_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_gloves_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_hair_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_pants_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_pants_white\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_top_black\", 1)",
+      "Game.AddToInventory(\"Items.veegee_olymp_top_white\", 1)"
+    ],
+    "aliases": [
+      "Veegee Olymp Outfit"
+    ]
+  },
+  {
     "modId": 22058,
     "name": "OVER THE KNEE SOCKS - AXL ACCESSORIES",
     "author": "meluminary",
@@ -6705,140 +6880,6 @@
       "Game.AddToInventory(\"Items.n3nni_suit_pants_tartan\",1)"
     ],
     "aliases": []
-  },
-  {
-    "modId": 20134,
-    "name": "PARADISE BIKINI - AXL CLOTHING",
-    "author": "meluminary",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/20134",
-    "version": "2",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_black\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_colorblock01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_colorblock02\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_floral01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_floral02\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_green\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_leopard01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_leopard02\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_pink\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_raspberry\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_red\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_stripes01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_white\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_bottom_yellow\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_black\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_colorblock01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_colorblock02\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_floral01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_floral02\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_green\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_leopard01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_leopard02\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_pink\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_raspberry\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_red\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_stripes01\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_white\",1)",
-      "Game.AddToInventory(\"Items.meluminary_paradise_bikini_top_yellow\",1)"
-    ],
-    "aliases": [
-      "MAIN FILE - PARADISE BIKINI"
-    ]
-  },
-  {
-    "modId": 28050,
-    "name": "Paul Night Suit - ArchiveXL",
-    "author": "busyvampire",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/28050",
-    "version": "1.0",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_classic_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_classic_red\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_default\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_gold_honey\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_gold_pattern\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_hanako_bodyguard\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_oxford_light\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_pink\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_sequin_white\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_closed_yellow_mask\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_arasaka_red\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_black_rich\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_blue_rich\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_classic_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_classic_red\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_default\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_gold_honey\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_gold_pattern\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_hanako_bodyguard\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_open_pink\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_oxford_light\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_plaid_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_sequin_white\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_stripes_glossy\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_stripes_glossy_white_shirt\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_closed_yellow_mask\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_arasaka_red\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_black_rich\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_blue_rich\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_classic_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_classic_red\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_default\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_gold_honey\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_gold_pattern\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_hanako_bodyguard\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_open_pink\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_oxford_light\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_plaid_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_sequin_white\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_stripes_glossy\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_stripes_glossy_white_shirt\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_elegant_open_yellow_mask\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_classic_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_classic_red\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_default\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_gold_honey\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_gold_pattern\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_hanako_bodyguard\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_oxford_light\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_pink\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_sequin_white\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_jacket_open_yellow_mask\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_black_sequin\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_brown\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_classic_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_classic_red\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_default\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_gold_honey\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_gold_pattern\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_navy\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_oxford_light\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_plaid_black\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_sequin_white\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_stripes_glossy\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_yellow_mask\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_pants_yellow_tvcelebrity\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_shoes_brown\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_shoes_default\")",
-      "Game.AddToInventory(\"Items.paulnightsuit_shoes_white\")"
-    ],
-    "aliases": [
-      "Paul Night Suit"
-    ]
   },
   {
     "modId": 13413,
@@ -6945,53 +6986,32 @@
     ]
   },
   {
-    "modId": 21496,
-    "name": "Post-Romance Delivery System (Judy) With physical packages",
-    "author": "Dedra",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/21496",
-    "version": "5.0",
+    "modId": null,
+    "name": "Prestige Glasses",
+    "author": null,
+    "url": null,
+    "version": null,
     "sources": [
-      "Cyberpunk 2077"
+      "mod-extra-files"
     ],
     "commands": [
-      "Game.AddToInventory(\"GenericJunkItem23\", 3)",
-      "Game.AddToInventory(\"Items.EpicMaterial1\", 25)",
-      "Game.AddToInventory(\"Items.GoodQualityFood11\", 12)",
-      "Game.AddToInventory(\"Items.HealthBooster\", 5)",
-      "Game.AddToInventory(\"Items.LegendaryMaterial1\", 20)",
-      "Game.AddToInventory(\"Items.QuickHackEpicMaterial1\", 23)",
-      "Game.AddToInventory(\"Items.QuickHackLegendaryMaterial1\", 15)",
-      "Game.AddToInventory(\"Items.TechnicalAbilitySkill_Skillbook\", 1)"
-    ],
-    "aliases": []
-  },
-  {
-    "modId": 21689,
-    "name": "Post-Romance Delivery System (Panam) - With physical packages",
-    "author": "Dedra",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/21689",
-    "version": "5.0",
-    "sources": [
-      "Cyberpunk 2077"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"GenericJunkItem23\", 3)",
-      "Game.AddToInventory(\"Items.BodySkill_Skillbook\", 1)",
-      "Game.AddToInventory(\"Items.EpicMaterial1\", 17)",
-      "Game.AddToInventory(\"Items.HealthBooster\", 4)",
-      "Game.AddToInventory(\"Items.LegendaryMaterial1\", 23)",
-      "Game.AddToInventory(\"Items.LowQualityDrink10\", 1)",
-      "Game.AddToInventory(\"Items.MediumQualityDrink1\", 1)",
-      "Game.AddToInventory(\"Items.MediumQualityDrink4\", 1)",
-      "Game.AddToInventory(\"Items.MediumQualityFood12\", 1)",
-      "Game.AddToInventory(\"Items.MediumQualityFood13\", 1)",
-      "Game.AddToInventory(\"Items.MeleeMod1_Legendary\", 6)",
-      "Game.AddToInventory(\"Items.QuickHackLegendaryMaterial1\", 11)",
-      "Game.AddToInventory(\"Items.ShotgunMod3_Legendary\", 1)",
-      "Game.AddToInventory(\"Items.SmartMod2_Epic\", 2)",
-      "Game.AddToInventory(\"Items.SmartMod3_Uncommon\", 5)",
-      "Game.AddToInventory(\"Items.TechMod2_Epic\", 4)",
-      "Game.AddToInventory(\"Items.money\", 14000)"
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_black_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_black_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_head_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_lowered_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_1_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_1_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_2_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_2_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_3_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_3_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_transparent_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_transparent_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_white_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_white_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_tints_dark\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_tints_light\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_tints_medium\", 1)"
     ],
     "aliases": []
   },
@@ -7000,14 +7020,59 @@
     "name": "Prestige Glasses - FemV and MascV",
     "author": "Sanchez",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/27118",
-    "version": "1.11",
+    "version": "2.0.1",
     "sources": [
       "Cyberpunk 2077"
     ],
     "commands": [
-      "Game.AddToInventory(\"Items.prestige_glasses1_\", 1)",
-      "Game.AddToInventory(\"Items.prestige_glasses2_\", 1)",
-      "Game.AddToInventory(\"Items.prestige_glasses3_\", 1)"
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_black_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_black_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_head_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_lowered_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_1_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_1_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_2_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_2_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_3_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_tortoise_shell_3_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_transparent_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_transparent_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_white_gold\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_glasses_white_silver\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_tints_\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_tints_dark\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_tints_light\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_prestige_tints_medium\", 1)"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 33766,
+    "name": "PSI Cyber Leg Model 003",
+    "author": "PlasticSpaceman",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/33766",
+    "version": "1.01",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.psi_cl_003_left_black_chrome\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_chrome\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_chrome_2\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_default\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_gold\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_kang\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_maxtac\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_midnight\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_militech\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_mono\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_ncpd\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_nes\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_saka\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_snes\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_trauma\",01)",
+      "Game.AddToInventory(\"Items.psi_cl_003_left_trauma_alt\",01)"
     ],
     "aliases": []
   },
@@ -7040,7 +7105,7 @@
     "name": "PSI Sandevistan Model 003",
     "author": "PlasticSpaceman",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/28450",
-    "version": "1.02",
+    "version": "1.03",
     "sources": [
       "Cyberpunk 2077"
     ],
@@ -7057,7 +7122,7 @@
     "name": "Racing Bodysuit - Archive XL M F",
     "author": "Raenef",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/32168",
-    "version": "1.1",
+    "version": "1.2",
     "sources": [
       "Cyberpunk 2077"
     ],
@@ -7110,23 +7175,6 @@
     "aliases": [
       "Red Bottom Pumps"
     ]
-  },
-  {
-    "modId": null,
-    "name": "Ripped Jean Shorts",
-    "author": null,
-    "url": null,
-    "version": null,
-    "sources": [
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_black\", 1)",
-      "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_brown\", 1)",
-      "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_classic_denim\", 1)",
-      "Game.AddToInventory(\"Items.bby_ripped_jean_shorts_light_denim\", 1)"
-    ],
-    "aliases": []
   },
   {
     "modId": 19937,
@@ -7225,7 +7273,9 @@
       "Game.AddToInventory(\"Items.rosapexa_cozy_dress_white\")",
       "Game.AddToInventory(\"Items.rosapexa_cozy_dress_yellow\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Rosa's Cozy Dress"
+    ]
   },
   {
     "modId": 25292,
@@ -8040,11 +8090,48 @@
     ]
   },
   {
+    "modId": 34666,
+    "name": "Round Neck and Henley Shirts",
+    "author": "Buzzler",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/34666",
+    "version": "1.2",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_black\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_blue\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_brown\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_glass_black\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_glass_pink\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_glass_white\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_green\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_grey\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_pink\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_red\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_white\")",
+      "Game.AddToInventory(\"Items.2bt_henley_shirt_yellow\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_black\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_blue\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_brown\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_glass_black\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_glass_pink\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_glass_white\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_green\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_grey\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_pink\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_red\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_white\")",
+      "Game.AddToInventory(\"Items.2bt_round_neck_shirt_yellow\")"
+    ],
+    "aliases": []
+  },
+  {
     "modId": 28867,
     "name": "Ruined Lumina - Archive XL MF",
     "author": "Raenef",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/28867",
-    "version": "1.1",
+    "version": "1.2",
     "sources": [
       "Cyberpunk 2077"
     ],
@@ -8107,141 +8194,6 @@
       "Game.AddToInventory(\"Items.raenef_ruinedluminatop_yellow\")"
     ],
     "aliases": []
-  },
-  {
-    "modId": 26930,
-    "name": "Satin Pyjama Set - FemV - AXL",
-    "author": "veilgardens",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/26930",
-    "version": "1.1",
-    "sources": [
-      "Cyberpunk 2077"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_blackberry\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_charcoal\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_cream\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_expresso\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_garnet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_ginger\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_ivy\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_mauve\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_peacock\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_periwinkle\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_rose\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_saltwater\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_tan\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_ultraviolet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_v2_leopard\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_v2_pink_hearts\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_bottom_v2_red_polka_dots\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_blackberry\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_charcoal\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_cream\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_expresso\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_garnet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_ginger\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_ivy\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_mauve\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_peacock\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_periwinkle\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_rose\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_saltwater\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_tan\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_ultraviolet\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_v2_leopard\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_v2_pink_hearts\")",
-      "Game.AddToInventory(\"Items.veilgardens_satin_pyjama_set_top_v2_red_polka_dots\")"
-    ],
-    "aliases": []
-  },
-  {
-    "modId": 19376,
-    "name": "Secretary Dress - Archive XL",
-    "author": "Hyst - Meluminary",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/19376",
-    "version": "1.0.2",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_berry\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_black\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_blue\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_black_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_black_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_bone_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_bone_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_cranberry_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_cranberry_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_green_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_green_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_lightfawn_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_lightfawn_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_navy_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_navy_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_peacock_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_peacock_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_raspberry_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_bra_v2_raspberry_alt2\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_burgundy\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_green\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_berry\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_black\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_blue\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_burgundy\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_green\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_nude\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_pink\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_red\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_black_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_bone_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_cranberry_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_green_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_lightfawn_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_navy_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_peacock_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_v2_raspberry_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nobra_white\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_nude\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_pink\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_red\",1)",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_black_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_bone_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_cranberry_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_green_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_lightfawn_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_navy_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_peacock_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_v2_raspberry_alt\")",
-      "Game.AddToInventory(\"Items.hyst_secretary_dress_white\",1)"
-    ],
-    "aliases": [
-      "HystxMel - Secretary Dress XL"
-    ]
-  },
-  {
-    "modId": 15913,
-    "name": "Shoe Megapack Vol 1 - High Heels",
-    "author": "beanie",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/15913",
-    "version": "1.0",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.bc_sm_metallic_heels_black\", 1)",
-      "Game.AddToInventory(\"Items.bc_sm_metallic_heels_gold\", 1)",
-      "Game.AddToInventory(\"Items.bc_sm_metallic_heels_mint\", 1)",
-      "Game.AddToInventory(\"Items.bc_sm_metallic_heels_rose\", 1)",
-      "Game.AddToInventory(\"Items.bc_sm_metallic_heels_silver\", 1)",
-      "Game.AddToInventory(\"Items.bc_sm_metallic_heels_sky\", 1)"
-    ],
-    "aliases": [
-      "Metallic Heels"
-    ]
   },
   {
     "modId": null,
@@ -8561,6 +8513,263 @@
     ]
   },
   {
+    "modId": null,
+    "name": "Snug Lounge Set",
+    "author": null,
+    "url": null,
+    "version": null,
+    "sources": [
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_black\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_dark_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_dusty_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_emerald\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_latte\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_light_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_mauve\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_mocha\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_mustard\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_periwinkle\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_raspberry\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_red\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_sage\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_salmon\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_sand\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_white\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_black\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_dark_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_dusty_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_emerald\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_latte\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_light_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_mauve\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_mocha\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_mustard\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_periwinkle\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_raspberry\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_red\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_sage\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_salmon\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_sand\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_white\", 1)"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 34229,
+    "name": "Snug Lounge Set - AXL",
+    "author": "Dusk",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/34229",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_black\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_dark_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_dusty_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_emerald\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_latte\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_light_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_mauve\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_mocha\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_mustard\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_periwinkle\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_raspberry\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_red\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_sage\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_salmon\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_sand\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_hoodie_white\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_black\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_dark_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_dusty_blue\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_emerald\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_latte\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_light_gray\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_mauve\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_mocha\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_mustard\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_periwinkle\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_raspberry\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_red\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_sage\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_salmon\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_sand\", 1)",
+      "Game.AddToInventory(\"Items.dusk_snug_lounge_shorts_white\", 1)"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": null,
+    "name": "Soft Basics",
+    "author": null,
+    "url": null,
+    "version": null,
+    "sources": [
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_custom_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_custom_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_custom_03\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_green\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_grey\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_khaki\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_mocha\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_nude\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_nutmeg\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_orange\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_purple\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_red\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_sienna\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_white\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_wine\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_yellow\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_custom_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_custom_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_custom_03\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_green\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_grey\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_khaki\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_mocha\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_nude\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_nutmeg\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_orange\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_purple\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_red\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_sienna\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_white\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_wine\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_yellow\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_art_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_art_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_copying_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_copying_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_custom_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_custom_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_custom_03\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_blonde_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_blonde_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_brunette_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_brunette_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_front_tuck_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_grey\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_interested_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_interested_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_margiela_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_margiela_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_side_tuck_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_teeth_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_teeth_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_white\", 1)"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": 36182,
+    "name": "Soft Basics - ArchiveXL",
+    "author": "Sancheeezzz",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/36182",
+    "version": "1.01",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_custom_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_custom_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_custom_03\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_green\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_grey\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_khaki\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_mocha\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_nude\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_nutmeg\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_orange\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_purple\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_red\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_sienna\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_white\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_wine\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_bra_yellow\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_baby_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_baby_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_custom_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_custom_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_custom_03\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_green\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_grey\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_khaki\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_mocha\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_nude\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_nutmeg\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_orange\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_purple\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_red\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_sienna\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_white\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_wine\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_panties_yellow\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_art_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_art_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_copying_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_copying_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_custom_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_custom_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_custom_03\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_blonde_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_blonde_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_brunette_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_evil_brunette_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_front_tuck_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_grey\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_interested_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_interested_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_margiela_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_margiela_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_side_tuck_toggle\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_teeth_01\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_teeth_02\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_soft_tee_white\", 1)"
+    ],
+    "aliases": []
+  },
+  {
     "modId": 17388,
     "name": "Splatters - Wearable Blood Overlay for Masc and Fem (AXL) (M-F) (GS)",
     "author": "PinkyDude",
@@ -8578,62 +8787,6 @@
       "Game.AddToInventory(\"Items.PinkyDude_BloodSplatters_face_white\",01)"
     ],
     "aliases": []
-  },
-  {
-    "modId": 18092,
-    "name": "Sport outfit Vol 2 - FEM V (Archive XL)",
-    "author": "Tottes",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/18092",
-    "version": "1.2.1",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.sp2_low_aldecaldos\")",
-      "Game.AddToInventory(\"Items.sp2_low_animals\")",
-      "Game.AddToInventory(\"Items.sp2_low_arasaka\")",
-      "Game.AddToInventory(\"Items.sp2_low_maelstrom\")",
-      "Game.AddToInventory(\"Items.sp2_low_militech\")",
-      "Game.AddToInventory(\"Items.sp2_low_monkysp\")",
-      "Game.AddToInventory(\"Items.sp2_low_mox1\")",
-      "Game.AddToInventory(\"Items.sp2_low_mox2\")",
-      "Game.AddToInventory(\"Items.sp2_low_mox3\")",
-      "Game.AddToInventory(\"Items.sp2_low_ncpd\")",
-      "Game.AddToInventory(\"Items.sp2_low_nicola\")",
-      "Game.AddToInventory(\"Items.sp2_low_samurai\")",
-      "Game.AddToInventory(\"Items.sp2_low_toxic\")",
-      "Game.AddToInventory(\"Items.sp2_low_traumateam\")",
-      "Game.AddToInventory(\"Items.sp2_low_valentinos\")",
-      "Game.AddToInventory(\"Items.sp2_low_white\")",
-      "Game.AddToInventory(\"Items.sp2_low_xcammo_blue\")",
-      "Game.AddToInventory(\"Items.sp2_low_xcammo_green\")",
-      "Game.AddToInventory(\"Items.sp2_low_xcammo_purple\")",
-      "Game.AddToInventory(\"Items.sp2_low_xcammo_red\")",
-      "Game.AddToInventory(\"Items.sp2_top_aldecaldos\")",
-      "Game.AddToInventory(\"Items.sp2_top_animals\")",
-      "Game.AddToInventory(\"Items.sp2_top_arasaka\")",
-      "Game.AddToInventory(\"Items.sp2_top_maelstrom\")",
-      "Game.AddToInventory(\"Items.sp2_top_militech\")",
-      "Game.AddToInventory(\"Items.sp2_top_monkysp\")",
-      "Game.AddToInventory(\"Items.sp2_top_mox1\")",
-      "Game.AddToInventory(\"Items.sp2_top_mox2\")",
-      "Game.AddToInventory(\"Items.sp2_top_mox3\")",
-      "Game.AddToInventory(\"Items.sp2_top_ncpd\")",
-      "Game.AddToInventory(\"Items.sp2_top_nicola\")",
-      "Game.AddToInventory(\"Items.sp2_top_samurai\")",
-      "Game.AddToInventory(\"Items.sp2_top_toxic\")",
-      "Game.AddToInventory(\"Items.sp2_top_traumateam\")",
-      "Game.AddToInventory(\"Items.sp2_top_valentinos\")",
-      "Game.AddToInventory(\"Items.sp2_top_white\")",
-      "Game.AddToInventory(\"Items.sp2_top_xcammo_blue\")",
-      "Game.AddToInventory(\"Items.sp2_top_xcammo_green\")",
-      "Game.AddToInventory(\"Items.sp2_top_xcammo_purple\")",
-      "Game.AddToInventory(\"Items.sp2_top_xcammo_red\")"
-    ],
-    "aliases": [
-      "Sport Outfit Vol 2"
-    ]
   },
   {
     "modId": 22194,
@@ -8699,7 +8852,7 @@
     "name": "Stealthrunner - Stealth Gameplay Expansion",
     "author": "RMK",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/7616",
-    "version": "1.11.1",
+    "version": "1.11.2",
     "sources": [
       "Cyberpunk 2077"
     ],
@@ -8855,7 +9008,9 @@
       "Game.AddToInventory(\"Items.dusty_summer_shorts_aviators_front_10\",1)",
       "Game.AddToInventory(\"Items.dusty_summer_shorts_aviators_front_11\",1)"
     ],
-    "aliases": []
+    "aliases": [
+      "Dusty SummerShorts"
+    ]
   },
   {
     "modId": 31918,
@@ -8893,7 +9048,9 @@
       "Game.AddToInventory(\"Items.atomiic_sunglasses_d_red\",1)",
       "Game.AddToInventory(\"Items.atomiic_sunglasses_d_white\",1)"
     ],
-    "aliases": []
+    "aliases": [
+      "Atomiic Sunglasses Pack"
+    ]
   },
   {
     "modId": 8406,
@@ -9094,7 +9251,9 @@
       "Game.AddToInventory(\"Items.atomiic_smcs_serena_top_red\",1)",
       "Game.AddToInventory(\"Items.atomiic_smcs_serena_top_white\",1)"
     ],
-    "aliases": []
+    "aliases": [
+      "Atomiic Task Force Outfit Serena XL"
+    ]
   },
   {
     "modId": 23481,
@@ -9111,6 +9270,70 @@
     ],
     "aliases": [
       "Tasty Body Rig - AXL"
+    ]
+  },
+  {
+    "modId": 27292,
+    "name": "THE ACTIVEWEAR COLLECTION - AXL CLOTHING",
+    "author": "meluminary and veilgardens",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/27292",
+    "version": "2",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_burgundy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_camoarctic\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_camocandy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_currant\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_electric\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_lightfawn\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_midnight\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_mulberry\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_navy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_obsidian\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_olive\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_peacock\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_pink\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_snow\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_tangerine\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_bra_umbra\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_burgundy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_camoarctic\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_camocandy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_currant\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_electric\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_lightfawn\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_midnight\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_mulberry\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_navy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_obsidian\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_olive\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_peacock\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_pink\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_snow\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_tangerine\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_legging_umbra\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_burgundy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_camoarctic\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_camocandy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_currant\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_electric\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_lightfawn\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_midnight\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_mulberry\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_navy\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_obsidian\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_olive\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_peacock\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_pink\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_snow\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_tangerine\",1)",
+      "Game.AddToInventory(\"Items.melgardens_activewear_top_umbra\",1)"
+    ],
+    "aliases": [
+      "MAIN FILE - ACTIVEWEAR COLLECTION"
     ]
   },
   {
@@ -9184,6 +9407,31 @@
     "aliases": []
   },
   {
+    "modId": 12699,
+    "name": "The RVC00N Dumpster - Zombie Slayer Jacket (M-F) (GS) (Archive XL)",
+    "author": "PinkyDude",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/12699",
+    "version": "2.0.0",
+    "sources": [
+      "Cyberpunk 2077"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Black\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Blue\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Default\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Red\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Rolled_Black\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Rolled_Blue\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Rolled_Default\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Rolled_Red\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Sleeveless_Black\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Sleeveless_Blue\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Sleeveless_Default\",01)",
+      "Game.AddToInventory(\"Items.PinkyDude_ZombieSlayerJacket_Sleeveless_Red\",01)"
+    ],
+    "aliases": []
+  },
+  {
     "modId": null,
     "name": "Top",
     "author": null,
@@ -9208,7 +9456,7 @@
     "name": "Toyota Celica Supra A60 - ArchiveXL",
     "author": "yellingintothevoid",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/33489",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "sources": [
       "Cyberpunk 2077"
     ],
@@ -9339,7 +9587,7 @@
     "name": "True Flashlight - Immersive Tactical Lighting Gadget",
     "author": "ApoKrytia",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/28873",
-    "version": "1.7.0",
+    "version": "1.8.2",
     "sources": [
       "Cyberpunk 2077"
     ],
@@ -9470,50 +9718,6 @@
     "aliases": [
       "Twlight Cocktail Outfit"
     ]
-  },
-  {
-    "modId": 34197,
-    "name": "Ultimate Hailey Suit (Archive XL - ACM - FemV)",
-    "author": "Dusty2077",
-    "url": "https://www.nexusmods.com/cyberpunk2077/mods/34197",
-    "version": "1",
-    "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
-    ],
-    "commands": [
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_bodysuit_01\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_bodysuit_02\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_bodysuit_03\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_bodysuit_04\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_bodysuit_05\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_bodysuit_06\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_boots_01\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_boots_02\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_boots_03\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_boots_04\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_boots_05\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_boots_06\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_gloves_01\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_gloves_02\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_gloves_03\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_gloves_04\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_gloves_05\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_gloves_06\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_suit_01\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_suit_02\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_suit_03\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_suit_04\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_suit_05\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_suit_06\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_visor_01\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_visor_02\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_visor_03\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_visor_04\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_visor_05\",1)",
-      "Game.AddToInventory(\"Items.dusty_ultimatehailey_visor_06\",1)"
-    ],
-    "aliases": []
   },
   {
     "modId": 17491,
@@ -10027,14 +10231,183 @@
     ]
   },
   {
+    "modId": 8668,
+    "name": "Veegee rings - Archive XL",
+    "author": "Veegee",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/8668",
+    "version": "1.1",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.veegee_ring_black_01\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_02\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_03\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_04\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_05\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_06\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_07\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_08\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_09\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_10\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_11\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_12\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_13\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_14\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_16\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_17\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_18\")",
+      "Game.AddToInventory(\"Items.veegee_ring_black_19\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_01\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_02\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_03\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_04\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_05\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_06\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_07\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_08\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_09\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_10\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_11\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_12\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_13\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_14\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_16\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_17\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_18\")",
+      "Game.AddToInventory(\"Items.veegee_ring_gold_19\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_01\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_02\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_03\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_04\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_05\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_06\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_07\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_08\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_09\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_10\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_11\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_12\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_13\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_14\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_16\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_17\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_18\")",
+      "Game.AddToInventory(\"Items.veegee_ring_silver_19\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_01\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_02\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_03\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_04\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_05\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_06\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_07\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_08\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_09\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_10\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_11\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_12\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_13\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_14\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_16\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_17\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_18\")",
+      "Game.AddToInventory(\"Items.veegee_ring_white_19\")"
+    ],
+    "aliases": [
+      "Veegee Rings - FEM Only"
+    ]
+  },
+  {
+    "modId": 37588,
+    "name": "Veegee Zoya Jewelry",
+    "author": "Veegee",
+    "url": "https://www.nexusmods.com/cyberpunk2077/mods/37588",
+    "version": "1",
+    "sources": [
+      "Cyberpunk 2077",
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.veegee_zoya_bracelet_black\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_bracelet_blue\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_bracelet_gold\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_bracelet_silver\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_claw_black\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_claw_blue\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_claw_gold\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_claw_silver\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_earrings_black\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_earrings_blue\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_earrings_gold\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_earrings_silver\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_black\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_blue\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_gold\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_larger_black\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_larger_blue\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_larger_gold\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_larger_silver\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_necklace_silver\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_waist_black\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_waist_blue\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_waist_gold\",1)",
+      "Game.AddToInventory(\"Items.veegee_zoya_waist_silver\",1)"
+    ],
+    "aliases": []
+  },
+  {
+    "modId": null,
+    "name": "Waffled Tank Top",
+    "author": null,
+    "url": null,
+    "version": null,
+    "sources": [
+      "mod-extra-files"
+    ],
+    "commands": [
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_arasaka\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_black_alt\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_blue\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_camo\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_cheetah\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_cheetah_black\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_cheetah_white\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_cream\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_custom\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_dots_1\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_dots_2\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_green\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_grey\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_militech\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_motorsport_1\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_motorsport_2\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_navy\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_orange\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_pink\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_raspberry\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_red\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_samurai\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_stripes_1\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_stripes_2\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_trauma\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_wet_1\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_wet_2\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_white\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_white_alt\", 1)",
+      "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_yellow\", 1)"
+    ],
+    "aliases": []
+  },
+  {
     "modId": 32193,
     "name": "Waffled Tank Top - FemV",
     "author": "Sanchez",
     "url": "https://www.nexusmods.com/cyberpunk2077/mods/32193",
     "version": "1.0",
     "sources": [
-      "Cyberpunk 2077",
-      "mod-extra-files"
+      "Cyberpunk 2077"
     ],
     "commands": [
       "Game.AddToInventory(\"Items.sanchez_waffled_tank_top_\", 1)",
@@ -10191,7 +10564,9 @@
       "Game.AddToInventory(\"Items.scorpion_assault_helmet_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_assault_helmet_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Assault Helmet"
+    ]
   },
   {
     "modId": 30124,
@@ -10410,7 +10785,9 @@
       "Game.AddToInventory(\"Items.scorpion_combat_carrier_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_combat_carrier_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Combat Plate Carrier"
+    ]
   },
   {
     "modId": 26406,
@@ -10602,7 +10979,9 @@
       "Game.AddToInventory(\"Items.scorpion_viper_visor_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_viper_visor_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex G24 Viper Visor"
+    ]
   },
   {
     "modId": 20394,
@@ -10795,7 +11174,9 @@
       "Game.AddToInventory(\"Items.scorpion_utility_pants_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_utility_pants_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Panam Pants"
+    ]
   },
   {
     "modId": 32177,
@@ -10852,7 +11233,9 @@
       "Game.AddToInventory(\"Items.scorpion_panoptes_nvg_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_panoptes_nvg_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Panoptes GPNV Goggles"
+    ]
   },
   {
     "modId": 22082,
@@ -11106,7 +11489,9 @@
       "Game.AddToInventory(\"Items.scorpion_tactical_harness_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_tactical_harness_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Tactical Harness"
+    ]
   },
   {
     "modId": 31320,
@@ -11145,6 +11530,8 @@
       "Game.AddToInventory(\"Items.scorpion_turtleneck_jacket_white_Legendary\")",
       "Game.AddToInventory(\"Items.scorpion_turtleneck_jacket_zealot_Legendary\")"
     ],
-    "aliases": []
+    "aliases": [
+      "Zenitex Turtleneck Jacket"
+    ]
   }
 ]
