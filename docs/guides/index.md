@@ -43,6 +43,38 @@ beyond the basic [Installation](../installation/index.md) steps.
 
     Configuring Cyber Engine Tweaks and reading its console log.
 
+-   :material-human-female:{ .lg .middle } **[Changing Your Body Mod](changing_body_mod.md)**
+
+    ---
+
+    Swap in ANGEL Body, or any other body mod, without breaking clothing or
+    refits.
+
+-   :material-lightning-bolt:{ .lg .middle } **[How to Use Ultra Plus Mod](ultra_plus_mod.md)**
+
+    ---
+
+    Using the Ultra Plus mod with the collection. Full guide coming soon.
+
+-   :material-palette:{ .lg .middle } **[Installing and Using RESHADE](reshade.md)**
+
+    ---
+
+    Install ReShade and get it ready for your preferred visual preset.
+
+-   :material-puzzle-plus:{ .lg .middle } **[Adding Personal Mods to Preem Edition](adding_personal_mods.md)**
+
+    ---
+
+    Safely add your own mods on top of the collection without risking your
+    main setup.
+
+-   :material-account-edit:{ .lg .middle } **[Character Creation Guide](character_creation.md)**
+
+    ---
+
+    Building your V with the mods in the collection. Full guide coming soon.
+
 </div>
 
 !!! note "More guides coming"
