@@ -1647,37 +1647,6 @@ Run around Night City with Jackie's iconic weapon, 'Bramido'.
 </div>
 </dialog>
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-militechsights" data-tags="scope sight night vision militech optics">
-<span class="pt-mod-card-name">New Scopes - Militech Sight Pack</span>
-<span class="pt-mod-card-tagline">New sights, including a night vision scope.</span>
-</button>
-
-<dialog class="pt-feature-modal" id="mod-militechsights" markdown="1">
-<div class="pt-feature-modal-inner" markdown="1">
-<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">New Scopes - Militech Sight Pack</p>
-<div class="pt-mod-tabs" markdown="1">
-
-<section class="pt-mod-tab" data-label="Overview" markdown="1">
-<div class="pt-feature-modal-entry" markdown="1">
-<div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/new-scopes.avif" alt="Militech Sight Pack night vision scope">
-</div>
-<div class="pt-feature-modal-text" markdown="1">
-
-Level up your sights, and see everything through a different lens,
-featuring the Militech Sight Pack - Night Vision scope.
-
-<span class="pt-feature-caption">Feature of the [Militech Sight Pack](https://www.nexusmods.com/cyberpunk2077/mods/25490) mod.</span>
-
-</div>
-</div>
-</section>
-
-</div>
-</div>
-</dialog>
-
 <button type="button" class="pt-mod-card" data-pt-feature-open="mod-tdo" data-tags="tdo sandevistan kerenzikov time dilation slow motion operating system rewind teleport">
 <span class="pt-mod-card-name">Time Dilation Overhaul</span>
 <span class="pt-mod-card-tagline">Reworked Sandevistans, smarter enemy time dilation and wild new operating systems.</span>
