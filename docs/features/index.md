@@ -19,6 +19,10 @@ you boot in.
     search box to find a specific mod or feature, and expand or collapse
     each category to keep things tidy.
 
+    **Page feeling slow or choppy?** Make sure hardware acceleration is turned
+    on in your browser's settings, then restart the browser. In Chrome and
+    Edge it's called "Use graphics acceleration when available".
+
 <!--
   HOW THIS PAGE IS BUILT
   ----------------------

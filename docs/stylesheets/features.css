@@ -227,6 +227,7 @@
   width: 90vw;
   max-height: 85vh;
   overflow-y: auto;
+  overscroll-behavior: contain; /* don't scroll the page behind */
   border: 1px solid var(--pt-neon-cyan);
   border-radius: 0.6rem;
   padding: 0;
@@ -236,8 +237,9 @@
 }
 
 .pt-feature-modal::backdrop {
-  background: rgba(0, 0, 0, 0.7);
-  backdrop-filter: blur(2px);
+  /* No backdrop-filter: blurring the page behind costs frames while the
+     popup scrolls. A slightly darker scrim reads much the same. */
+  background: rgba(0, 0, 0, 0.8);
 }
 
 .pt-feature-modal-inner {

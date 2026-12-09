@@ -23,6 +23,8 @@
       // data-src already defers loading until now. Native lazy loading on
       // top of that can leave a video blank inside a just-opened popup.
       img.removeAttribute("loading");
+      // Decode big images off the main thread so scrolling doesn't hitch.
+      img.setAttribute("decoding", "async");
       img.src = img.getAttribute("data-src");
       img.removeAttribute("data-src");
     });
