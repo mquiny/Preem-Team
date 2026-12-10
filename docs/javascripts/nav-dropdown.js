@@ -7,18 +7,10 @@
    anywhere on the site shows every installation page, not just after you've
    clicked into that section.
 
-   SECTIONS below mirrors mkdocs.yml's nav tree by hand (same approach
-   backgrounds.js already uses for per-tab background art) -- keep it in
-   sync whenever a nav section's sub-pages change. Only sections with
-   more than one page get an entry; a tab with no entry here just stays a
-   plain link, matching Home/Features/Commands/FAQ which have nothing to
-   drop down to.
-
-   Hrefs are relative segments resolved against each tab's OWN href
-   (which Material already renders correctly for wherever the site is
-   actually deployed -- the apex domain, or a GitHub Pages project
-   subpath) via the URL constructor, rather than hardcoding root-relative
-   paths that would silently break under a subpath deployment.
+   What goes in each dropdown is read from the sidebar navigation that
+   Material puts on every page, so it always matches mkdocs.yml: a page
+   that is added, hidden or reordered needs no change here. Tabs with no
+   sub-pages stay plain links.
 
    The dropdown is appended to <body> with position:fixed and shown/hidden
    via JS on hover/focus, rather than living inside .md-tabs__item with
@@ -27,47 +19,6 @@
    clip a dropdown nested inside it regardless of z-index.
    ========================================================================== */
 (function () {
-  var SECTIONS = {
-    "Installation": [
-      { label: "Install the PE Collection", href: "" },
-      { label: "Update the PE Collection", href: "updating_cpe_collection/" },
-      { label: "Post Install", href: "post_install/" }
-    ],
-    "Guides": [
-      { label: "Guides", href: "" },
-      { label: "Clean Install", href: "clean_install/" },
-      { label: "How to Downgrade", href: "downgrading/" },
-      { label: "Let's Go Nuclear", href: "nuclear_install/" },
-      { label: "CET Setup", href: "cet_setup/" },
-      { label: "Changing Your Body Mod", href: "changing_body_mod/" },
-      { label: "How to Use Ultra Plus Mod", href: "ultra_plus_mod/" },
-      { label: "Installing and Using RESHADE", href: "reshade/" },
-      { label: "Adding Personal Mods to Preem Edition", href: "adding_personal_mods/" },
-      { label: "Character Creation Guide", href: "character_creation/" }
-    ],
-    "Changelog": [
-      { label: "Current Revision", href: "" },
-      { label: "Archived Revisions", href: "archive/" }
-    ],
-    "Showcase": [
-      { label: "Showcase", href: "" },
-      { label: "Archive", href: "archive/" }
-    ],
-    "Troubleshooting": [
-      { label: "Troubleshooting", href: "" },
-      { label: "Common Problems", href: "common_problems/" },
-      { label: "How to Bisect", href: "how_to_bisect/" },
-      { label: "Issue Viewer", href: "issue_viewer/" },
-      { label: "Issue Archive", href: "issue_archive/" },
-      { label: "Quick Commands", href: "quick_commands/" },
-      { label: "Known Issues", href: "known_issues/" }
-    ],
-    "Meet the Team": [
-      { label: "Meet the Team", href: "" },
-      { label: "StreetCred Leaderboard", href: "streetcred/" }
-    ]
-  };
-
   var HIDE_DELAY_MS = 150; // small grace period so moving the mouse from the tab down into the dropdown doesn't close it first
 
   // Whichever dropdown is currently open, tracked so a different tab's
@@ -82,14 +33,40 @@
     if (openDropdown === dropdown) openDropdown = null;
   }
 
-  function buildDropdown(tabHref, entries) {
+  function entryFor(link) {
+    var text = link.querySelector(".md-ellipsis") || link;
+    return { label: text.textContent.trim(), href: link.href };
+  }
+
+  // The pages inside the sidebar section called `name`.
+  function sectionEntries(name) {
+    var sections = document.querySelectorAll(".md-nav--primary > .md-nav__list > .md-nav__item--nested");
+    for (var i = 0; i < sections.length; i++) {
+      var nav = sections[i].querySelector(":scope > nav.md-nav");
+      var title = nav && nav.querySelector(":scope > .md-nav__title");
+      if (!title || title.textContent.trim() !== name) continue;
+
+      var entries = [];
+      // A section with its own front page lists that first.
+      var index = sections[i].querySelector(":scope > .md-nav__container > a[href]");
+      if (index) entries.push(entryFor(index));
+      nav.querySelectorAll(":scope > .md-nav__list > .md-nav__item").forEach(function (item) {
+        var link = item.querySelector(":scope > a[href], :scope > .md-nav__container > a[href]");
+        if (link) entries.push(entryFor(link));
+      });
+      return entries;
+    }
+    return [];
+  }
+
+  function buildDropdown(entries) {
     var ul = document.createElement("ul");
     ul.className = "pt-nav-dropdown";
 
     entries.forEach(function (entry) {
       var li = document.createElement("li");
       var a = document.createElement("a");
-      a.href = new URL(entry.href, tabHref).href;
+      a.href = entry.href;
       a.textContent = entry.label;
       li.appendChild(a);
       ul.appendChild(li);
@@ -152,10 +129,10 @@
       var link = li.querySelector(".md-tabs__link");
       if (!link) return;
 
-      var entries = SECTIONS[link.textContent.trim()];
-      if (!entries) return;
+      var entries = sectionEntries(link.textContent.trim());
+      if (entries.length < 2) return;
 
-      var dropdown = buildDropdown(link.href, entries);
+      var dropdown = buildDropdown(entries);
       wireUp(li, dropdown);
       li.dataset.ptDropdownWired = "true";
     });

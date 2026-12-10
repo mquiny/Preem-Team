@@ -220,6 +220,6 @@ extra_javascript:
   - javascripts/spawn-commands.js?v=1
   - javascripts/mod-history.js?v=1
   - javascripts/config-version-history.js?v=1
-  - javascripts/nav-dropdown.js?v=5
+  - javascripts/nav-dropdown.js?v=6
   - javascripts/nav-tabs-scroll.js?v=1
   - javascripts/patch-notice.js?v=1
