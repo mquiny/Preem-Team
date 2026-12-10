@@ -19,6 +19,9 @@
    clip a dropdown nested inside it regardless of z-index.
    ========================================================================== */
 (function () {
+  // Tabs whose dropdown leaves out the page the tab itself goes to.
+  var NO_SELF_LINK = ["Guides", "Troubleshooting"];
+
   var HIDE_DELAY_MS = 150; // small grace period so moving the mouse from the tab down into the dropdown doesn't close it first
 
   // Whichever dropdown is currently open, tracked so a different tab's
@@ -54,8 +57,7 @@
         var link = item.querySelector(":scope > a[href], :scope > .md-nav__container > a[href]");
         if (link) entries.push(entryFor(link));
       });
-      // Clicking the tab already goes to the page named after it, so the
-      // dropdown doesn't list that one again.
+      if (NO_SELF_LINK.indexOf(name) === -1) return entries;
       return entries.filter(function (entry) { return entry.label !== name; });
     }
     return [];
