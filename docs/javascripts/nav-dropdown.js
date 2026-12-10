@@ -47,14 +47,16 @@
       if (!title || title.textContent.trim() !== name) continue;
 
       var entries = [];
-      // A section with its own front page lists that first.
+      // A section's own front page counts too.
       var index = sections[i].querySelector(":scope > .md-nav__container > a[href]");
       if (index) entries.push(entryFor(index));
       nav.querySelectorAll(":scope > .md-nav__list > .md-nav__item").forEach(function (item) {
         var link = item.querySelector(":scope > a[href], :scope > .md-nav__container > a[href]");
         if (link) entries.push(entryFor(link));
       });
-      return entries;
+      // Clicking the tab already goes to the page named after it, so the
+      // dropdown doesn't list that one again.
+      return entries.filter(function (entry) { return entry.label !== name; });
     }
     return [];
   }
@@ -130,7 +132,7 @@
       if (!link) return;
 
       var entries = sectionEntries(link.textContent.trim());
-      if (entries.length < 2) return;
+      if (!entries.length) return;
 
       var dropdown = buildDropdown(entries);
       wireUp(li, dropdown);
