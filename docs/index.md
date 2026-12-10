@@ -10,6 +10,7 @@ description: Preem Team, a curated Cyberpunk 2077 mod collection.
 > `> LOADING PREEM TEAM DATABASE...`
 
 **Welcome Choom, You've reached the home of the Preem Team, we hope you enjoy your stay**
+
 <div class="pt-flavor">
 "Every city's got a skeleton. Ours just happens to run on mods." - Preem Team crew
 </div>
@@ -38,12 +39,11 @@ The Preem Team collection typically bundles together categories like:
     CET, RED4ext, ArchiveXL, TweakXL, and the other foundational tools every
     other mod builds on top of.
 
--   :material-palette:{ .lg .middle } **Visual & Immersion**
+-   :material-star:{ .lg .middle } **Survival & Immersion**
 
     ---
 
-    ReShade presets, weather overhauls, HUD tweaks, and graphical fixes tuned
-    for a consistent netrunner-noir aesthetic.
+    Survival and Immersive mods, such as Dark Future, True Night Vision, Weeee, to make the Night City feel more alive
 
 -   :material-pistol:{ .lg .middle } **Gameplay & Balance**
 
@@ -52,12 +52,24 @@ The Preem Team collection typically bundles together categories like:
     Combat rebalances, cyberware overhauls, and difficulty tweaks curated for
     a fair but brutal Night City.
 
--   :material-account-group:{ .lg .middle } **Immersion & RP**
+-   :material-account-group:{ .lg .middle } **NPCS & Dialogues**
 
     ---
 
     Dialogue expansions, romance mods, and world-building additions that
     slot cleanly into the base game's tone.
+
+-   :material-palette:{ .lg .middle } **Character Customization**
+
+    ---
+
+    Outfits, Hairstyles, Cyberware, additions that help your V stand out in the crowd
+
+-   :material-lightning-bolt:{ .lg .middle } **Visuals & Graphics**
+
+    ---
+
+    Making Night City looks a good as possible, with the least impact to your framerate. 
 
 </div>
 
