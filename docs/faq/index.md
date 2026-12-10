@@ -50,6 +50,16 @@ someone's probably already answered it.
     Vortex is recommended for this collection, given it have over 900 mods, manually installing all of them will be a giant pain, Vortex is easier to use, and it manages the mods and
     conflicts automatically.
 
+## Collection Questions
+
+??? question "Can I make changes to the collection"
+    You can yes, however make sure you are aware of any potential conflicts you may introduce if a similar mod is already in the collection, if for example you attempt to add the Angel Body Mod, without disabling Preem Editions included EVB (Enhanced Vanilla Breasts) mod, you will have conflicting body mods competing.
+
+    It's important to also make sure any dependencies your "manual" mod might require to function will also need to be checked and installed if they're not included in Preem Edition. So if your mod depends on RedGraph, make sure RedGraph is also installed.
+
+    We have a handy guide [here](https://preem.team/guides/adding_personal_mods/), which can help run you through installing your own mods.
+
+
 ## Troubleshooting
 
 ??? question "The game crashes on launch after installing. What do I do?"
