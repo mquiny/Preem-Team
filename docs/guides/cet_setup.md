@@ -31,6 +31,8 @@ Cyber Engine Tweaks is a scripting framework that lets mods hook into the
 game engine at runtime. It also ships with an in-game console overlay used
 for debugging, running commands, and managing loaded mods.
 
+THIS IS A TEST
+
 Most of the collection's gameplay and UI mods depend on CET being installed
 and configured correctly.
 
