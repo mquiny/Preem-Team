@@ -50,12 +50,6 @@ beyond the basic [Installation](../installation/index.md) steps.
     Swap in ANGEL Body, or any other body mod, without breaking clothing or
     refits.
 
--   :material-lightning-bolt:{ .lg .middle } **[How to Use Ultra Plus Mod](ultra_plus_mod.md)**
-
-    ---
-
-    Using the Ultra Plus mod with the collection. Full guide coming soon.
-
 -   :material-palette:{ .lg .middle } **[Installing and Using RESHADE](reshade.md)**
 
     ---
