@@ -69,12 +69,6 @@ beyond the basic [Installation](../installation/index.md) steps.
     Safely add your own mods on top of the collection without risking your
     main setup.
 
--   :material-account-edit:{ .lg .middle } **[Character Creation Guide](character_creation.md)**
-
-    ---
-
-    Building your V with the mods in the collection. Full guide coming soon.
-
 </div>
 
 !!! note "More guides coming"

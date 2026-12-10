@@ -107,7 +107,6 @@ nav:
       - How to Use Ultra Plus Mod: guides/ultra_plus_mod.md
       - Installing and Using RESHADE: guides/reshade.md
       - Adding Personal Mods to Preem Edition: guides/adding_personal_mods.md
-      - Character Creation Guide: guides/character_creation.md
   - Config:
       - config/index.md
       - Version History: config/version_history.md
