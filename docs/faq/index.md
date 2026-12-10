@@ -40,12 +40,6 @@ someone's probably already answered it.
     No. [Installation](../installation/index.md) is written assuming zero
     prior modding experience, and is very easy to follow. If you do get stuck, we're always on hand to help in our [Discord](https://discord.gg/QvYzYZFmnE)
 
-??? question "Can I add my own mods on top of the collection?"
-    You can, but it's not officially supported, extra mods can conflict
-    with the collection's mods or tested configuration. If you do,
-    add them **after** confirming the base collection works, one at a time,
-    so you can identify what broke if something does.
-
 ??? question "Vortex or manual install, which is better?"
     Vortex is recommended for this collection, given it have over 900 mods, manually installing all of them will be a giant pain, Vortex is easier to use, and it manages the mods and
     conflicts automatically.
