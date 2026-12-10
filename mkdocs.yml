@@ -87,7 +87,7 @@ extra_css:
   - stylesheets/config-version-history.css?v=1
   - stylesheets/nav-dropdown.css?v=1
   - stylesheets/feedback.css?v=3
-  - stylesheets/patch-notice.css?v=1
+  - stylesheets/notices.css?v=1
 
 nav:
   - Home: index.md
@@ -193,13 +193,6 @@ markdown_extensions:
   - pymdownx.smartsymbols
 
 extra:
-  # Notice above every page title while the collection lags behind a game
-  # patch. Set enabled to false once Preem Edition supports it. Changing
-  # new_version makes the notice reappear for people who dismissed it.
-  patch_notice:
-    enabled: true
-    supported_version: "2.5"
-    new_version: "2.51"
   social:
     - icon: fontawesome/brands/discord
       link: https://discord.gg/QvYzYZFmnE
@@ -222,4 +215,4 @@ extra_javascript:
   - javascripts/config-version-history.js?v=1
   - javascripts/nav-dropdown.js?v=7
   - javascripts/nav-tabs-scroll.js?v=1
-  - javascripts/patch-notice.js?v=1
+  - javascripts/notices.js?v=1

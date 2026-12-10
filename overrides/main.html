@@ -27,26 +27,10 @@
 {% endblock %}
 
 {#
-  Site-wide "don't update yet" notice, above every page title. Switched on
-  and worded from extra.patch_notice in mkdocs.yml. Starts hidden;
-  javascripts/patch-notice.js reveals it unless the reader has already
-  acknowledged this patch.
+  Site notices, above every page title. javascripts/notices.js fills this in
+  from docs/notices.json, which is edited in the Admin Panel.
 #}
 {% block content %}
-  {% set notice = config.extra.patch_notice %}
-  {% if notice and notice.enabled %}
-    <details class="pt-patch-notice" data-pt-patch-notice="{{ notice.new_version }}" open hidden>
-      <summary>Preem Edition is not {{ notice.new_version }} compatible yet</summary>
-      <div class="pt-patch-notice-body">
-        <p><strong>Stay on game version {{ notice.supported_version }}</strong> and don't install the {{ notice.new_version }} update until the <a href="{{ 'changelog/' | url }}">Changelog</a> says we support it.</p>
-        <p>Updated by accident? Follow <a href="{{ 'guides/downgrading/' | url }}">How to Downgrade</a>.</p>
-        <label class="pt-patch-notice-ack">
-          <input type="checkbox" data-pt-patch-ack>
-          I've read this and I'll stay on {{ notice.supported_version }}
-        </label>
-        <button type="button" class="pt-patch-notice-dismiss" data-pt-patch-dismiss disabled>Dismiss</button>
-      </div>
-    </details>
-  {% endif %}
+  <div id="pt-notices"></div>
   {{ super() }}
 {% endblock %}

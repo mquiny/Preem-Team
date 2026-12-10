@@ -1,0 +1,15 @@
+{
+  "notices": [
+    {
+      "id": "patch-2-51",
+      "rev": 1,
+      "title": "Preem Edition is not 2.51 compatible yet",
+      "message": "**Stay on game version 2.5** and don't install the 2.51 update until the [Changelog](changelog/) says we support it.\n\nUpdated by accident? Follow [How to Downgrade](guides/downgrading/).",
+      "style": "warning",
+      "collapsible": true,
+      "dismiss": "confirm",
+      "confirmText": "I've read this and I'll stay on 2.5",
+      "until": null
+    }
+  ]
+}
