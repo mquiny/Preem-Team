@@ -155,3 +155,17 @@
   opacity: 0.75;
   color: var(--pt-neon-pink);
 }
+
+/* Small "Team login" link at the end of the footer text. */
+.md-copyright .pt-team-login {
+  margin-left: 0.6em;
+  padding-left: 0.8em;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+.md-copyright .pt-team-login:hover,
+.md-copyright .pt-team-login:focus-visible {
+  opacity: 1;
+}

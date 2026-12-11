@@ -12,6 +12,7 @@ edit_uri: edit/main/docs/
 copyright: >-
   Preem Team is a fan-made mod collection. Not affiliated with CD PROJEKT RED.
   Cyberpunk 2077 and all related trademarks are property of their respective owners.
+  <a class="pt-team-login" href="https://admin.preem.team" rel="noopener">Team login</a>
 
 theme:
   name: material
@@ -74,7 +75,7 @@ theme:
 # old script. Bump the number on a specific file whenever you edit it
 # (no need to touch the others) to force browsers to fetch it fresh.
 extra_css:
-  - stylesheets/extra.css?v=1
+  - stylesheets/extra.css?v=2
   - stylesheets/backgrounds.css?v=17
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
