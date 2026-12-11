@@ -28,6 +28,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const safe = require("./safe-text");
 
 const INDEX_PATH = path.join(__dirname, "..", "docs", "showcase", "index.md");
 const ARCHIVE_PATH = path.join(__dirname, "..", "docs", "showcase", "archive.md");
@@ -69,6 +70,9 @@ function entryMarkers(submissionId) {
 // dispatch fires), and committed into the repo alongside the page — a
 // normal file the site controls forever after, independent of Discord.
 async function downloadImage(imageUrl, submissionId) {
+  // Only ever fetch from Discord, never an address someone else picked.
+  imageUrl = safe.discordUrl(imageUrl);
+  if (!imageUrl) throw new Error(`Showcase image for "${submissionId}" is not a Discord link.`);
   const response = await fetch(imageUrl);
   if (!response.ok) {
     throw new Error(
@@ -105,14 +109,17 @@ async function downloadImage(imageUrl, submissionId) {
 // Builds one gallery card as a Material "grid cards" list item — NOT
 // wrapped in its own entry markers (the caller adds those).
 function buildCard(payload, localImagePath) {
-  const title = payload.title || "Showcase submission";
+  const title = safe.text(payload.title) || "Showcase submission";
+  const username = safe.text(payload.username);
+  const channel = safe.text(payload.channel);
+  const messageUrl = safe.discordUrl(payload.message_url);
   const lines = [
-    `-   ![Screenshot posted by ${payload.username} in ${payload.channel}](${localImagePath})`,
+    `-   ![Screenshot posted by ${username} in ${channel}](${localImagePath})`,
     `    **${title}**`,
-    `    *Posted by \`${payload.username}\` in ${payload.channel}*`
+    `    *Posted by \`${String(payload.username).replace(/[`\r\n]/g, " ").trim()}\` in ${channel}*`
   ];
-  if (payload.message_url) {
-    lines.push(`    [View original post](${payload.message_url})`);
+  if (messageUrl) {
+    lines.push(`    [View original post](${messageUrl})`);
   }
   return lines.join("\n");
 }
@@ -176,7 +183,7 @@ function extractMonthSections(gridInner) {
 
 async function main() {
   const payload = readPayload();
-  const submissionId = payload.submission_id;
+  const submissionId = safe.id(payload.submission_id);
   if (!submissionId) {
     throw new Error("Payload is missing submission_id");
   }

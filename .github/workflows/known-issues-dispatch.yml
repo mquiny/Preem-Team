@@ -20,6 +20,9 @@ jobs:
         run: node scripts/apply-known-issues.js
 
       - name: Commit and push
+        env:
+          PAYLOAD_STATUS: ${{ github.event.client_payload.status }}
+          PAYLOAD_ISSUE_ID: ${{ github.event.client_payload.issue_id }}
         run: |
           git config user.name "Preem Team Bot"
           git config user.email "actions@github.com"
@@ -28,5 +31,5 @@ jobs:
             echo "No known-issue changes to commit (probably already applied)"
             exit 0
           fi
-          git commit -m "Known issue: ${{ github.event.client_payload.status }} ${{ github.event.client_payload.issue_id }}"
+          git commit -m "Known issue: $PAYLOAD_STATUS $PAYLOAD_ISSUE_ID"
           git push

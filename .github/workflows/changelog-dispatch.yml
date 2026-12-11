@@ -20,6 +20,8 @@ jobs:
         run: node scripts/apply-changelog.js
 
       - name: Commit and push
+        env:
+          PAYLOAD_VERSION: ${{ github.event.client_payload.version }}
         run: |
           git config user.name "Preem Team Bot"
           git config user.email "actions@github.com"
@@ -28,5 +30,5 @@ jobs:
             echo "No changelog changes to commit"
             exit 0
           fi
-          git commit -m "Update changelog: ${{ github.event.client_payload.version }}"
+          git commit -m "Update changelog: $PAYLOAD_VERSION"
           git push

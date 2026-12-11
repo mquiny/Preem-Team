@@ -17,6 +17,7 @@ jobs:
       - name: Apply feedback payload and push (retries on push race)
         env:
           FEEDBACK_PAYLOAD: ${{ toJson(github.event.client_payload) }}
+          PAYLOAD_SUBMISSION_ID: ${{ github.event.client_payload.submission_id }}
         run: |
           git config user.name "Preem Team Bot"
           git config user.email "actions@github.com"
@@ -35,7 +36,7 @@ jobs:
               exit 0
             fi
 
-            git commit -m "Feedback: feature submission ${{ github.event.client_payload.submission_id }}"
+            git commit -m "Feedback: feature submission $PAYLOAD_SUBMISSION_ID"
 
             if git push; then
               echo "Pushed successfully on attempt $attempt"
@@ -47,5 +48,5 @@ jobs:
             git reset --hard origin/main
           done
 
-          echo "::error::Failed to push feedback update after 5 attempts (submission ${{ github.event.client_payload.submission_id }})"
+          echo "::error::Failed to push feedback update after 5 attempts (submission $PAYLOAD_SUBMISSION_ID)"
           exit 1

@@ -83,7 +83,8 @@ function buildEntry(payload, resolved) {
     const resolvedDate = formatDate(payload.resolved_at);
     if (resolvedDate) metaParts.push(`resolved ${resolvedDate}`);
   }
-  if (payload.message_url) metaParts.push(`[View original message](${payload.message_url})`);
+  const issueLink = require("./safe-text").discordUrl(payload.message_url);
+  if (issueLink) metaParts.push(`[View original message](${issueLink})`);
 
   const bodyLines = [description];
   if (metaParts.length > 0) {

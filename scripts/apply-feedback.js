@@ -24,6 +24,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const safe = require("./safe-text");
 
 const INDEX_PATH = path.join(__dirname, "..", "docs", "feedback", "index.md");
 
@@ -57,28 +58,30 @@ function entryMarkers(submissionId) {
 // start with a stray `""`. Truncated rather than rejected: staff picked
 // this message on purpose, better to show most of it than nothing.
 function sanitizeMessage(text) {
-  let clean = text.replace(/\r\n/g, " ").replace(/\n+/g, " ").trim();
+  let clean = String(text).replace(/\r\n/g, " ").replace(/\n+/g, " ").trim();
   clean = clean.replace(/^["“]+|["”]+$/g, "").trim();
   if (clean.length > MAX_MESSAGE_LENGTH) {
     clean = `${clean.slice(0, MAX_MESSAGE_LENGTH).trim()}…`;
   }
-  return clean;
+  return safe.text(clean);
 }
 
 function buildEntry(payload) {
-  const { start, end } = entryMarkers(payload.submission_id);
-  const avatar = payload.avatar_url
-    ? `![](${payload.avatar_url}){ .pt-feedback-avatar }`
+  const { start, end } = entryMarkers(safe.id(payload.submission_id));
+  const avatarUrl = safe.discordUrl(payload.avatar_url);
+  const messageUrl = safe.discordUrl(payload.message_url);
+  const avatar = avatarUrl
+    ? `![](${avatarUrl}){ .pt-feedback-avatar }`
     : "";
-  const link = payload.message_url
-    ? `[View original message](${payload.message_url})`
+  const link = messageUrl
+    ? `[View original message](${messageUrl})`
     : "";
 
   return [
     start,
     `-   > "${sanitizeMessage(payload.message)}"`,
     "",
-    `    ${avatar} **${payload.username}** · *${payload.channel || "#feedback"}*${link ? ` · ${link}` : ""}`,
+    `    ${avatar} **${safe.text(payload.username)}** · *${safe.text(payload.channel) || "#feedback"}*${link ? ` · ${link}` : ""}`,
     end
   ].join("\n");
 }
@@ -92,7 +95,7 @@ function main() {
 
   let content = fs.readFileSync(INDEX_PATH, "utf8");
 
-  const { start: entryStart, end: entryEnd } = entryMarkers(payload.submission_id);
+  const { start: entryStart, end: entryEnd } = entryMarkers(safe.id(payload.submission_id));
   const existingStart = content.indexOf(entryStart);
   if (existingStart !== -1) {
     const existingEnd = content.indexOf(entryEnd, existingStart);

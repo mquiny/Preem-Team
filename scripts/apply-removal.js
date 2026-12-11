@@ -21,6 +21,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const safe = require("./safe-text");
 
 const SHOWCASE_INDEX = path.join(__dirname, "..", "docs", "showcase", "index.md");
 const SHOWCASE_ARCHIVE = path.join(__dirname, "..", "docs", "showcase", "archive.md");
@@ -113,6 +114,7 @@ function main() {
     throw new Error("Payload missing required field(s): submission_id, source");
   }
 
+  safe.id(payload.submission_id);
   if (payload.source === "showcase") {
     removeShowcase(payload.submission_id);
   } else if (payload.source === "feedback") {
