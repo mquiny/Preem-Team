@@ -283,6 +283,7 @@ Now it's time to select the collection to be downloaded/installed
 2. Watch the initial loading screen, you should see the **Cyber Engine Tweaks** console flash briefly, confirming CET loaded. (First time users may be prompted to set a keybind. Make sure it's a key you will remember)
 3. Once in the main menu, press your CET hotkey (default: `` ` `` or `~`) to open the console overlay and confirm the mod list is populated.
 4. Confirm you have 'mods' and 'mods settings' options in the main menu to confirm mods are installed.
+
 !!! success "You're in"
     If every box above is checked, congratulations, choom, you're running
     the full Preem Team collection. Welcome to a better Night City.
@@ -291,6 +292,11 @@ Now it's time to select the collection to be downloaded/installed
     Don't panic. Head straight to [Troubleshooting](../troubleshooting/index.md).
     Most first-install issues are covered in
     [Common Problems](../troubleshooting/common_problems.md).
+
+!!! warning "Don't manually update mods"
+    We strongly recommend you do not manually update any mods inside of Preem Edition, unless you know what you are doing, or have been told to. By updating ahead of a revision update, you are running the risk of compatibility issues and crashing. So please leave mods inside of the collection itself for us to update.
+
+    Your own personal mods have the same caveat as when you installed them, you are responsible for making sure they're compatible with Preem Edition.
 
 </details>
 
