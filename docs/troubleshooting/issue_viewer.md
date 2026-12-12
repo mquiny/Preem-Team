@@ -44,7 +44,7 @@ below to report it.
 
 <!-- BOT-INJECT:ISSUE-TABLE:START -->
 
-**Last synced:** `2026-12-11 11:42 UTC`
+**Last synced:** `2026-12-12 05:21 UTC`
 
 | Status | Issue | Labels | Opened | Comments |
 |---|---|---|---|---|
