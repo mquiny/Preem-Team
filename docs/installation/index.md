@@ -38,6 +38,7 @@ you'll have a stable, modded Night City by the end of it.
 
 Use this as your master checklist. Each item is explained in detail below.
 
+- [ ] Sort out the [Prerequisites](#prerequisites)
 - [ ] Verify my game version matches the collection's supported version
 - [ ] Installing and Preparing Vortex
 - [ ] Vortex - Select collection
@@ -60,6 +61,62 @@ Use this as your master checklist. Each item is explained in detail below.
 	- If you are experiencing issues with your previous save when moving to Preem Edition, it could be because of a mod you've had previously. So you will have to go back and enable mods you've had previously to see if your save file loads.
 	
 	
+## Prerequisites
+
+Sort these out **before** you start the install. It only needs doing once, and
+it rules out a lot of crashes and failed installs before they happen.
+
+- **Own Cyberpunk 2077** on Steam, GOG or Epic Games.
+- **Have these installed:**
+    - [Visual C++ Redistributable 2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist),
+      get the **x64** version. Microsoft now lists it as the **v14
+      Redistributable**.
+    - [.NET 6.0 or newer](https://dotnet.microsoft.com/en-us/download/dotnet),
+      pick the **Desktop Runtime** for Windows x64.
+- **Have these updated:**
+    - Your graphics card driver:
+      [NVIDIA](https://www.nvidia.com/en-us/drivers/),
+      [AMD](https://www.amd.com/en/support/download/drivers.html) or
+      [Intel](https://www.intel.com/content/www/us/en/support/detect.html).
+
+        !!! info "Trouble on the latest driver?"
+            If you're having issues on the newest graphics driver, rolling back
+            to a previous version may help improve performance and reduce
+            crashing.
+
+    - Windows, with the latest
+      [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a).
+      On Linux or Steam Deck? See the REDmodding wiki's
+      [Modding on Linux](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-users/users-modding-cyberpunk-2077/modding-on-linux)
+      guide.
+
+### Set a page file on your game drive
+
+A page file is spare memory Windows keeps on a drive. It helps the game stay
+stable when your RAM fills up. It is **not** an FPS boost.
+
+1. Search Windows for **Advanced system settings** and open it.
+2. On the **Advanced** tab, click **Settings** under **Performance**.
+3. Open the **Advanced** tab in the new window, then click **Change** under
+   **Virtual memory**.
+4. Untick **Automatically manage paging file size for all drives**.
+5. Select the drive Cyberpunk 2077 is installed on.
+6. Choose **System managed size**. If you'd rather use **Custom size**,
+   somewhere around **8192 to 16384 MB** works.
+7. Click **Set**, then **OK**, and restart your PC.
+
+!!! info "Page file tips"
+    - **System managed size** suits most setups. Windows grows the file when
+      memory demand spikes, up to 3x your RAM (or 4 GB if that's bigger),
+      limited to one eighth of the drive's size.
+    - **Getting "Out of memory" crashes on a custom size?** With 16 GB of RAM,
+      try an initial size of **4096 MB** and a maximum of **16384 MB**.
+    - **Never turn the page file off**, however much RAM you have. The game and
+      Windows can crash outright when memory spikes.
+    - **Use an SSD.** A game drive that's a mechanical hard drive can cause bad
+      stutters, so put the page file on your fastest SSD instead.
+    - **Leave room for it.** Keep at least **20 to 30 GB** free on that drive.
+
 ## Step-by-step installation
 
 Tick a step off once you've finished it, your progress is saved in this
