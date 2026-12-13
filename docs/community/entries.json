@@ -28,5 +28,69 @@
       "recommendations": "Make sure to pick cute outfits"
     }
   ],
-  "builds": []
+  "builds": [
+    {
+      "id": "s9ca6393ddd951e24",
+      "status": "published",
+      "author": "still not mquiny",
+      "name": "OP Shotgun",
+      "summary": "Wanna blast some heads off with an OP shotgun",
+      "images": [
+        "assets/entries/s9ca6393ddd951e24/1.jpg"
+      ],
+      "preset": null,
+      "about": "V just wants to blast stuff and pwn some scavs",
+      "setup": {
+        "text": "",
+        "rows": [
+          [
+            "Body",
+            "16"
+          ],
+          [
+            "Reflexes",
+            "16"
+          ],
+          [
+            "Technical Ability",
+            "10"
+          ],
+          [
+            "Intelligence",
+            "10"
+          ],
+          [
+            "Cool",
+            "20"
+          ]
+        ],
+        "links": [],
+        "gear": [
+          [
+            "OP Jump Suit mod 1",
+            "https://www.nexusmods.com/games/cyberpunk2077/collections/buqwx3/mods"
+          ],
+          [
+            "Second Heart Cyberware",
+            ""
+          ],
+          [
+            "Sandevistan MK3",
+            ""
+          ]
+        ],
+        "weapons": [
+          [
+            "OP Shotgun 1",
+            "https://www.nexusmods.com/games/cyberpunk2077/collections/buqwx3/mods"
+          ],
+          [
+            "OP Throwing Knife",
+            "https://www.nexusmods.com/games/cyberpunk2077/collections/buqwx3/mods"
+          ]
+        ]
+      },
+      "recommendations": "Run up to an enemy, and 1 shot blast them\nWanna go stealthier, quick hack them with reset optics then run up and blast them"
+    }
+  ]
 }
