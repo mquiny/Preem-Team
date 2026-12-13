@@ -550,7 +550,7 @@ level up more slowly.
 | Street Cred | **0.3×** |
 | Headhunter, Netrunner, Shinobi, Solo and Engineer skills | **0.6×** |
 
-<span class="pt-feature-caption">Set by the PE Config Mod. See the [Config page](../config/index.md) for all of its changes.</span>
+<span class="pt-feature-caption">Set by the PE Config Mod.</span>
 
 - **Mod page:** [Simple XP Multiplier on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/3136), by [rmk1234](https://www.nexusmods.com/cyberpunk2077/users/84555803)
 
@@ -3503,8 +3503,7 @@ car. It mostly uses V's own unused voice lines and grunts from the base game.
 Reactions can be switched on and off in **Mod Settings**.
 
 - **Preem Edition tweaks:** the PE Config Mod makes V grunt less often when
-  bumped and take being run over more calmly. See the
-  [Config page](../config/index.md).
+  bumped and take being run over more calmly.
 
 <span class="pt-feature-caption">Image by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609), from the mod page.</span>
 

@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # Config baseline
 
 The actual source-of-truth data behind [`docs/config/index.md`](../index.md)

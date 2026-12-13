@@ -1,6 +1,8 @@
 ---
 title: Config Version History
 description: What changed between each PE Config Mod release.
+search:
+  exclude: true
 ---
 
 # CONFIG // VERSION HISTORY

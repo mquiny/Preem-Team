@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # Config version history
 
 Extracted settings files for every tracked PE Config Mod release, used

@@ -1,6 +1,8 @@
 ---
 title: Config
 description: Documented config changes to mods in the Preem Team collection.
+search:
+  exclude: true
 ---
 
 # CONFIG // TUNING THE RIG
