@@ -112,6 +112,14 @@
           if (popup) popup.remove();
           card.remove();
         });
+        document.querySelectorAll("[data-pt-mods] .pt-mod-group").forEach(function (group) {
+          if (!group.querySelector(".pt-mod-card")) group.remove();
+        });
+        var page = search.closest("[data-pt-mods]");
+        if (!page.querySelector(".pt-mod-card")) {
+          page.replaceWith(el("p", "pt-mods-empty", "Nothing has been shared yet. Be the first!"));
+          return;
+        }
         // Has the counts redone.
         search.dispatchEvent(new Event("input", { bubbles: true }));
       })

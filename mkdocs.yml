@@ -75,7 +75,7 @@ theme:
 # (no need to touch the others) to force browsers to fetch it fresh.
 extra_css:
   - stylesheets/extra.css?v=2
-  - stylesheets/member.css?v=9
+  - stylesheets/member.css?v=10
   - stylesheets/backgrounds.css?v=17
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
@@ -218,5 +218,5 @@ extra_javascript:
   - javascripts/community-gallery.js?v=1
   - javascripts/community-preset.js?v=1
   - javascripts/member-submit.js?v=6
-  - javascripts/member.js?v=4
+  - javascripts/member.js?v=5
   - javascripts/notices.js?v=1
