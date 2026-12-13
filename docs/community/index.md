@@ -1,35 +1,30 @@
 ---
 title: Community
-description: Community presets and builds are coming soon to Preem Edition.
+description: Character presets and builds shared by the Preem community.
+hide:
+  - toc
 ---
 
-# COMMUNITY // COMING SOON
+# COMMUNITY // PRESETS & BUILDS
 
 > `> ESTABLISHING UPLINK...`
-> `> STATUS: UNDER CONSTRUCTION`
+> `> SOURCE: THE PREEM COMMUNITY`
 
-We're building a place for the Preem community to share what they've made.
-It isn't open yet, so check back soon.
+Character presets and builds shared by Preem players. Click any box to see
+their V, how to recreate it and what they recommend.
 
-## What's planned
+!!! info "Now in testing"
+    Presets and builds are new here. Spot a problem? Tell us on Discord.
 
-!!! abstract "Character presets"
+??? abstract "Posting rules"
+    - Share your own V, your own build and your own screenshots.
+    - No nudity or explicit pictures.
+    - Be kind. No insults, adverts or spoilers in titles.
+    - Links can only go to Nexus Mods, Discord or preem.team.
+    - Your Discord name and pictures are shown publicly once approved.
+    - A team member checks every post, and every change, before it appears.
+    - You can edit, hide or remove your posts at any time.
 
-    Share your V's character creation settings, and try out looks made by
-    other players.
+<p class="pt-member-note" data-pt-member-note>Want to share your own? Use <strong>Member sign in</strong> at the bottom of the page to sign in with Discord.</p>
 
-!!! abstract "Builds"
-
-    Share your in-game builds, so others can see how you play and give them a
-    go.
-
-!!! info "Checked by the team"
-
-    Every submission will be reviewed by the team before it appears on the
-    site.
-
-## In the meantime
-
-Show off your V and your screenshots on our
-[Discord](https://discord.gg/QvYzYZFmnE), and see what the community has
-already made on the [Showcase](../showcase/index.md) page.
+<!-- pt-community-entries -->

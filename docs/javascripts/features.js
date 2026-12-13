@@ -103,10 +103,12 @@
       if (shown > 0) anyVisible = true;
 
       var count = group.querySelector("[data-pt-group-count]");
+      // Features counts "mods"; other pages name their own thing.
+      var noun = group.getAttribute("data-pt-noun") || "mod";
       if (count) {
         count.textContent = terms.length
-          ? shown + " of " + cards.length + " mods"
-          : cards.length + (cards.length === 1 ? " mod" : " mods");
+          ? shown + " of " + cards.length + " " + noun + "s"
+          : cards.length + " " + noun + (cards.length === 1 ? "" : "s");
       }
 
       // While searching, open every group with a hit so results are
