@@ -89,7 +89,9 @@
       var out = el("button", "pt-member-btn", "Sign out");
       out.type = "button";
       out.addEventListener("click", signOut);
-      article.prepend(bar("MEMBER", me.name + ", you can submit Presets and Builds on the Community page.", out));
+      article.prepend(me.staff
+        ? bar("STAFF", me.name + ", you're signed in as staff. Admin at the top opens the Admin Panel.", out)
+        : bar("MEMBER", me.name + ", you can submit Presets and Builds on the Community page.", out));
       if (window.ptMemberSubmit) window.ptMemberSubmit(service, article);
       return;
     }
