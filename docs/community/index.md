@@ -25,6 +25,6 @@ their V, how to recreate it and what they recommend.
     - A team member checks every post, and every change, before it appears.
     - You can edit, hide or remove your posts at any time.
 
-<p class="pt-member-note" data-pt-member-note>Want to share your own? Use <strong>Member sign in</strong> at the bottom of the page to sign in with Discord.</p>
+<p class="pt-member-note" data-pt-member-note>Want to share your own? Use <strong>Login</strong> at the top of the page to sign in with Discord.</p>
 
 <!-- pt-community-entries -->

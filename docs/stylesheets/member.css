@@ -5,9 +5,6 @@
 .pt-member-btn { border: 1px solid #00f0ff; border-radius: .2rem; background: none; color: #00f0ff; padding: .15rem .6rem; font: inherit; cursor: pointer; }
 .pt-member-btn:hover, .pt-member-btn:focus-visible { background: rgba(0, 240, 255, .12); }
 .md-typeset .pt-member-note[hidden] { display: none; }
-.md-copyright .pt-member-login { margin-left: .6rem; opacity: .7; }
-.md-copyright .pt-member-login:hover, .md-copyright .pt-member-login:focus { opacity: 1; }
-.md-copyright .pt-member-login[hidden] { display: none; }
 
 /* Submitting: the button and list on the Community page, and the form. */
 .pt-submit-panel { margin: 1rem 0; }
@@ -120,3 +117,19 @@ button.pt-preset-download[disabled] { opacity: .5; }
 .pt-attribute { display: block; font-size: .68rem; }
 .pt-submit-form input[type="number"] { display: block; width: 100%; margin-top: .2rem; padding: .4rem .55rem; border: 1px solid rgba(0, 240, 255, .4); border-radius: .25rem; background: #10131f; color: #fff; font: inherit; font-size: .7rem; }
 .md-typeset .pt-preview-heading { margin: .6rem 0 .2rem; font-weight: 700; }
+
+/* The Login button at the top. */
+.pt-header-login { display: flex; align-items: center; gap: .35rem; height: 2.15rem; padding: 0 .7rem; flex: none; white-space: nowrap; border: 1px solid rgba(0, 246, 255, .3); border-radius: .4rem; background: rgba(10, 10, 18, .35); color: var(--pt-neon-cyan, #00f6ff); font-weight: 700; font-size: .8rem; }
+.pt-header-login:hover, .pt-header-login:focus-visible { border-color: var(--pt-neon-cyan, #00f6ff); color: #fff; }
+.pt-header-login svg { width: 1.05rem; height: 1.05rem; }
+.pt-header-login[hidden] { display: none; }
+/* Just the icon where there isn't room for the word. */
+@media screen and (max-width: 75rem) { .pt-header-login .pt-login-label { display: none; } .pt-header-login { padding: 0 .55rem; } }
+/* Phones: tighten the whole top bar so every button stays on screen. */
+@media screen and (max-width: 30rem) {
+  .md-header__inner .md-header__button.md-icon { margin: 0; padding: .15rem; }
+  .md-header__inner .pt-header-brand { margin: 0; padding: 0; flex: 0 1 auto; min-width: 0; }
+  .md-header__inner .pt-header-brand-img { width: 4.4rem; height: auto; }
+  .md-header__inner .pt-header-actions { margin-left: auto; padding-left: 0; gap: .2rem; }
+  .pt-header-actions .pt-header-login, .pt-header-actions .pt-header-discord, .pt-header-actions .pt-header-cta { width: 1.8rem; height: 1.8rem; padding: 0; justify-content: center; }
+}

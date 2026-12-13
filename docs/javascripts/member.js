@@ -10,7 +10,13 @@
   var service = null;
   if (host === "preem.team" || host === "www.preem.team") service = "https://members.preem.team";
   else if ((host === "127.0.0.1" || host === "localhost") && window.location.port === "8001") service = "http://" + host + ":8791";
-  if (!service) return;
+  var button = document.querySelector(".pt-header-login");
+  if (!service) {
+    // Elsewhere, such as inside the Admin Panel, there is nothing to sign in to.
+    if (button) button.hidden = true;
+    return;
+  }
+  var panel = service.indexOf("https:") === 0 ? "https://admin.preem.team" : "http://" + host + ":8790";
 
   var PROBLEMS = {
     notmember: "Join the Preem Discord server first, then sign in again.",
@@ -50,12 +56,27 @@
     return node;
   }
 
+  // Login, then "Sign out" for a member or "Admin" (the Admin Panel) for staff.
+  function drawButton() {
+    if (!button) return;
+    var signedIn = Boolean(me && me.signedIn);
+    var words = !signedIn ? "Login" : me.staff ? "Admin" : "Sign out";
+    button.href = signedIn && me.staff ? panel + "/auth/login" : service + "/auth/login";
+    button.title = !signedIn ? "Sign in with Discord"
+      : me.staff ? "Open the Admin Panel" : "Signed in as " + me.name;
+    button.querySelector(".pt-login-label").textContent = words;
+    button.setAttribute("aria-label", words);
+  }
+  if (button) {
+    button.addEventListener("click", function (e) {
+      if (!me || !me.signedIn || me.staff) return;
+      e.preventDefault();
+      signOut();
+    });
+  }
+
   function draw() {
-    var link = document.querySelector(".pt-member-login");
-    if (link) {
-      link.href = service + "/auth/login";
-      link.hidden = Boolean(me && me.signedIn);
-    }
+    drawButton();
 
     document.querySelectorAll("[data-pt-member-bar]").forEach(function (old) { old.remove(); });
     var article = document.querySelector(".md-content__inner");

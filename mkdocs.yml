@@ -12,8 +12,6 @@ edit_uri: edit/main/docs/
 copyright: >-
   Preem Team is a fan-made mod collection. Not affiliated with CD PROJEKT RED.
   Cyberpunk 2077 and all related trademarks are property of their respective owners.
-  <a class="pt-team-login" href="https://admin.preem.team" rel="noopener">Team login</a>
-  <a class="pt-member-login" href="https://members.preem.team/auth/login" rel="noopener">Member sign in</a>
 
 theme:
   name: material
@@ -77,7 +75,7 @@ theme:
 # (no need to touch the others) to force browsers to fetch it fresh.
 extra_css:
   - stylesheets/extra.css?v=2
-  - stylesheets/member.css?v=7
+  - stylesheets/member.css?v=9
   - stylesheets/backgrounds.css?v=17
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
@@ -220,5 +218,5 @@ extra_javascript:
   - javascripts/community-gallery.js?v=1
   - javascripts/community-preset.js?v=1
   - javascripts/member-submit.js?v=6
-  - javascripts/member.js?v=3
+  - javascripts/member.js?v=4
   - javascripts/notices.js?v=1
