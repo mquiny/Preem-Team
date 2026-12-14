@@ -1,33 +1,5 @@
 {
-  "presets": [
-    {
-      "id": "s6e5a18ed25eebcd2",
-      "status": "published",
-      "author": "still not mquiny",
-      "name": "Test Build",
-      "summary": "Body of a goddess",
-      "images": [
-        "assets/entries/s6e5a18ed25eebcd2/1.jpg",
-        "assets/entries/s6e5a18ed25eebcd2/2.jpg",
-        "assets/entries/s6e5a18ed25eebcd2/3.jpg"
-      ],
-      "preset": {
-        "file": "assets/entries/s6e5a18ed25eebcd2/preset.acu.preset",
-        "name": "defa.acu.preset",
-        "male": false,
-        "game": "2.5"
-      },
-      "about": "I am awesome and more awesome",
-      "setup": {
-        "text": "Test 2",
-        "rows": [],
-        "links": [],
-        "gear": [],
-        "weapons": []
-      },
-      "recommendations": "Make sure to pick cute outfits"
-    }
-  ],
+  "presets": [],
   "builds": [
     {
       "id": "s9ca6393ddd951e24",
