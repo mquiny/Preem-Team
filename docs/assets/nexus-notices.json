@@ -1,6 +1,13 @@
 {
   "images": [
     {
+      "id": "nx-71dd309d1b",
+      "file": "docs/assets/nexus/nx-71dd309d1b.png",
+      "name": "Preem Edition is now 2.51 Compatible",
+      "link": "https://preem.team/installation/updating_cpe_collection/",
+      "v": 1797278536886
+    },
+    {
       "id": "nx-patch251",
       "name": "Preem Edition is not 2.51 compatible yet",
       "link": "https://preem.team/guides/downgrading/",
