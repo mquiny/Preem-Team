@@ -89,6 +89,7 @@ extra_css:
   - stylesheets/nav-dropdown.css?v=1
   - stylesheets/feedback.css?v=3
   - stylesheets/notices.css?v=1
+  - stylesheets/header-stats.css?v=1
 
 nav:
   - Home: index.md
@@ -220,3 +221,4 @@ extra_javascript:
   - javascripts/member-submit.js?v=6
   - javascripts/member.js?v=6
   - javascripts/notices.js?v=1
+  - javascripts/header-stats.js?v=1

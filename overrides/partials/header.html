@@ -113,4 +113,14 @@
       </a>
     </div>
   </nav>
+  {#
+    Small tab hanging under the bar. javascripts/header-stats.js fills in the
+    figures and keeps the links right.
+  #}
+  <div class="pt-header-stats">
+    <a data-pt-stat="game" href="{{ 'changelog/' | url }}" title="Game version the collection supports"><span>Game version</span> <b>&ndash;</b></a>
+    <a data-pt-stat="revision" href="https://www.nexusmods.com/games/cyberpunk2077/collections/buqwx3" target="_blank" rel="noopener" title="Current revision on Nexus Mods"><span>Revision</span> <b>&ndash;</b></a>
+    <a data-pt-stat="mods" href="https://www.nexusmods.com/games/cyberpunk2077/collections/buqwx3" target="_blank" rel="noopener" title="Mods in the collection"><span>Mods</span> <b>&ndash;</b></a>
+    <a data-pt-stat="members" href="https://discord.gg/QvYzYZFmnE" target="_blank" rel="noopener" title="Members of our Discord"><span>Discord members</span> <b>&ndash;</b></a>
+  </div>
 </header>

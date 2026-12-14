@@ -1,0 +1,40 @@
+/* The small tab of live figures hanging under the header bar. */
+.pt-header-stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 0 0.8rem;
+  width: min(82%, 40rem);
+  margin: 0 auto;
+  padding: 0.25rem 0.8rem 0.3rem;
+  border: 1px solid rgba(0, 246, 255, 0.16);
+  border-top: 0;
+  border-radius: 0 0 0.8rem 0.8rem;
+  background: rgba(10, 10, 18, 0.82);
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  font-size: 0.65rem;
+  line-height: 1.6;
+}
+.pt-header-stats a { color: #fff; white-space: nowrap; }
+.pt-header-stats span { color: rgba(255, 255, 255, 0.55); }
+.pt-header-stats b { font-weight: 700; }
+.pt-header-stats a[data-pt-stat="game"] b { color: #3dff9e; }
+.pt-header-stats a:hover span,
+.pt-header-stats a:hover b,
+.pt-header-stats a:focus-visible span,
+.pt-header-stats a:focus-visible b { color: #00f6ff; }
+
+/* Phones: two by two. */
+@media screen and (max-width: 36rem) {
+  .pt-header-stats {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-evenly;
+    width: 92%;
+  }
+}
+
+@media print {
+  .pt-header-stats { display: none; }
+}
