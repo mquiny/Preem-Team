@@ -23,6 +23,34 @@ reference.
 
 <!-- KNOWN-ISSUES:OPEN:START -->
 
+<!-- KNOWN-ISSUE:p-dfdc57b3e0:START -->
+??? warning "Stuck waiting for a phone call (game version 2.5)"
+    You can get stuck waiting for a phone call from Takemura in the early game. If this happens, follow these steps.
+
+    1. Open your **Cyber Engine Tweaks** window with your chosen hotkey
+    2. Open the console by clicking the **"Console"** button in the CET window
+    3. Input the following command and press **Enter**:
+
+        ```
+        Game.GetQuestsSystem():SetFactStr("q005_takemura_call", 1)
+        ```
+
+    4. Enter V's apartment (re-enter if you are currently inside)
+
+    *Posted December 14, 2026*
+<!-- KNOWN-ISSUE:p-dfdc57b3e0:END -->
+
+<!-- KNOWN-ISSUE:p-ef304d01fc:START -->
+??? warning "Glamdoc menus not working (game version 2.5)"
+    The Glamdoc menus aren't working for some players.
+
+    If this is happening to you, **remove all your clothing** on your V in the inventory and wardrobe, then visit the Glamdoc. Once finished, you are safe to re-equip your clothing.
+
+    We recommend saving your outfit in the wardrobe so you can quickly re-equip it. You can also save a "nude" outfit to ease swapping back and forth until the issue is resolved.
+
+    *Posted December 14, 2026*
+<!-- KNOWN-ISSUE:p-ef304d01fc:END -->
+
 <!-- KNOWN-ISSUE:1549485319810973839:START -->
 ??? warning "Known Vanilla Issue: During the quest 'Never Fade Away'"
     - There is a well known vanilla bug, where dying at any gun fight sequence of the quest, will cause you to crash (Flatline error) upon loading the save. Unfortunately this issue cannot be solved, and will require you to load a save before diving into the NET with Mamam Brigette
@@ -43,5 +71,7 @@ reference.
 ## Resolved Issues
 
 <!-- KNOWN-ISSUES:RESOLVED:START -->
+
 _Nothing resolved yet._
+
 <!-- KNOWN-ISSUES:RESOLVED:END -->

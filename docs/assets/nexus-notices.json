@@ -1,0 +1,25 @@
+{
+  "images": [
+    {
+      "id": "nx-patch251",
+      "name": "Preem Edition is not 2.51 compatible yet",
+      "link": "https://preem.team/guides/downgrading/",
+      "file": "docs/assets/nexus_notice_251.png",
+      "v": 2
+    },
+    {
+      "id": "nx-takemura",
+      "name": "Known issue: stuck waiting for a phone call",
+      "link": "",
+      "file": "docs/assets/nexus_notice_takemura.png",
+      "v": 1
+    },
+    {
+      "id": "nx-glamdoc",
+      "name": "Known issue: Glamdoc menus not working",
+      "link": "",
+      "file": "docs/assets/nexus_notice_glamdoc.png",
+      "v": 1
+    }
+  ]
+}

@@ -38,52 +38,61 @@
     return node;
   }
 
-  // **bold** and [words](link). Everything else is shown as typed.
+  // **bold**, *italic*, __underline__, `code` and [words](link). Everything
+  // else is shown as typed.
   function inline(into, text) {
-    var pattern = /\*\*([\s\S]+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
+    var pattern = /`([^`]+)`|\*\*([\s\S]+?)\*\*|__([\s\S]+?)__|\*([^*\n]+)\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
     var last = 0;
     var m;
     while ((m = pattern.exec(text))) {
       into.append(text.slice(last, m.index));
       last = pattern.lastIndex;
+      var end = last;
       if (m[1]) {
-        var bold = make("strong");
+        into.append(make("code", "", m[1]));
+      } else if (m[2] || m[3] || m[4]) {
+        var mark = make(m[2] ? "strong" : m[3] ? "u" : "em");
         // A fresh pass, so a link can sit inside bold.
-        var end = pattern.lastIndex;
-        inline(bold, m[1]);
-        pattern.lastIndex = end;
-        into.append(bold);
-        continue;
-      }
-      var url = null;
-      try { url = new URL(m[3], ROOT); } catch (e) {}
-      if (url && /^(https?|mailto):$/.test(url.protocol)) {
-        var a = make("a", "", m[2]);
-        a.href = url.href;
-        into.append(a);
+        inline(mark, m[2] || m[3] || m[4]);
+        into.append(mark);
       } else {
-        into.append(m[2]);
+        var url = null;
+        try { url = new URL(m[6], ROOT); } catch (e) {}
+        if (url && /^(https?|mailto):$/.test(url.protocol)) {
+          var a = make("a");
+          a.href = url.href;
+          inline(a, m[5]);
+          into.append(a);
+        } else {
+          into.append(m[5]);
+        }
       }
+      pattern.lastIndex = end;
     }
     into.append(text.slice(last));
   }
 
-  // Blank lines separate paragraphs; lines starting "- " make a list.
+  // Blank lines separate paragraphs; lines starting "- " or "1. " make a list.
+  // A paragraph starting ":center:" or ":right:" lines up that way.
   function message(into, text) {
     String(text || "").split(/\n\s*\n/).forEach(function (part) {
+      var align = /^\s*:(left|center|right): ?/.exec(part);
+      if (align) part = part.slice(align[0].length);
+      var side = align && align[1] !== "left" ? "pt-notice-" + align[1] : "";
       var lines = part.split("\n").filter(function (l) { return l.trim(); });
       if (!lines.length) return;
-      if (lines.every(function (l) { return /^\s*- /.test(l); })) {
-        var list = make("ul");
+      var numbered = lines.every(function (l) { return /^\s*\d+\. /.test(l); });
+      if (numbered || lines.every(function (l) { return /^\s*- /.test(l); })) {
+        var list = make(numbered ? "ol" : "ul", side);
         lines.forEach(function (l) {
           var item = make("li");
-          inline(item, l.replace(/^\s*- /, ""));
+          inline(item, l.replace(/^\s*(- |\d+\. )/, ""));
           list.append(item);
         });
         into.append(list);
         return;
       }
-      var p = make("p");
+      var p = make("p", side);
       lines.forEach(function (l, i) {
         if (i) p.append(make("br"));
         inline(p, l);

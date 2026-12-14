@@ -83,3 +83,10 @@
   border-color: var(--md-default-fg-color--lighter);
   cursor: not-allowed;
 }
+
+/* Alignment chosen in the Admin Panel. A list moves as a block, so its
+   markers stay beside their words. */
+.md-typeset .pt-notice p.pt-notice-center { text-align: center; }
+.md-typeset .pt-notice p.pt-notice-right { text-align: right; }
+.md-typeset .pt-notice :is(ul, ol).pt-notice-center { width: fit-content; margin-inline: auto; }
+.md-typeset .pt-notice :is(ul, ol).pt-notice-right { width: fit-content; margin-inline: auto 0; }
