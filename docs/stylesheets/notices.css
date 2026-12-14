@@ -84,16 +84,8 @@
   cursor: not-allowed;
 }
 
-/* Alignment chosen in the Admin Panel. A list moves as a block, so its
-   markers stay beside their words. */
-.md-typeset .pt-notice p.pt-notice-center { text-align: center; }
-.md-typeset .pt-notice p.pt-notice-right { text-align: right; }
-.md-typeset .pt-notice :is(ul, ol).pt-notice-center { width: fit-content; margin-inline: auto; }
-.md-typeset .pt-notice :is(ul, ol).pt-notice-right { width: fit-content; margin-inline: auto 0; }
-
 /* An icon chosen in the Admin Panel replaces the theme's. */
 .md-typeset .pt-notice--icon > summary::before { display: none; }
-.md-typeset .pt-notice.pt-notice--icon > .pt-notice-title { padding-left: 0.8rem; }
 .md-typeset .pt-notice-icon {
   width: 1.3em;
   height: 1.3em;
@@ -105,3 +97,23 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+/* Notices are centred. A paragraph can be lined up left or right in the Admin
+   Panel, and a list moves as a block so its markers stay beside their words. */
+.md-typeset .pt-notice { text-align: center; }
+/* The same room either side of a title, so it sits in the middle. */
+.md-typeset .pt-notice.pt-notice > .pt-notice-title { padding: 0.6rem 2.2rem; }
+/* The theme's icon sits beside the words, not out at the edge. */
+.md-typeset .pt-notice:not(.pt-notice--icon) > summary::before {
+  position: static;
+  display: inline-block;
+  margin-right: 0.45rem;
+  vertical-align: -0.2em;
+}
+.md-typeset .pt-notice-body :is(ul, ol) { width: fit-content; margin-inline: auto; text-align: left; }
+.md-typeset .pt-notice p.pt-notice-left { text-align: left; }
+.md-typeset .pt-notice p.pt-notice-right { text-align: right; }
+.md-typeset .pt-notice-body :is(ul, ol).pt-notice-left { margin-inline: 0 auto; }
+.md-typeset .pt-notice-body :is(ul, ol).pt-notice-right { margin-inline: auto 0; }
+.md-typeset .pt-notice-ack { justify-content: center; }
+.md-typeset .pt-notice-dismiss { margin-inline: auto; }

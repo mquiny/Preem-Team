@@ -73,12 +73,12 @@
   }
 
   // Blank lines separate paragraphs; lines starting "- " or "1. " make a list.
-  // A paragraph starting ":center:" or ":right:" lines up that way.
+  // Everything is centred; a paragraph starting ":left:" or ":right:" isn't.
   function message(into, text) {
     String(text || "").split(/\n\s*\n/).forEach(function (part) {
       var align = /^\s*:(left|center|right): ?/.exec(part);
       if (align) part = part.slice(align[0].length);
-      var side = align && align[1] !== "left" ? "pt-notice-" + align[1] : "";
+      var side = align ? "pt-notice-" + align[1] : "";
       var lines = part.split("\n").filter(function (l) { return l.trim(); });
       if (!lines.length) return;
       var numbered = lines.every(function (l) { return /^\s*\d+\. /.test(l); });
@@ -138,7 +138,9 @@
   function build(notice, preview) {
     var box = make(notice.collapsible ? "details" : "div", "pt-notice pt-notice--" + notice.style);
     if (notice.collapsible) box.open = true;
-    var title = make(notice.collapsible ? "summary" : "p", "pt-notice-title", notice.title);
+    var title = make(notice.collapsible ? "summary" : "p", "pt-notice-title",
+      // Alignment codes belong in the message; titles are always centred.
+      String(notice.title).replace(/^\s*(:(left|center|right):\s*)+/, ""));
     // Without a choice, a notice keeps the theme's own icon.
     if (notice.icon) {
       box.classList.add("pt-notice--icon");
