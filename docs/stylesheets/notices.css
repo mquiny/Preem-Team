@@ -90,3 +90,18 @@
 .md-typeset .pt-notice p.pt-notice-right { text-align: right; }
 .md-typeset .pt-notice :is(ul, ol).pt-notice-center { width: fit-content; margin-inline: auto; }
 .md-typeset .pt-notice :is(ul, ol).pt-notice-right { width: fit-content; margin-inline: auto 0; }
+
+/* An icon chosen in the Admin Panel replaces the theme's. */
+.md-typeset .pt-notice--icon > summary::before { display: none; }
+.md-typeset .pt-notice.pt-notice--icon > .pt-notice-title { padding-left: 0.8rem; }
+.md-typeset .pt-notice-icon {
+  width: 1.3em;
+  height: 1.3em;
+  margin-right: 0.45rem;
+  vertical-align: -0.3em;
+  fill: none;
+  stroke: #4a90ff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
