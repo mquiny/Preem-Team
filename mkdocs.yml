@@ -76,7 +76,7 @@ theme:
 extra_css:
   - stylesheets/extra.css?v=2
   - stylesheets/member.css?v=10
-  - stylesheets/backgrounds.css?v=18
+  - stylesheets/backgrounds.css?v=19
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
   - stylesheets/changelog.css?v=1

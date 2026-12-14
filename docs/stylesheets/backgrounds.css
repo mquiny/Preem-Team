@@ -428,6 +428,9 @@ body.pt-bg-commands        { --pt-bg-image: url("../assets/background11.webp"); 
     float: none;
   }
   .md-header__inner .md-search__form { height: 2.15rem; }
+  /* The hidden suggestion text is wider than the resting button and would sit
+     over the Login button, swallowing clicks. */
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__suggest { display: none; }
   /* Results as wide as the box, not cut off at its edge. */
   .md-header__inner .md-search__scrollwrap { width: 100%; }
   .md-header__inner .md-search__icon[for="__search"] { top: 0.475rem; left: 0.5rem; }
