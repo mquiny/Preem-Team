@@ -75,7 +75,7 @@ theme:
 # (no need to touch the others) to force browsers to fetch it fresh.
 extra_css:
   - stylesheets/extra.css?v=2
-  - stylesheets/member.css?v=10
+  - stylesheets/member.css?v=11
   - stylesheets/backgrounds.css?v=19
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7

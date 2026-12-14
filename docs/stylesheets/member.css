@@ -136,3 +136,7 @@ button.pt-preset-download[disabled] { opacity: .5; }
 
 /* Messages ("Sent...", problems) as clear boxes. */
 .md-typeset .pt-submit-message:not(:empty) { margin: .8rem 0; padding: .7rem 1rem; border: 1px solid #ff2e97; border-radius: .7rem; background: #141424; box-shadow: 0 6px 24px rgba(0, 0, 0, .6); font-size: .75rem; font-weight: 700; }
+
+/* The "sign in to share" box goes once you're signed in; admonitions would
+   otherwise stay visible despite being marked hidden. */
+.md-typeset .admonition[data-pt-member-note][hidden] { display: none; }

@@ -25,6 +25,9 @@ their V, how to recreate it and what they recommend.
     - A team member checks every post, and every change, before it appears.
     - You can edit, hide or remove your posts at any time.
 
-<p class="pt-member-note" data-pt-member-note>Want to share your own? Use <strong>Login</strong> at the top of the page to sign in with Discord.</p>
+<div class="admonition tip" data-pt-member-note>
+<p class="admonition-title">Sign in to share your own</p>
+<p>Click <svg viewBox="0 0 24 24" width="1.2em" height="1.2em" style="vertical-align: -0.25em; color: #00f6ff" fill="none" stroke="currentColor" stroke-width="2.2" role="img" aria-label="the Login icon"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg> at the top right of the navigation bar to sign in with Discord. Once signed in, you can create your own presets and build guides.</p>
+</div>
 
 <!-- pt-community-entries -->
