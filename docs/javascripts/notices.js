@@ -174,6 +174,8 @@
   }
 
   function showing(notice) {
+    // Prepared in the Admin Panel, not published yet.
+    if (notice.pending) return false;
     if (notice.until && Date.parse(notice.until) <= Date.now()) return false;
     return notice.dismiss === "no" || !isDismissed(notice);
   }

@@ -19,13 +19,18 @@ jobs:
           CHANGELOG_PAYLOAD: ${{ toJson(github.event.client_payload) }}
         run: node scripts/apply-changelog.js
 
+      - name: Publish any notice waiting for this game version
+        env:
+          CHANGELOG_PAYLOAD: ${{ toJson(github.event.client_payload) }}
+        run: node scripts/publish-pending-notices.js
+
       - name: Commit and push
         env:
           PAYLOAD_VERSION: ${{ github.event.client_payload.version }}
         run: |
           git config user.name "Preem Team Bot"
           git config user.email "actions@github.com"
-          git add docs/changelog/index.md docs/changelog/archive.md
+          git add docs/changelog/index.md docs/changelog/archive.md docs/notices.json
           if git diff --cached --quiet; then
             echo "No changelog changes to commit"
             exit 0
