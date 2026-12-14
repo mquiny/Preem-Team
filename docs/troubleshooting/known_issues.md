@@ -66,7 +66,7 @@ reference.
 <!-- KNOWN-ISSUES:RESOLVED:START -->
 
 <!-- KNOWN-ISSUE:1548094758218506261:START -->
-??? success "NIF (Native Interactions Framework)"
+??? success "NIF (Native Interactions Framework) - [Mod no longer in collection]"
     NIF (Native Interactions Framework) dependency errors shows up every time a save is loaded. Mod Author aware, will updated when resolved
 
     *Posted September 11, 2026. resolved December 14, 2026. [View original message](https://discord.com/channels/1543366600525217802/1543566145188012144/1548094758218506261)*
