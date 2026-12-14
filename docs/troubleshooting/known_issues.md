@@ -59,19 +59,17 @@ reference.
     *Posted September 15, 2026. [View original message](https://discord.com/channels/1543366600525217802/1547734597091987517/1549485319810973839)*
 <!-- KNOWN-ISSUE:1549485319810973839:END -->
 
-<!-- KNOWN-ISSUE:1548094758218506261:START -->
-??? warning "NIF (Native Interactions Framework)"
-    NIF (Native Interactions Framework) dependency errors shows up every time a save is loaded. Mod Author aware, will updated when resolved
-
-    *Posted September 11, 2026. [View original message](https://discord.com/channels/1543366600525217802/1543566145188012144/1548094758218506261)*
-<!-- KNOWN-ISSUE:1548094758218506261:END -->
-
 <!-- KNOWN-ISSUES:OPEN:END -->
 
 ## Resolved Issues
 
 <!-- KNOWN-ISSUES:RESOLVED:START -->
 
-_Nothing resolved yet._
+<!-- KNOWN-ISSUE:1548094758218506261:START -->
+??? success "NIF (Native Interactions Framework)"
+    NIF (Native Interactions Framework) dependency errors shows up every time a save is loaded. Mod Author aware, will updated when resolved
+
+    *Posted September 11, 2026. resolved December 14, 2026. [View original message](https://discord.com/channels/1543366600525217802/1543566145188012144/1548094758218506261)*
+<!-- KNOWN-ISSUE:1548094758218506261:END -->
 
 <!-- KNOWN-ISSUES:RESOLVED:END -->
