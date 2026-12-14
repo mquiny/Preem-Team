@@ -389,3 +389,68 @@ body.pt-bg-commands        { --pt-bg-image: url("../assets/background11.webp"); 
 .md-header.pt-header-hidden {
   transform: translateY(-100%);
 }
+
+/* --- Links centred on the bar ----------------------------------------------
+   The brand and the buttons take equal room either side, so the tab links sit
+   in the middle, above the figures tab. When there isn't room they give way
+   and the links scroll as before. */
+.pt-header-left,
+.pt-header-right { display: contents; }
+
+@media screen and (min-width: 76.25em) {
+  .pt-header-left,
+  .pt-header-right {
+    display: flex;
+    align-items: center;
+    flex: 1 1 0;
+    min-width: max-content;
+  }
+  .pt-header-right { justify-content: flex-end; }
+  .pt-header-tabs-slot { flex: 0 1 auto; margin: 0; }
+  .pt-header-tabs-slot .md-tabs__item { padding: 0 0.4rem; }
+  /* Login as just its icon, so signed-out visitors get centred links too.
+     (.pt-header-actions makes this beat member.css.) */
+  .pt-header-actions .pt-header-login { padding: 0 0.55rem; }
+  .pt-header-actions .pt-login-label { display: none; }
+
+  /* Search rests as a button like the Discord one, and opens over the links. */
+  .md-header__inner .md-search {
+    position: relative;
+    width: 2.15rem;
+    height: 2.15rem;
+    margin: 0;
+    padding: 0;
+  }
+  .md-header__inner .md-search__inner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    float: none;
+  }
+  .md-header__inner .md-search__form { height: 2.15rem; }
+  /* Results as wide as the box, not cut off at its edge. */
+  .md-header__inner .md-search__scrollwrap { width: 100%; }
+  .md-header__inner .md-search__icon[for="__search"] { top: 0.475rem; left: 0.5rem; }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__inner { width: 2.15rem; }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__form {
+    border: 1px solid rgba(0, 246, 255, 0.3);
+    border-radius: 0.4rem;
+    background: rgba(10, 10, 18, 0.35);
+    cursor: pointer;
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__input {
+    cursor: pointer;
+    padding: 0;
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__input::placeholder { color: transparent; }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__icon[for="__search"] {
+    color: var(--pt-neon-cyan, #00f6ff);
+    pointer-events: none;
+  }
+}
+
+/* The bar sits above the figures tab, or the tab draws over the open search. */
+.md-header__inner {
+  position: relative;
+  z-index: 2;
+}

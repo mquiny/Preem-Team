@@ -43,9 +43,11 @@
       header never reaches since the whole thing hides on scroll instead
       of that title animating in). This is just always there.
     #}
+    <div class="pt-header-left">
     <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" class="pt-header-brand" aria-label="{{ config.site_name }}">
       <img src="{{ 'assets/cyberpunk_banner.png' | url }}" alt="{{ config.site_name }}" class="pt-header-brand-img">
     </a>
+    </div>
     <label class="md-header__button md-icon" for="__drawer">
       {% set icon = config.theme.icon.menu or "material/menu" %}
       {% include ".icons/" ~ icon ~ ".svg" %}
@@ -84,6 +86,8 @@
     {% if config.extra.alternate %}
       {% include "partials/alternate.html" %}
     {% endif %}
+    {# Search and the buttons, grouped to balance the brand on the left. #}
+    <div class="pt-header-right">
     {% if "material/search" in config.plugins %}
       {% set search = config.plugins["material/search"] | attr("config") %}
       {% if search.enabled %}
@@ -111,6 +115,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>
         <span class="pt-cta-label">View Collection</span>
       </a>
+    </div>
     </div>
   </nav>
   {#
