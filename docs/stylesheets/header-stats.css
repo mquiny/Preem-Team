@@ -20,6 +20,10 @@
 .pt-header-stats span { color: rgba(255, 255, 255, 0.55); }
 .pt-header-stats b { font-weight: 700; }
 .pt-header-stats a[data-pt-stat="game"] b { color: #3dff9e; }
+.pt-header-stats a[data-pt-stat="revision"] b { color: #fcee0a; }
+.pt-header-stats a[data-pt-stat="mods"] b { color: #ff4fa8; }
+/* Discord's blurple, lightened to read on the dark tab. */
+.pt-header-stats a[data-pt-stat="members"] b { color: #8c9cff; }
 .pt-header-stats a:hover span,
 .pt-header-stats a:hover b,
 .pt-header-stats a:focus-visible span,

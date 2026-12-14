@@ -89,7 +89,7 @@ extra_css:
   - stylesheets/nav-dropdown.css?v=1
   - stylesheets/feedback.css?v=3
   - stylesheets/notices.css?v=1
-  - stylesheets/header-stats.css?v=1
+  - stylesheets/header-stats.css?v=2
 
 nav:
   - Home: index.md
