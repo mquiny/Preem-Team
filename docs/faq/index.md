@@ -41,8 +41,7 @@ someone's probably already answered it.
     prior modding experience, and is very easy to follow. If you do get stuck, we're always on hand to help in our [Discord](https://discord.gg/QvYzYZFmnE)
 
 ??? question "Vortex or manual install, which is better?"
-    Vortex is recommended for this collection, given it have over 900 mods, manually installing all of them will be a giant pain, Vortex is easier to use, and it manages the mods and
-    conflicts automatically.
+    Vortex is recommended for this collection, given we have over 1100 mods, manually installing all of them will be a giant pain in the backside, Vortex is easier to use, and it manages the mods and conflicts automatically.
 
 ??? question "Can I merge Preem Edition with another collection"
     We generally recommend you don't, as this is a more advanced and in-depth thing to attempt. For most major collections, such as WTNC or NCR, you will run into a ton of issues with duplicated mods, or mods that clash with ours. So we advise against merging Preem Edition with WTNC.
