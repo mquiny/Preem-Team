@@ -308,43 +308,45 @@ body.pt-bg-commands        { --pt-bg-image: url("../assets/background11.webp"); 
   padding-left: 0.75rem;
 }
 
-.pt-header-discord {
-  width: 2.15rem;
-  height: 2.15rem;
-  border-radius: 0.4rem;
-  border: 1px solid rgba(0, 246, 255, 0.3);
-  background: rgba(10, 10, 18, 0.35);
-  color: var(--pt-neon-cyan, #00f6ff);
-  display: grid;
-  place-items: center;
-  flex: none;
-  transition: border-color 0.15s ease, color 0.15s ease;
-}
-.pt-header-discord svg { width: 1.05rem; height: 1.05rem; }
-.pt-header-discord:hover {
-  border-color: var(--pt-neon-cyan, #00f6ff);
-  color: #fff;
-}
-
+/* Discord is the main button: the community is where we want people to stay.
+   The collection sits beside it, quieter. */
+.pt-header-discord,
 .pt-header-cta {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 0.4rem;
+  height: 2.15rem;
+  box-sizing: border-box;
   white-space: nowrap;
   font-family: var(--md-text-font, "Rajdhani"), sans-serif;
   font-weight: 700;
-  font-size: 0.85rem;
   letter-spacing: 0.02em;
-  color: #0a0a12;
-  background: linear-gradient(90deg, var(--pt-neon-cyan, #00f6ff), #6df0ff);
   border-radius: 0.4rem;
-  padding: 0.5rem 0.9rem;
   text-decoration: none;
   flex: none;
-  transition: filter 0.15s ease;
+  transition: filter 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
-.pt-header-cta svg { width: 0.95rem; height: 0.95rem; }
-.pt-header-cta:hover { filter: brightness(1.1); }
+.md-header .pt-header-discord {
+  padding: 0 0.9rem;
+  font-size: 0.85rem;
+  color: #fff;
+  background: #5865f2;
+  border: 1px solid #8c9cff;
+  box-shadow: 0 0 0.6rem rgba(88, 101, 242, 0.65);
+}
+.pt-header-discord svg { width: 1.1rem; height: 1.1rem; }
+.md-header .pt-header-discord:hover { filter: brightness(1.12); box-shadow: 0 0 1rem rgba(88, 101, 242, 0.95); }
+
+.md-header .pt-header-cta {
+  padding: 0 0.65rem;
+  font-size: 0.75rem;
+  color: var(--pt-neon-cyan, #00f6ff);
+  background: rgba(10, 10, 18, 0.35);
+  border: 1px solid rgba(0, 246, 255, 0.45);
+}
+.pt-header-cta svg { width: 0.85rem; height: 0.85rem; }
+.md-header .pt-header-cta:hover { border-color: var(--pt-neon-cyan, #00f6ff); }
 
 /* At narrow widths the aspect-ratio-locked banner gets too short to fit
    these controls at a usable size (its height scales down with viewport
@@ -358,15 +360,16 @@ body.pt-bg-commands        { --pt-bg-image: url("../assets/background11.webp"); 
     aspect-ratio: auto;
     min-height: 3.75rem;
   }
-  .pt-header-cta span,
-  .pt-header-cta { font-size: 0.78rem; padding: 0.45rem 0.7rem; }
+  .md-header .pt-header-discord { font-size: 0.78rem; padding: 0 0.7rem; }
 }
 
 @media screen and (max-width: 30rem) {
-  /* Collection name doesn't fit next to search+Discord at phone width --
-     keep the CTA as an icon-only button rather than wrapping the row. */
-  .pt-header-cta .pt-cta-label { display: none; }
-  .pt-header-cta { padding: 0.5rem; }
+  /* No room for names at phone width: Discord keeps its colour, both
+     become icons rather than wrapping the row. */
+  .pt-header-cta .pt-cta-label,
+  .pt-header-discord .pt-discord-label { display: none; }
+  .md-header .pt-header-cta,
+  .md-header .pt-header-discord { width: 2.15rem; padding: 0; }
 }
 
 /* Whole navbar hides on scroll-down, reveals on scroll-up (or via
