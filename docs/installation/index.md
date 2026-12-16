@@ -306,6 +306,11 @@ Now it's time to select the collection to be downloaded/installed
 !!! info
     Preem Edition is intended to be played on the Very Hard difficulty (Most difficulty mods use Very Hard as there prefered difficulty. Selecting anything other than Very Hard might have an altered experience.
 
+!!! tip pt-invite "Installed? Come and hang out"
+    Say hello in our Discord, show off your V and see what everyone else is up to in Night City.
+
+    [Join our Discord](https://discord.gg/QvYzYZFmnE){ .md-button .pt-invite-button target="_blank" rel="noopener" }
+
 ## After you're in: two things to check
 
 !!! warning "Use the "Large" chest setting for Preem Edition FemaleV"

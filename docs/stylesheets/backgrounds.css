@@ -460,3 +460,10 @@ body.pt-bg-commands        { --pt-bg-image: url("../assets/background11.webp"); 
   position: relative;
   z-index: 2;
 }
+
+/* "Come and hang out" boxes, in Discord's colour. */
+.md-typeset .admonition.pt-invite { border-color: #5865f2; }
+.md-typeset .pt-invite > .admonition-title { background-color: rgba(88, 101, 242, 0.18); }
+.md-typeset .pt-invite > .admonition-title::before { background-color: #8c9cff; }
+.md-typeset .md-button.pt-invite-button { color: #fff; background: #5865f2; border-color: #8c9cff; }
+.md-typeset .md-button.pt-invite-button:hover, .md-typeset .md-button.pt-invite-button:focus-visible { color: #fff; background: #6b76f5; border-color: #fff; }

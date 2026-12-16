@@ -15,6 +15,11 @@ description: Preem Team, a curated Cyberpunk 2077 mod collection.
 "Every city's got a skeleton. Ours just happens to run on mods." - Preem Team crew
 </div>
 
+!!! tip pt-invite "Come and hang out"
+    Our Discord is where the chooms are: chat about Night City, share your screenshots and get to know the crew. Guides live here on the site, so it's a place to hang out, not a help desk.
+
+    [Join our Discord](https://discord.gg/QvYzYZFmnE){ .md-button .pt-invite-button target="_blank" rel="noopener" }
+
 ## Who are the Preem Team?
 
 Preem Team are a bunch of experienced Cyberpunk enthusiasts, looking to make the best collection in Night City. With years of experience with curating collections, we want to bring the best modding experience possible to all.

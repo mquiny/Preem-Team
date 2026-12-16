@@ -232,6 +232,11 @@ shadows with Nova Optics:
 	
 </details>
 
+!!! tip pt-invite "Come and hang out"
+    All set up? Bring your first screenshots to our Discord and come and chat with the rest of the crew.
+
+    [Join our Discord](https://discord.gg/QvYzYZFmnE){ .md-button .pt-invite-button target="_blank" rel="noopener" }
+
 ## Moving your save away from Preem Edition
 
 Saves made while Preem Edition is installed can depend on **Nova City 2**, the
