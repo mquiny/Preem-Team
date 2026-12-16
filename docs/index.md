@@ -16,7 +16,7 @@ description: Preem Team, a curated Cyberpunk 2077 mod collection.
 </div>
 
 !!! tip pt-invite "Come and hang out"
-    Our Discord is where the chooms are: chat about Night City, share your screenshots and get to know the crew. Guides live here on the site, so it's a place to hang out, not a help desk.
+    Our discord is the heart of our community, want to hang out with some chooms, spare some photomode experiences, or have a chat with the team behind Preem Edition, this is the place to be.
 
     [Join our Discord](https://discord.gg/QvYzYZFmnE){ .md-button .pt-invite-button target="_blank" rel="noopener" }
 
