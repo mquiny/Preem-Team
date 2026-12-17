@@ -26,14 +26,14 @@ once a day.
 
 <!-- BOT-INJECT:STREETCRED:START -->
 
-**Last synced:** `2026-12-16 05:00 UTC`
+**Last synced:** `2026-12-17 05:00 UTC`
 
 <table class="pt-streetcred-table">
 <thead><tr><th>Rank</th><th>Member</th><th>Tier</th><th>Score</th></tr></thead>
 <tbody>
-<tr data-staff="true"><td>1</td><td>excel</td><td>Netrunner</td><td>17206.45</td></tr>
-<tr data-staff="true"><td>2</td><td>mquiny</td><td>Media</td><td>6579</td></tr>
-<tr data-staff="false"><td>3</td><td>DeFa</td><td>Solo</td><td>2158.65</td></tr>
+<tr data-staff="true"><td>1</td><td>excel</td><td>Ripperdoc</td><td>17249.45</td></tr>
+<tr data-staff="true"><td>2</td><td>mquiny</td><td>Media</td><td>6652.1</td></tr>
+<tr data-staff="false"><td>3</td><td>DeFa</td><td>Solo</td><td>2363.4</td></tr>
 <tr data-staff="false"><td>4</td><td>PhenomXII</td><td>Solo</td><td>1600.95</td></tr>
 <tr data-staff="true"><td>5</td><td>Cara (The Glitchfixer)</td><td>Chrome Head</td><td>1289.45</td></tr>
 <tr data-staff="false"><td>6</td><td>TimeR</td><td>Chrome Head</td><td>1234.1</td></tr>
@@ -41,16 +41,16 @@ once a day.
 <tr data-staff="false"><td>8</td><td>Pensie ❄⚡</td><td>Chrome Head</td><td>1184</td></tr>
 <tr data-staff="false"><td>9</td><td>Ultra Lulz!</td><td>Chrome Head</td><td>1166.1</td></tr>
 <tr data-staff="false"><td>10</td><td>Faustas</td><td>Chrome Head</td><td>1104.95</td></tr>
-<tr data-staff="false"><td>11</td><td>Digital Heretyk</td><td>Street Kid</td><td>844.35</td></tr>
-<tr data-staff="false"><td>12</td><td>Frank</td><td>Street Kid</td><td>809.75</td></tr>
-<tr data-staff="false"><td>13</td><td>T</td><td>Street Kid</td><td>752.95</td></tr>
-<tr data-staff="false"><td>14</td><td>FFC007</td><td>Street Kid</td><td>630.85</td></tr>
-<tr data-staff="false"><td>15</td><td>brahmax</td><td>Street Kid</td><td>571.95</td></tr>
+<tr data-staff="false"><td>11</td><td>brahmax</td><td>Street Kid</td><td>856.9</td></tr>
+<tr data-staff="false"><td>12</td><td>Digital Heretyk</td><td>Street Kid</td><td>844.35</td></tr>
+<tr data-staff="false"><td>13</td><td>Frank</td><td>Street Kid</td><td>813.85</td></tr>
+<tr data-staff="false"><td>14</td><td>T</td><td>Street Kid</td><td>752.95</td></tr>
+<tr data-staff="false"><td>15</td><td>FFC007</td><td>Street Kid</td><td>630.85</td></tr>
 <tr data-staff="false"><td>16</td><td>AZR341</td><td>Choom</td><td>514.55</td></tr>
 <tr data-staff="false"><td>17</td><td>ThatKerimGuy</td><td>Choom</td><td>431.05</td></tr>
 <tr data-staff="true"><td>18</td><td>Numb</td><td>Choom</td><td>419.25</td></tr>
-<tr data-staff="false"><td>19</td><td>Cory the muffin man</td><td>Choom</td><td>409.5</td></tr>
-<tr data-staff="false"><td>20</td><td>xpyyr</td><td>Choom</td><td>408.85</td></tr>
+<tr data-staff="false"><td>19</td><td>xpyyr</td><td>Choom</td><td>410.7</td></tr>
+<tr data-staff="false"><td>20</td><td>Cory the muffin man</td><td>Choom</td><td>409.5</td></tr>
 <tr data-staff="false"><td>21</td><td>pcp</td><td>Choom</td><td>364.45</td></tr>
 <tr data-staff="false"><td>22</td><td>Venitios</td><td>Choom</td><td>331.5</td></tr>
 <tr data-staff="false"><td>23</td><td>(not)Gorlock</td><td>Choom</td><td>316.35</td></tr>
@@ -74,11 +74,11 @@ once a day.
 <tr data-staff="false"><td>41</td><td>Qubin</td><td>Gutter-Pup</td><td>136.9</td></tr>
 <tr data-staff="false"><td>42</td><td>Unknown (224183842444017664)</td><td>Gutter-Pup</td><td>134.75</td></tr>
 <tr data-staff="true"><td>43</td><td>Anti (the first)</td><td>Gutter-Pup</td><td>128.7</td></tr>
-<tr data-staff="false"><td>44</td><td>Zenith</td><td>Gutter-Pup</td><td>127.75</td></tr>
-<tr data-staff="false"><td>45</td><td>Gorebane44</td><td>Gutter-Pup</td><td>127.75</td></tr>
+<tr data-staff="false"><td>44</td><td>Gorebane44</td><td>Gutter-Pup</td><td>127.75</td></tr>
+<tr data-staff="false"><td>45</td><td>Zenith</td><td>Gutter-Pup</td><td>127.75</td></tr>
 <tr data-staff="false"><td>46</td><td>Otaku Bell</td><td>Gutter-Pup</td><td>122.85</td></tr>
 <tr data-staff="false"><td>47</td><td>Unknown (960007163365949461)</td><td>Gutter-Pup</td><td>118.4</td></tr>
-<tr data-staff="false"><td>48</td><td>Morty</td><td>Gutter-Pup</td><td>98.05</td></tr>
+<tr data-staff="false"><td>48</td><td>Morty</td><td>Gutter-Pup</td><td>99.9</td></tr>
 <tr data-staff="false"><td>49</td><td>Ben Starkiller</td><td>Gutter-Pup</td><td>87.75</td></tr>
 <tr data-staff="false"><td>50</td><td>JSnakes89</td><td>Gutter-Pup</td><td>86.1</td></tr>
 </tbody>
