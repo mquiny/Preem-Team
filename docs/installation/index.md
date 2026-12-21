@@ -64,7 +64,11 @@ Use this as your master checklist. Each item is explained in detail below.
 ## Prerequisites
 
 Sort these out **before** you start the install. It only needs doing once, and
-it rules out a lot of crashes and failed installs before they happen.
+it rules out a lot of crashes and failed installs before they happen. Open each
+box below and work through both.
+
+<details class="pt-step" markdown="1" id="game-software-drivers">
+<summary><span class="pt-step-title">1. Game, software and drivers</span></summary>
 
 - **Own Cyberpunk 2077** on Steam, GOG or Epic Games.
 - **Have these installed:**
@@ -90,17 +94,39 @@ it rules out a lot of crashes and failed installs before they happen.
       [Modding on Linux](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-users/users-modding-cyberpunk-2077/modding-on-linux)
       guide.
 
-### Set a page file on your game drive
+</details>
+
+<details class="pt-step" markdown="1" id="set-a-page-file-on-your-game-drive">
+<summary><span class="pt-step-title">2. Set a page file on your game drive</span></summary>
 
 A page file is spare memory Windows keeps on a drive. It helps the game stay
 stable when your RAM fills up. It is **not** an FPS boost.
 
 1. Search Windows for **Advanced system settings** and open it.
+
+    ??? example "📷 Show me"
+        ![Select View advanced system settings in Windows search](assets/pagefile-1-search.png){ width="500" }
+
 2. On the **Advanced** tab, click **Settings** under **Performance**.
+
+    ??? example "📷 Show me"
+        ![The Advanced tab and the Performance Settings button](assets/pagefile-2-performance.png){ width="400" }
+
 3. Open the **Advanced** tab in the new window, then click **Change** under
    **Virtual memory**.
+
+    ??? example "📷 Show me"
+        ![The Advanced tab and the Virtual memory Change button](assets/pagefile-3-virtual-memory.png){ width="400" }
+
 4. Untick **Automatically manage paging file size for all drives**.
 5. Select the drive Cyberpunk 2077 is installed on.
+
+    ??? example "📷 Show me"
+        ![Automatic management unticked and a game drive selected](assets/pagefile-4-drive.png){ width="400" }
+
+        The **F:** drive is only an example. Select the **same drive your game
+        is installed on**.
+
 6. Choose **System managed size**. If you'd rather use **Custom size**,
    somewhere around **8192 to 16384 MB** works.
 7. Click **Set**, then **OK**, and restart your PC.
@@ -116,6 +142,8 @@ stable when your RAM fills up. It is **not** an FPS boost.
     - **Use an SSD.** A game drive that's a mechanical hard drive can cause bad
       stutters, so put the page file on your fastest SSD instead.
     - **Leave room for it.** Keep at least **20 to 30 GB** free on that drive.
+
+</details>
 
 ## Step-by-step installation
 
