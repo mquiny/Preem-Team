@@ -3,6 +3,12 @@
    Drawn by javascripts/mod-updates.js from mod-updates/data.json.
    ========================================================================== */
 
+:root {
+  --pt-mu-check: #ff8a3d;
+  --pt-mu-swap: #f4ff2e;
+  --pt-mu-fine: #3ddc84;
+}
+
 .pt-mu-loading,
 .pt-mu-empty {
   font-family: var(--md-code-font);
@@ -76,13 +82,13 @@
   opacity: 0.8;
 }
 
-.pt-mu-stat.is-hot {
-  border-color: var(--pt-neon-yellow);
-}
-
-.pt-mu-stat.is-hot b {
-  color: var(--pt-neon-yellow);
-}
+.pt-mu-stat.is-check { border-color: var(--pt-mu-check); }
+.pt-mu-stat.is-check b { color: var(--pt-mu-check); }
+.pt-mu-stat.is-swap { border-color: var(--pt-mu-swap); }
+.pt-mu-stat.is-swap b { color: var(--pt-mu-swap); }
+.pt-mu-stat.is-fine { border-color: var(--pt-mu-fine); }
+.pt-mu-stat.is-fine b { color: var(--pt-mu-fine); }
+.pt-mu-stat.is-hot b { color: var(--pt-neon-pink); }
 
 .pt-mu-toolbar {
   display: flex;
@@ -127,41 +133,40 @@
 }
 
 .pt-mu-group-title {
-  margin: 1.4em 0 0.6em 0;
+  margin: 1.6em 0 0.6em 0;
   font-family: var(--md-code-font);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--pt-neon-pink);
 }
+
+.pt-mu-group-title.is-check { color: var(--pt-mu-check); }
+.pt-mu-group-title.is-swap { color: var(--pt-mu-swap); }
+.pt-mu-group-title.is-fine { color: var(--pt-mu-fine); }
 
 .pt-mu-card {
-  margin: 0 0 0.7em 0;
-  padding: 0.8em 1em;
-  border: 1px solid rgba(0, 246, 255, 0.25);
-  border-left: 3px solid rgba(0, 246, 255, 0.5);
+  margin: 0 0 0.9em 0;
+  padding: 0.9em 1.1em;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 4px solid var(--pt-mu-check);
   border-radius: 0.4rem;
-  background: rgba(10, 10, 18, 0.25);
+  background: rgba(10, 10, 18, 0.45);
 }
 
-.pt-mu-card.is-hot {
-  border-left-color: var(--pt-neon-yellow);
-}
-
-.pt-mu-card.is-resolved {
-  opacity: 0.6;
-  border-left-color: rgba(255, 255, 255, 0.3);
-}
+.pt-mu-card.is-check { border-left-color: var(--pt-mu-check); }
+.pt-mu-card.is-swap { border-left-color: var(--pt-mu-swap); }
+.pt-mu-card.is-fine { border-left-color: var(--pt-mu-fine); opacity: 0.8; }
 
 .pt-mu-head {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.5em 0.8em;
+  align-items: center;
+  gap: 0.4em 0.7em;
+  margin: 0 0 0.7em 0;
 }
 
 .pt-mu-name {
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 700;
 }
 
@@ -171,43 +176,59 @@
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  padding: 0.15em 0.6em;
+  padding: 0.2em 0.7em;
   border-radius: 999px;
   border: 1px solid currentColor;
 }
 
-.pt-mu-badge.is-hot { color: var(--pt-neon-yellow); }
-.pt-mu-badge.is-open { color: var(--pt-neon-cyan); }
-.pt-mu-badge.is-swap { color: #ff8a3d; }
-.pt-mu-badge.is-done { color: #3ddc84; }
-.pt-mu-badge.is-quiet { color: #9a9aa6; }
+.pt-mu-badge.is-check { color: var(--pt-mu-check); }
+.pt-mu-badge.is-swap { color: var(--pt-mu-swap); }
+.pt-mu-badge.is-fine { color: var(--pt-mu-fine); }
+.pt-mu-badge.is-hot { color: var(--pt-neon-pink); }
+.pt-mu-badge.is-retired { color: #ff6b6b; }
 
-.pt-mu-row {
-  margin: 0.45em 0 0 0;
-  font-size: 0.85rem;
+.pt-mu-rows {
+  display: grid;
+  grid-template-columns: 11.5em 1fr;
+  gap: 0.6em 1em;
+  align-items: start;
 }
 
 .pt-mu-label {
-  display: inline-block;
-  min-width: 7.5em;
+  padding-top: 0.15em;
   font-family: var(--md-code-font);
   font-size: 0.7rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  opacity: 0.8;
-}
-
-.pt-mu-meta {
-  opacity: 0.7;
-  font-size: 0.78rem;
-}
-
-.pt-mu-desc {
-  margin: 0.2em 0 0 7.5em;
-  font-size: 0.78rem;
   opacity: 0.75;
 }
 
+.pt-mu-cell {
+  min-width: 0;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.pt-mu-fileline {
+  font-size: 0.9rem;
+}
+
+.pt-mu-meta {
+  margin-top: 0.15em;
+  font-size: 0.75rem;
+  opacity: 0.65;
+}
+
+.pt-mu-desc {
+  margin-top: 0.4em;
+  padding-left: 0.7em;
+  border-left: 2px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  opacity: 0.8;
+}
+
 @media (max-width: 40em) {
-  .pt-mu-desc { margin-left: 0; }
+  .pt-mu-rows { grid-template-columns: 1fr; gap: 0.1em; }
+  .pt-mu-label { padding-top: 0.5em; }
 }

@@ -8,14 +8,21 @@
 (function () {
   var ROOT = new URL("../", document.currentScript.src);
 
+  // group: check = not looked at yet (orange), swap = needs swapping (yellow),
+  // fine = checked, nothing to do (green).
   var STATUS = {
-    listed: { text: "From the first scan", cls: "is-open", resolved: false },
-    open: { text: "New file, needs a look", cls: "is-open", resolved: false },
-    swap: { text: "Needs swapping", cls: "is-swap", resolved: false },
-    dismissed: { text: "Dismissed (variant)", cls: "is-quiet", resolved: true },
-    swapped: { text: "Swapped", cls: "is-done", resolved: true },
-    auto: { text: "Now in the collection", cls: "is-done", resolved: true }
+    listed: { text: "To check", group: "check" },
+    open: { text: "To check", group: "check" },
+    swap: { text: "Needs swapping", group: "swap" },
+    dismissed: { text: "No swap needed", group: "fine" },
+    swapped: { text: "Swapped", group: "fine" },
+    auto: { text: "Now in the collection", group: "fine" }
   };
+  var GROUPS = [
+    ["swap", "Needs swapping"],
+    ["check", "To check"],
+    ["fine", "No swap needed"]
+  ];
 
   function el(tag, cls, text) {
     var node = document.createElement(tag);
@@ -51,39 +58,45 @@
     return (item.files || []).some(function (f) { return f.mentionsNewVersion; });
   }
 
-  function isResolved(item) {
-    return (STATUS[item.status] || STATUS.listed).resolved;
+  function groupOf(item) {
+    return (STATUS[item.status] || STATUS.listed).group;
   }
 
   function card(item) {
     var status = STATUS[item.status] || STATUS.listed;
     var hot = isHot(item);
-    var node = el("div", "pt-mu-card" + (hot ? " is-hot" : "") + (status.resolved ? " is-resolved" : ""));
+    var node = el("div", "pt-mu-card is-" + status.group);
 
     var head = el("div", "pt-mu-head");
     var name = el("span", "pt-mu-name");
     name.appendChild(link(item.mod.name || "Mod " + item.mod.id, nexus(item.mod.domain, item.mod.id)));
     head.appendChild(name);
+    head.appendChild(el("span", "pt-mu-badge is-" + status.group, status.text));
     if (hot) head.appendChild(el("span", "pt-mu-badge is-hot", "⚠️ Mentions 2.51 or later"));
-    if (item.kind === "retired") head.appendChild(el("span", "pt-mu-badge is-swap", "Our file moved to old versions"));
-    head.appendChild(el("span", "pt-mu-badge " + status.cls, status.text));
+    if (item.kind === "retired") head.appendChild(el("span", "pt-mu-badge is-retired", "Our file is now an old version"));
     node.appendChild(head);
 
-    var ours = item.ours || {};
-    var oursRow = el("p", "pt-mu-row");
-    oursRow.appendChild(el("span", "pt-mu-label", "In the collection"));
-    oursRow.appendChild(ours.id ? link(fileLabel(ours), nexus(item.mod.domain, item.mod.id, ours.id)) : document.createTextNode("Unknown"));
-    oursRow.appendChild(el("span", "pt-mu-meta", " · uploaded " + day(ours.uploaded)));
-    node.appendChild(oursRow);
+    var rows = el("div", "pt-mu-rows");
+    node.appendChild(rows);
 
-    (item.files || []).forEach(function (file) {
-      var row = el("p", "pt-mu-row");
-      row.appendChild(el("span", "pt-mu-label", "New file"));
-      row.appendChild(link(fileLabel(file) + (file.mentionsNewVersion ? " ⚠️" : ""), nexus(item.mod.domain, item.mod.id, file.id)));
-      row.appendChild(el("span", "pt-mu-meta", " · " + (file.category || "file").toLowerCase() + ", uploaded " + day(file.uploaded)));
-      node.appendChild(row);
-      if (file.description) node.appendChild(el("p", "pt-mu-desc", file.description));
-    });
+    var ours = item.ours || {};
+    function row(label, file, isNew) {
+      rows.appendChild(el("div", "pt-mu-label", label));
+      var cell = el("div", "pt-mu-cell");
+      var line = el("div", "pt-mu-fileline");
+      if (file.id) {
+        line.appendChild(link(fileLabel(file) + (isNew && file.mentionsNewVersion ? " ⚠️" : ""), nexus(item.mod.domain, item.mod.id, file.id)));
+      } else {
+        line.appendChild(document.createTextNode("Unknown"));
+      }
+      cell.appendChild(line);
+      cell.appendChild(el("div", "pt-mu-meta", (isNew ? (file.category || "file").toLowerCase() + " file, " : "") + "uploaded " + day(file.uploaded)));
+      if (file.description) cell.appendChild(el("div", "pt-mu-desc", file.description));
+      rows.appendChild(cell);
+    }
+
+    row("In the collection", ours, false);
+    (item.files || []).forEach(function (file) { row("New file", file, true); });
     return node;
   }
 
@@ -116,13 +129,12 @@
     function count(test) { return items.filter(test).length; }
     var stats = el("div", "pt-mu-stats");
     [
-      ["Mods with a new file", count(function (i) { return i.kind !== "retired"; }), false],
-      ["Mention 2.51 or later", count(isHot), true],
-      ["Need a look", count(function (i) { return !isResolved(i); }), false],
-      ["Needing a swap", count(function (i) { return i.status === "swap"; }), false],
-      ["Resolved", count(isResolved), false]
+      ["To check", count(function (i) { return groupOf(i) === "check"; }), "check"],
+      ["Need swapping", count(function (i) { return groupOf(i) === "swap"; }), "swap"],
+      ["No swap needed", count(function (i) { return groupOf(i) === "fine"; }), "fine"],
+      ["Mention 2.51 or later", count(isHot), "hot"]
     ].forEach(function (s) {
-      var tile = el("div", "pt-mu-stat" + (s[2] && s[1] ? " is-hot" : ""));
+      var tile = el("div", "pt-mu-stat is-" + s[2]);
       tile.appendChild(el("b", null, String(s[1])));
       tile.appendChild(el("span", null, s[0]));
       stats.appendChild(tile);
@@ -136,7 +148,7 @@
     search.setAttribute("aria-label", "Search mods and files");
     toolbar.appendChild(search);
     var mode = "all";
-    var chips = [["all", "All"], ["hot", "Mentions 2.51"], ["attention", "Need a look"], ["resolved", "Resolved"]].map(function (c) {
+    var chips = [["all", "All"], ["check", "To check"], ["swap", "Need swapping"], ["fine", "No swap needed"], ["hot", "Mentions 2.51"]].map(function (c) {
       var chip = el("button", "pt-mu-chip" + (c[0] === "all" ? " is-active" : ""), c[1]);
       chip.type = "button";
       chip.addEventListener("click", function () {
@@ -157,21 +169,18 @@
       list.textContent = "";
       var shown = items.filter(function (item) {
         if (mode === "hot" && !isHot(item)) return false;
-        if (mode === "attention" && isResolved(item)) return false;
-        if (mode === "resolved" && !isResolved(item)) return false;
+        if ((mode === "check" || mode === "swap" || mode === "fine") && groupOf(item) !== mode) return false;
         return !q || searchText(item).indexOf(q) !== -1;
       });
       if (!shown.length) {
         list.appendChild(el("p", "pt-mu-empty", items.length ? "Nothing matches." : "No separate new files found yet."));
         return;
       }
-      [
-        ["Need a look", shown.filter(function (i) { return !isResolved(i); })],
-        ["Resolved", shown.filter(isResolved)]
-      ].forEach(function (g) {
-        if (!g[1].length) return;
-        list.appendChild(el("h3", "pt-mu-group-title", g[0] + " (" + g[1].length + ")"));
-        g[1].forEach(function (item) { list.appendChild(card(item)); });
+      GROUPS.forEach(function (g) {
+        var inGroup = shown.filter(function (i) { return groupOf(i) === g[0]; });
+        if (!inGroup.length) return;
+        list.appendChild(el("h3", "pt-mu-group-title is-" + g[0], g[1] + " (" + inGroup.length + ")"));
+        inGroup.forEach(function (item) { list.appendChild(card(item)); });
       });
     }
     search.addEventListener("input", draw);
