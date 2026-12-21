@@ -1,0 +1,213 @@
+/* ==========================================================================
+   Preem Team — Mod Updates page (docs/mod-updates)
+   Drawn by javascripts/mod-updates.js from mod-updates/data.json.
+   ========================================================================== */
+
+.pt-mu-loading,
+.pt-mu-empty {
+  font-family: var(--md-code-font);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--pt-neon-cyan);
+}
+
+.pt-mu-updated {
+  font-size: 0.8rem;
+  opacity: 0.75;
+  margin: 0 0 1em 0;
+}
+
+.pt-mu-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  margin: 0 0 1.2em 0;
+  padding: 0.8em 1em;
+  border: 1px solid rgba(0, 246, 255, 0.3);
+  border-radius: 0.4rem;
+  background: rgba(0, 246, 255, 0.05);
+}
+
+.pt-mu-progress span {
+  font-family: var(--md-code-font);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--pt-neon-cyan);
+}
+
+.pt-mu-bar {
+  height: 0.4em;
+  border-radius: 999px;
+  background: rgba(0, 246, 255, 0.12);
+  overflow: hidden;
+}
+
+.pt-mu-bar > div {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--pt-neon-cyan), var(--pt-neon-pink));
+}
+
+.pt-mu-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 0.6em;
+  margin: 0 0 1.2em 0;
+}
+
+.pt-mu-stat {
+  padding: 0.6em 0.9em;
+  border: 1px solid rgba(0, 246, 255, 0.25);
+  border-radius: 0.4rem;
+}
+
+.pt-mu-stat b {
+  display: block;
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.pt-mu-stat span {
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.pt-mu-stat.is-hot {
+  border-color: var(--pt-neon-yellow);
+}
+
+.pt-mu-stat.is-hot b {
+  color: var(--pt-neon-yellow);
+}
+
+.pt-mu-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0 0 1em 0;
+}
+
+.pt-mu-search {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.45em 0.8em;
+  font: inherit;
+  color: inherit;
+  background: rgba(10, 10, 18, 0.4);
+  border: 1px solid rgba(0, 246, 255, 0.4);
+  border-radius: 0.3rem;
+}
+
+.pt-mu-chip {
+  font-family: var(--md-code-font);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.35em 0.9em;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 246, 255, 0.4);
+  background: transparent;
+  color: var(--pt-neon-cyan);
+  cursor: pointer;
+}
+
+.pt-mu-chip:hover {
+  background: rgba(0, 246, 255, 0.08);
+}
+
+.pt-mu-chip.is-active {
+  background: var(--pt-neon-cyan);
+  color: var(--pt-void);
+}
+
+.pt-mu-group-title {
+  margin: 1.4em 0 0.6em 0;
+  font-family: var(--md-code-font);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pt-neon-pink);
+}
+
+.pt-mu-card {
+  margin: 0 0 0.7em 0;
+  padding: 0.8em 1em;
+  border: 1px solid rgba(0, 246, 255, 0.25);
+  border-left: 3px solid rgba(0, 246, 255, 0.5);
+  border-radius: 0.4rem;
+  background: rgba(10, 10, 18, 0.25);
+}
+
+.pt-mu-card.is-hot {
+  border-left-color: var(--pt-neon-yellow);
+}
+
+.pt-mu-card.is-resolved {
+  opacity: 0.6;
+  border-left-color: rgba(255, 255, 255, 0.3);
+}
+
+.pt-mu-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5em 0.8em;
+}
+
+.pt-mu-name {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.pt-mu-badge {
+  font-family: var(--md-code-font);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.15em 0.6em;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+}
+
+.pt-mu-badge.is-hot { color: var(--pt-neon-yellow); }
+.pt-mu-badge.is-open { color: var(--pt-neon-cyan); }
+.pt-mu-badge.is-swap { color: #ff8a3d; }
+.pt-mu-badge.is-done { color: #3ddc84; }
+.pt-mu-badge.is-quiet { color: #9a9aa6; }
+
+.pt-mu-row {
+  margin: 0.45em 0 0 0;
+  font-size: 0.85rem;
+}
+
+.pt-mu-label {
+  display: inline-block;
+  min-width: 7.5em;
+  font-family: var(--md-code-font);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.pt-mu-meta {
+  opacity: 0.7;
+  font-size: 0.78rem;
+}
+
+.pt-mu-desc {
+  margin: 0.2em 0 0 7.5em;
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+@media (max-width: 40em) {
+  .pt-mu-desc { margin-left: 0; }
+}

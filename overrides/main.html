@@ -24,6 +24,11 @@
   <meta name="twitter:title" content="{{ social_title }}">
   <meta name="twitter:description" content="{{ social_description }}">
   <meta name="twitter:image" content="{{ social_image }}">
+
+  {# A page with "noindex: true" in its front matter is kept out of search engines. #}
+  {% if page.meta and page.meta.noindex %}
+  <meta name="robots" content="noindex, nofollow">
+  {% endif %}
 {% endblock %}
 
 {#
