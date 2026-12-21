@@ -55,7 +55,11 @@ for f in $FILES; do
     different="$different $f"
   elif [ -f "$BOT/$f" ]; then
     now="$(fingerprint "$BOT/$f")"
-    [ "$now" = "${BEFORE[$f]:-}" ] || [ "$now" = "$(fingerprint "$NEW/$f")" ] || different="$different $f"
+    # NewFileWatcher.js: the version deployed last time (it has the tidy scan
+    # summary) is also fine, even if its fingerprint isn't recorded here.
+    earlier=
+    if [ "$f" = services/NewFileWatcher.js ] && grep -q SUMMARY_PAGE_CHARS "$BOT/$f" && ! grep -q siteModUpdatesPublisher "$BOT/$f"; then earlier=1; fi
+    [ -n "$earlier" ] || [ "$now" = "${BEFORE[$f]:-}" ] || [ "$now" = "$(fingerprint "$NEW/$f")" ] || different="$different $f"
   elif [ -n "${BEFORE[$f]:-}" ]; then
     different="$different $f"
   fi
