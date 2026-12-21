@@ -62,7 +62,7 @@
     return (STATUS[item.status] || STATUS.listed).group;
   }
 
-  function card(item) {
+  function card(item, block, onChange) {
     var status = STATUS[item.status] || STATUS.listed;
     var hot = isHot(item);
     var node = el("div", "pt-mu-card is-" + status.group);
@@ -97,6 +97,30 @@
 
     row("In the collection", ours, false);
     (item.files || []).forEach(function (file) { row("New file", file, true); });
+
+    // On the admin copy of the site only: buttons to mark the mod.
+    var admin = window.ptModUpdatesAdmin;
+    if (admin && item.status !== "swapped" && item.status !== "auto") {
+      var actions = el("div", "pt-mu-actions");
+      var error = el("span", "pt-mu-error");
+      [["swap", "Needs swapping"], ["fine", "No swap needed"], ["check", "Back to check"]].forEach(function (a) {
+        if (a[0] === status.group) return;
+        if (a[0] === "check" && !item.marked) return;
+        var btn = el("button", "pt-mu-action is-" + a[0], a[1]);
+        btn.type = "button";
+        btn.addEventListener("click", function () {
+          actions.classList.add("is-busy");
+          error.textContent = "";
+          admin.mark(block, item, a[0]).then(onChange, function (e) {
+            actions.classList.remove("is-busy");
+            error.textContent = e.message;
+          });
+        });
+        actions.appendChild(btn);
+      });
+      actions.appendChild(error);
+      node.appendChild(actions);
+    }
     return node;
   }
 
@@ -104,7 +128,7 @@
     return [item.mod.name].concat((item.files || []).map(function (f) { return f.name + " " + f.version; }), [(item.ours || {}).name]).join(" ").toLowerCase();
   }
 
-  function render(host, block) {
+  function render(host, block, onChange) {
     var scan = block.scan || {};
     var items = (block.items || []).slice().sort(function (a, b) {
       return (isHot(b) - isHot(a)) || String(a.mod.name).localeCompare(String(b.mod.name));
@@ -180,21 +204,23 @@
         var inGroup = shown.filter(function (i) { return groupOf(i) === g[0]; });
         if (!inGroup.length) return;
         list.appendChild(el("h3", "pt-mu-group-title is-" + g[0], g[1] + " (" + inGroup.length + ")"));
-        inGroup.forEach(function (item) { list.appendChild(card(item)); });
+        inGroup.forEach(function (item) { list.appendChild(card(item, block, onChange)); });
       });
     }
     search.addEventListener("input", draw);
     draw();
   }
 
-  function init(root) {
-    var host = (root || document).querySelector("[data-pt-mod-updates]");
-    if (!host || host.getAttribute("data-pt-ready")) return;
-    host.setAttribute("data-pt-ready", "1");
-
-    fetch(new URL("mod-updates/data.json", ROOT), { cache: "no-cache" })
-      .then(function (res) { return res.json(); })
+  function load(host) {
+    // On the admin copy the bot's live findings are used, so marks show at once.
+    var admin = window.ptModUpdatesAdmin;
+    fetch(admin ? admin.url : new URL("mod-updates/data.json", ROOT), { cache: "no-cache" })
+      .then(function (res) {
+        if (res.status === 401 && admin) location.href = "/";
+        return res.json();
+      })
       .then(function (data) {
+        var scrolled = window.scrollY;
         host.textContent = "";
         var collections = data.collections || [];
         if (!collections.length) {
@@ -204,12 +230,20 @@
         if (data.generatedAt) {
           host.appendChild(el("p", "pt-mu-updated", "Last updated " + new Date(data.generatedAt).toLocaleString("en-GB")));
         }
-        collections.forEach(function (block) { render(host, block); });
+        collections.forEach(function (block) { render(host, block, function () { load(host); }); });
+        window.scrollTo(0, scrolled);
       })
       .catch(function () {
         host.textContent = "";
         host.appendChild(el("p", "pt-mu-empty", "Couldn't load the mod updates."));
       });
+  }
+
+  function init(root) {
+    var host = (root || document).querySelector("[data-pt-mod-updates]");
+    if (!host || host.getAttribute("data-pt-ready")) return;
+    host.setAttribute("data-pt-ready", "1");
+    load(host);
   }
 
   if (typeof document$ !== "undefined") {

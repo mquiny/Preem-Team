@@ -232,3 +232,35 @@
   .pt-mu-rows { grid-template-columns: 1fr; gap: 0.1em; }
   .pt-mu-label { padding-top: 0.5em; }
 }
+
+/* Marking buttons, on the admin copy of the site only. */
+.pt-mu-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0.8em 0 0 0;
+  padding-top: 0.7em;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pt-mu-actions.is-busy { opacity: 0.5; pointer-events: none; }
+
+.pt-mu-action {
+  font-family: var(--md-code-font);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.4em 1em;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  background: transparent;
+  cursor: pointer;
+}
+
+.pt-mu-action.is-swap { color: var(--pt-mu-swap); }
+.pt-mu-action.is-fine { color: var(--pt-mu-fine); }
+.pt-mu-action.is-check { color: var(--pt-mu-check); }
+.pt-mu-action:hover { background: rgba(255, 255, 255, 0.08); }
+.pt-mu-error { color: #ff6b6b; font-size: 0.78rem; }

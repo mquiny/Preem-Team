@@ -19,7 +19,7 @@ services/CollectionHealthService.js"
 # What each file looked like before the update, ignoring Windows line endings.
 # The bypass guard and the site publisher are new, so they have no entry.
 declare -A BEFORE=(
-  [services/NewFileWatcher.js]=239d5b23bc8bcd2ad69b3931f33429b281c1269da554a805b80be83776a4dac6
+  [services/NewFileWatcher.js]=6f6fd30b74f3e20782578664bf8ccb841c8775c062fe67b851737aa9fef948f1
   [events/messageCreate.js]=e2a9cef7e1cb8f71cac8529864bd60aa7bd2480202814b98dd0f0ff56c045466
   [events/messageUpdate.js]=0037399576102f6496380405793c1ea3b81852e6623cf549b0115cbc9fbec0cc
   [events/ready.js]=8a70d25f05b925236fd52d02af962c505292e5faebed1c95e3517ca95c61af31
