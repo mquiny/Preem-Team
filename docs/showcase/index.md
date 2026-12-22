@@ -20,6 +20,13 @@ gets featured here automatically once it either picks up reactions from
 
 <div class="grid cards" markdown="1">
 
+<!-- SHOWCASE:ENTRY:1584759053626769429:START -->
+-   ![Screenshot posted by emilykaldwin in #🌄┃preem-gallery](assets/1584759053626769429.png)
+    **A photodump experiment**
+    *Posted by `emilykaldwin` in #🌄┃preem-gallery*
+    [View original post](https://discord.com/channels/1543366600525217802/1543381631073525850/1584759053626769429)
+<!-- SHOWCASE:ENTRY:1584759053626769429:END -->
+
 <!-- SHOWCASE:ENTRY:1584725289022267483:START -->
 -   ![Screenshot posted by emilykaldwin in #🌄┃preem-gallery](assets/1584725289022267483.png)
     **New run!**
