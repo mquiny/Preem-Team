@@ -1,19 +1,24 @@
 {
- "generatedAt": "2026-12-21T23:28:49.634Z",
+ "generatedAt": "2026-12-22T00:00:13.411Z",
  "collections": [
   {
+   "guildId": "1543366600525217802",
    "slug": "buqwx3",
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 40,
-    "total": null,
+    "checked": 80,
+    "total": 1142,
     "startedAt": 1797894000198
    },
    "items": [
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797897449663
+     },
      "mod": {
       "id": 12572,
       "domain": "cyberpunk2077",
@@ -109,7 +114,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797897445265
+     },
      "mod": {
       "id": 26449,
       "domain": "cyberpunk2077",
@@ -139,7 +148,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797897447599
+     },
      "mod": {
       "id": 2169,
       "domain": "cyberpunk2077",
@@ -166,9 +179,129 @@
       }
      ],
      "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 25617,
+      "domain": "cyberpunk2077",
+      "name": "Canyon Explorer"
+     },
+     "ours": {
+      "id": 174110,
+      "name": "Oranje 3 Canyon Explorer 2.31 Game Version",
+      "version": "1.0.3",
+      "category": "MAIN",
+      "uploaded": 1793906917,
+      "description": "Minor update - Game versions 2.21 2.3 &amp; 2.31",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 174112,
+       "name": "Oranje3 Canyon Explorer 2.5 Game version",
+       "version": "1.0.3",
+       "category": "MAIN",
+       "uploaded": 1793906992,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 16018,
+      "domain": "cyberpunk2077",
+      "name": "Overwatch Classic - Wall Penetration and More"
+     },
+     "ours": {
+      "id": 83867,
+      "name": "Optional - Overwatch Classic Minimal",
+      "version": "1.00-rel1",
+      "category": "OPTIONAL",
+      "uploaded": 1722586701,
+      "description": "[b]Only features wall penetration[/b]. Does not include any of my other aforementioned tweaks. This is only for the hardcore purists. Requires TweakXL. Drag the r6 folder to your game directory. Only install one variant of the mod at a time!",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 83869,
+       "name": "Overwatch Classic",
+       "version": "1.00-rel1",
+       "category": "MAIN",
+       "uploaded": 1722587174,
+       "description": "[b]Recommended.[/b] It includes [b]all features[/b] - wall penetration, increased damage similar to pre-nerf and slightly quicker ADS/reload. Requires TweakXL. Drag the r6 folder to your game directory. Only install one variant of the mod at a time!",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 34353,
+      "domain": "cyberpunk2077",
+      "name": "Photomode UI Improvements"
+     },
+     "ours": {
+      "id": 187977,
+      "name": "PNE 1.3 full expressions",
+      "version": "1.5.2",
+      "category": "ARCHIVED",
+      "uploaded": 1796431683,
+      "description": "Only for xBaebsae's Photomode NPCs Extended 1.3, with the main file: photo mode's expressions on the 14 PNE appearances whose faces differ from PNE 1.0. Don't install it with an older PNE: Judy gets a second face.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 192765,
+       "name": "PhotoModeUIImprovements",
+       "version": "1.5.4",
+       "category": "MAIN",
+       "uploaded": 1797598853,
+       "description": "1.5.4: Tarot cards (Monoline, HUD Dossier); rebuilt Shapes; light boxes and colour swatches on the Lights tab; My images folders; Taunts pack for V (Animations add-on); Full Collision off by default; faster photo mode; fixes.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 22104,
+      "domain": "cyberpunk2077",
+      "name": "Simple suit - FemV - ArchiveXL"
+     },
+     "ours": {
+      "id": 111548,
+      "name": "Pants",
+      "version": "1.2",
+      "category": "MAIN",
+      "uploaded": 1750021692,
+      "description": "Vanilla - Angel - RB",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 111549,
+       "name": "Top",
+       "version": "1.2",
+       "category": "MAIN",
+       "uploaded": 1750021765,
+       "description": "Vanilla - Angel - EBBP - SoloArms",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
     }
    ],
-   "pushedAt": "2026-12-21T23:28:49.634Z"
+   "pushedAt": "2026-12-22T00:00:13.411Z"
   }
  ]
 }
