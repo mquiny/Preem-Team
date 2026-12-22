@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T00:00:13.411Z",
+ "generatedAt": "2026-12-22T01:00:09.713Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 80,
+    "checked": 113,
     "total": 1142,
     "startedAt": 1797894000198
    },
@@ -182,7 +182,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797898161604
+     },
      "mod": {
       "id": 25617,
       "domain": "cyberpunk2077",
@@ -212,7 +216,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797898171680
+     },
      "mod": {
       "id": 16018,
       "domain": "cyberpunk2077",
@@ -272,7 +280,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797898193718
+     },
      "mod": {
       "id": 22104,
       "domain": "cyberpunk2077",
@@ -299,9 +311,210 @@
       }
      ],
      "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 4499,
+      "domain": "cyberpunk2077",
+      "name": "Piercing Edits"
+     },
+     "ours": {
+      "id": 25300,
+      "name": "Piercing 01 - Option 07",
+      "version": "1.9",
+      "category": "MAIN",
+      "uploaded": 1653702347,
+      "description": "See images.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 25625,
+       "name": "Piercing 02 - Option 03",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1655181408,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 25626,
+       "name": "Piercing 09 - Option 05",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1655181441,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 25627,
+       "name": "Piercing 09 - Option 06",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1655181454,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 25830,
+       "name": "Piercing 09 - Option 07",
+       "version": "2.1",
+       "category": "MAIN",
+       "uploaded": 1655877171,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 25831,
+       "name": "Piercing 11 - Option 03",
+       "version": "2.1",
+       "category": "MAIN",
+       "uploaded": 1655877193,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 26343,
+       "name": "Piercing 03 - Option 04",
+       "version": "2.2",
+       "category": "MAIN",
+       "uploaded": 1658040243,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 26344,
+       "name": "Piercing 09 - Option 08",
+       "version": "2.2",
+       "category": "MAIN",
+       "uploaded": 1658040268,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 26345,
+       "name": "Piercing 09 - Option 09",
+       "version": "2.2",
+       "category": "MAIN",
+       "uploaded": 1658040289,
+       "description": "See images.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 19448,
+      "domain": "cyberpunk2077",
+      "name": "Praedy's 77 night sky"
+     },
+     "ours": {
+      "id": 99992,
+      "name": "Praedy's 77 night sky - Galaxy 4K Option 2",
+      "version": "1.0",
+      "category": "OPTIONAL",
+      "uploaded": 1738335068,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 100021,
+       "name": "Praedy's 77 night sky - Moon 8K",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1738356322,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 100022,
+       "name": "Praedy's 77 night sky - Moon 16K",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1738356401,
+       "description": "Very very unnecessary but looks awesome up close, i did it for skyrim so i might as well do it here too..",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 8275,
+      "domain": "cyberpunk2077",
+      "name": "Preem Water 2.0 ( Canon - Pure - Tropical - Paradise )"
+     },
+     "ours": {
+      "id": 49106,
+      "name": "Preem Water 2.0 - Canon",
+      "version": "2.1.0b",
+      "category": "MAIN",
+      "uploaded": 1695328249,
+      "description": "[img]https://i.imgur.com/X5OPPXc.png[/img] 2.1.0b: CANON - closer to vanilla with a murky appearance. ⚠️ USE ONLY ONE VERSION",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 49109,
+       "name": "Preem Water 2.0 - Tropical",
+       "version": "2.1.0c",
+       "category": "MAIN",
+       "uploaded": 1695329748,
+       "description": "[img]https://i.imgur.com/x4AC4ZJ.png[/img] 2.1.0c: TROPICAL - much clearer and less teal for more natural tropics. ⚠️ USE ONLY ONE VERSION",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 49112,
+       "name": "Preem Water 2.0 - Paradise",
+       "version": "2.1.0d",
+       "category": "MAIN",
+       "uploaded": 1695332423,
+       "description": "[img]https://i.imgur.com/vUa7hNz.png[/img] 2.1.0d: PARADISE - similar to Tropical but with larger, smoother waves, higher color saturation (teal) and scatter density but a lower scatter depth. ⚠️ USE ONLY ONE VERSION",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 19125,
+      "domain": "cyberpunk2077",
+      "name": "Projectile Launcher Tweaks"
+     },
+     "ours": {
+      "id": 175956,
+      "name": "Projectile Launcher Tweaks - excelatrate edit",
+      "version": "1.2.5e",
+      "category": "OPTIONAL",
+      "uploaded": 1794222959,
+      "description": "excelatrate's edits",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 175965,
+       "name": "Projectile Launcher Tweaks",
+       "version": "1.2.5s",
+       "category": "MAIN",
+       "uploaded": 1794225502,
+       "description": "Requires RED4ext Requires TweakXL Rebalanced for Update 2.5 Very Hard, finally! Fully Editable.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
     }
    ],
-   "pushedAt": "2026-12-22T00:00:13.411Z"
+   "pushedAt": "2026-12-22T01:00:09.713Z"
   }
  ]
 }
