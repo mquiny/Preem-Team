@@ -90,6 +90,7 @@ extra_css:
   - stylesheets/feedback.css?v=3
   - stylesheets/notices.css?v=1
   - stylesheets/mod-updates.css?v=4
+  - stylesheets/health-check.css?v=1
   - stylesheets/header-stats.css?v=2
 
 nav:
@@ -109,6 +110,7 @@ nav:
       - Changing Your Body Mod: guides/changing_body_mod.md
       - Installing and Using RESHADE: guides/reshade.md
       - Adding Personal Mods to Preem Edition: guides/adding_personal_mods.md
+      - Mquinys Guide: guides/mquinys_guide.md
   - Community: community/index.md
   - Changelog:
       - Current Revision: changelog/index.md
@@ -222,5 +224,6 @@ extra_javascript:
   - javascripts/member-submit.js?v=6
   - javascripts/member.js?v=6
   - javascripts/notices.js?v=1
-  - javascripts/header-stats.js?v=1
   - javascripts/mod-updates.js?v=4
+  - javascripts/health-check.js?v=1
+  - javascripts/header-stats.js?v=1

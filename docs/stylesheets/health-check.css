@@ -1,0 +1,43 @@
+/* ==========================================================================
+   Preem Team — Health Check page (docs/health-check)
+   The tiles, search box and headings come from mod-updates.css.
+   ========================================================================== */
+
+.pt-hc-wrap { overflow-x: auto; }
+
+.pt-hc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.pt-hc-table th {
+  padding: 0.45em 0.7em;
+  font-family: var(--md-code-font);
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-transform: uppercase;
+  opacity: 0.75;
+  border-bottom: 1px solid rgba(0, 246, 255, 0.4);
+}
+
+.pt-hc-table td {
+  padding: 0.4em 0.7em;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pt-hc-table tbody tr:hover { background: rgba(0, 246, 255, 0.06); }
+
+.pt-hc-table th:not(:first-child),
+.pt-hc-version {
+  width: 10rem;
+}
+
+.pt-hc-version {
+  font-family: var(--md-code-font);
+  overflow-wrap: anywhere;
+}
+
+.pt-hc-version.is-latest { color: var(--pt-mu-check); }
