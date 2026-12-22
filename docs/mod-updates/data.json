@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:00:10.650Z",
+ "generatedAt": "2026-12-22T23:00:09.721Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 383,
+    "checked": 421,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -1579,11 +1579,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797939778352
-     },
+     "status": "auto",
      "mod": {
       "id": 12121,
       "domain": "cyberpunk2077",
@@ -3464,7 +3460,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797977785003
+     },
      "mod": {
       "id": 18874,
       "domain": "cyberpunk2077",
@@ -3594,7 +3594,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797977751641
+     },
      "mod": {
       "id": 23861,
       "domain": "cyberpunk2077",
@@ -3722,7 +3726,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797977780362
+     },
      "mod": {
       "id": 10204,
       "domain": "cyberpunk2077",
@@ -3752,7 +3760,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797977789435
+     },
      "mod": {
       "id": 16697,
       "domain": "cyberpunk2077",
@@ -3830,7 +3842,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797977753417
+     },
      "mod": {
       "id": 5112,
       "domain": "cyberpunk2077",
@@ -3869,7 +3885,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797977758029
+     },
      "mod": {
       "id": 34456,
       "domain": "cyberpunk2077",
@@ -3899,7 +3919,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797977768333
+     },
      "mod": {
       "id": 16236,
       "domain": "cyberpunk2077",
@@ -3926,9 +3950,99 @@
       }
      ],
      "foundAt": 1797976809550
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 39753,
+      "domain": "cyberpunk2077",
+      "name": "Footstep Sounds Fix"
+     },
+     "ours": {
+      "id": 184259,
+      "name": "Footstep Sounds Fix (2.5)",
+      "version": "1.0.0",
+      "category": "OPTIONAL",
+      "uploaded": 1795709131,
+      "description": "Archive approach, no requirement.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 191349,
+       "name": "Footstep Sounds Fix - Plugin (2.51)",
+       "version": "1.0.1",
+       "category": "MAIN",
+       "uploaded": 1797251867,
+       "description": "Script and plugin approach, no conflict with other sound mods.",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797980400369
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 8251,
+      "domain": "cyberpunk2077",
+      "name": "Hacking Minigame UI Color fix 2.0"
+     },
+     "ours": {
+      "id": 43839,
+      "name": "Hacking Minigame UI Universal",
+      "version": "1",
+      "category": "OPTIONAL",
+      "uploaded": 1683291351,
+      "description": "Changes the hacking UI to any color that you already have.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 50449,
+       "name": "Hacking Minigame UI Red",
+       "version": "uwu",
+       "category": "MAIN",
+       "uploaded": 1696166494,
+       "description": "RED.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797980405816
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 13389,
+      "domain": "cyberpunk2077",
+      "name": "Harness Gun Holster Leather Latex Archive XL"
+     },
+     "ours": {
+      "id": 70417,
+      "name": "Harness Gun Holster Leather Latex Archive XL",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1709383904,
+      "description": "READ DESCRIPTION FOR MORE INFO!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 71761,
+       "name": "Harness Gun Holster Leather Latex Hyst Archive XL",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1710599647,
+       "description": "READ DESCRIPTION FOR MORE INFO!!!!!!!!!!!!!!!!!!!!!!!!!! + THIS IS FOR HYST EBB EBBP BODY REFIT BY LADYLEA",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797980407182
     }
    ],
-   "pushedAt": "2026-12-22T22:00:10.650Z"
+   "pushedAt": "2026-12-22T23:00:09.721Z"
   }
  ]
 }
