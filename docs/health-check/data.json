@@ -1,0 +1,561 @@
+{
+ "generatedAt": "2026-12-22T13:53:07.194Z",
+ "collections": [
+  {
+   "slug": "buqwx3",
+   "display": "Preem Edition",
+   "completedAt": null,
+   "checked": 1071,
+   "upToDate": 993,
+   "outdated": [
+    {
+     "id": 3850,
+     "domain": "cyberpunk2077",
+     "name": "ACU - Character Preset Manager",
+     "ours": "4.1.8",
+     "latest": "4.1.9"
+    },
+    {
+     "id": 2557,
+     "domain": "cyberpunk2077",
+     "name": "Always First Equip",
+     "ours": "2.2.2",
+     "latest": "2.2.3"
+    },
+    {
+     "id": 4198,
+     "domain": "cyberpunk2077",
+     "name": "ArchiveXL",
+     "ours": "1.28.13",
+     "latest": "1.29.3"
+    },
+    {
+     "id": 34896,
+     "domain": "cyberpunk2077",
+     "name": "Audible Traffic Radios",
+     "ours": "1.1.0",
+     "latest": "1.2.0"
+    },
+    {
+     "id": 33442,
+     "domain": "cyberpunk2077",
+     "name": "AudioXL",
+     "ours": "0.11.1",
+     "latest": "0.12.0"
+    },
+    {
+     "id": 27704,
+     "domain": "cyberpunk2077",
+     "name": "Axellysse - Crop Top",
+     "ours": "v1.2",
+     "latest": "v1.3"
+    },
+    {
+     "id": 28924,
+     "domain": "cyberpunk2077",
+     "name": "Axellysse Virtual Atelier 2",
+     "ours": "28",
+     "latest": "31"
+    },
+    {
+     "id": 26775,
+     "domain": "cyberpunk2077",
+     "name": "Barghest Cyber Arms for Masc and Fem V",
+     "ours": "1.2.1",
+     "latest": "1.2.2"
+    },
+    {
+     "id": 32733,
+     "domain": "cyberpunk2077",
+     "name": "Blue Moon Romanced (Quest)",
+     "ours": "4.1",
+     "latest": "4.2"
+    },
+    {
+     "id": 20373,
+     "domain": "cyberpunk2077",
+     "name": "Bolt Shots Penetrate Cover",
+     "ours": "1.0.5",
+     "latest": "1.1.0"
+    },
+    {
+     "id": 38400,
+     "domain": "cyberpunk2077",
+     "name": "City Turrets Unlocked",
+     "ours": "1.0.0",
+     "latest": "1.0.1"
+    },
+    {
+     "id": 7780,
+     "domain": "cyberpunk2077",
+     "name": "Codeware",
+     "ours": "1.21.6",
+     "latest": "1.22.4"
+    },
+    {
+     "id": 34735,
+     "domain": "cyberpunk2077",
+     "name": "Crowd Seat Overlap - Duplication Fix",
+     "ours": "1.1.3",
+     "latest": "1.2.0"
+    },
+    {
+     "id": 34908,
+     "domain": "cyberpunk2077",
+     "name": "Crowd Variety Restored",
+     "ours": "1.0.5",
+     "latest": "1.0.7"
+    },
+    {
+     "id": 36527,
+     "domain": "cyberpunk2077",
+     "name": "Crowd Voice Unlocked",
+     "ours": "1.2.1",
+     "latest": "1.3.0"
+    },
+    {
+     "id": 10615,
+     "domain": "cyberpunk2077",
+     "name": "Dance Off",
+     "ours": "1.1.0",
+     "latest": "1.2.0"
+    },
+    {
+     "id": 19413,
+     "domain": "cyberpunk2077",
+     "name": "Decorative Gorilla Hand and Arms for Masc and Fem V (Equippable with ArchiveXL)",
+     "ours": "1.3.1",
+     "latest": "1.3.2"
+    },
+    {
+     "id": 20334,
+     "domain": "cyberpunk2077",
+     "name": "Decorative Launcher Hands and Arms for Masc and Fem V (Equippable with ArchiveXL)",
+     "ours": "1.1.1",
+     "latest": "1.1.2"
+    },
+    {
+     "id": 19776,
+     "domain": "cyberpunk2077",
+     "name": "Decorative Mantis Hands and Arms for Masc and Fem V (Equippable with ArchiveXL)",
+     "ours": "1.1.1",
+     "latest": "1.1.2"
+    },
+    {
+     "id": 20071,
+     "domain": "cyberpunk2077",
+     "name": "Decorative Monowire Hand and Arms for Masc and Fem V (Equippable with ArchiveXL)",
+     "ours": "1.2.0",
+     "latest": "1.2.1"
+    },
+    {
+     "id": 34882,
+     "domain": "cyberpunk2077",
+     "name": "Dedra Core",
+     "ours": "1.12",
+     "latest": "1.13"
+    },
+    {
+     "id": 28390,
+     "domain": "cyberpunk2077",
+     "name": "DigitalVixen Core",
+     "ours": "5.0.3",
+     "latest": "5.1.1"
+    },
+    {
+     "id": 35783,
+     "domain": "cyberpunk2077",
+     "name": "Districts Crowd and Traffic Density Multiplier",
+     "ours": "1.2",
+     "latest": "1.30"
+    },
+    {
+     "id": 36738,
+     "domain": "cyberpunk2077",
+     "name": "Dual Wielding Fix",
+     "ours": "1.0.1",
+     "latest": "1.0.2"
+    },
+    {
+     "id": 31926,
+     "domain": "cyberpunk2077",
+     "name": "Equippable Vanilla Nails for Masc and Fem V",
+     "ours": "1.0.1",
+     "latest": "1.0.2"
+    },
+    {
+     "id": 32335,
+     "domain": "cyberpunk2077",
+     "name": "Examine Anything",
+     "ours": "0.5.0",
+     "latest": "0.5.1"
+    },
+    {
+     "id": 39532,
+     "domain": "cyberpunk2077",
+     "name": "Freight Trains Unlocked",
+     "ours": "1.0.0",
+     "latest": "1.0.1"
+    },
+    {
+     "id": 40659,
+     "domain": "cyberpunk2077",
+     "name": "GPS improvements - Faster not shorter navigation",
+     "ours": "1.0.1",
+     "latest": "1.1.0"
+    },
+    {
+     "id": 34688,
+     "domain": "cyberpunk2077",
+     "name": "Himiko Buns Hair and Bangs - CCXL - ArchiveXL",
+     "ours": "1",
+     "latest": "2"
+    },
+    {
+     "id": 29152,
+     "domain": "cyberpunk2077",
+     "name": "Immersion Patch - Cyberpunk Story Quest Fixes",
+     "ours": "1.23.0",
+     "latest": "1.23.1"
+    },
+    {
+     "id": 36809,
+     "domain": "cyberpunk2077",
+     "name": "Immersive Audio Distance",
+     "ours": "1.2.1",
+     "latest": "1.2.2"
+    },
+    {
+     "id": 31624,
+     "domain": "cyberpunk2077",
+     "name": "Immersive Explosions",
+     "ours": "1.1.5",
+     "latest": "1.1.6"
+    },
+    {
+     "id": 10255,
+     "domain": "cyberpunk2077",
+     "name": "Immersive Rippers - Dogtown",
+     "ours": "1.3.1",
+     "latest": "1.3.2"
+    },
+    {
+     "id": 32203,
+     "domain": "cyberpunk2077",
+     "name": "Immersive Third Person - Best Of Both Worlds",
+     "ours": "2.0.1",
+     "latest": "2.0.2"
+    },
+    {
+     "id": 17897,
+     "domain": "cyberpunk2077",
+     "name": "Inorganic skin for arms and legs for Masc and Fem v (compatible with my cyberware mods)",
+     "ours": "1.4.1",
+     "latest": "1.4.2"
+    },
+    {
+     "id": 4575,
+     "domain": "cyberpunk2077",
+     "name": "Input Loader",
+     "ours": "0.2.6",
+     "latest": "0.2.7"
+    },
+    {
+     "id": 14948,
+     "domain": "cyberpunk2077",
+     "name": "KiasuBurger Cyberware Core",
+     "ours": "2.2.2",
+     "latest": "2.3.1"
+    },
+    {
+     "id": 16386,
+     "domain": "cyberpunk2077",
+     "name": "Loot Icons Extension",
+     "ours": "1.66",
+     "latest": "1.68"
+    },
+    {
+     "id": 14730,
+     "domain": "cyberpunk2077",
+     "name": "Looting QoL",
+     "ours": "2.2",
+     "latest": "2.4"
+    },
+    {
+     "id": 16310,
+     "domain": "cyberpunk2077",
+     "name": "LUT Switcher 3 (Realtime - Scanner - Weather - Menu)",
+     "ours": "3.5.0",
+     "latest": "3.6.0"
+    },
+    {
+     "id": 32175,
+     "domain": "cyberpunk2077",
+     "name": "Map Waypoint Bug Fixes",
+     "ours": "1.1.1",
+     "latest": "1.2.1"
+    },
+    {
+     "id": 12939,
+     "domain": "cyberpunk2077",
+     "name": "Mayo Virtual Atelier",
+     "ours": "1.3.1",
+     "latest": "1.3.3"
+    },
+    {
+     "id": 17477,
+     "domain": "cyberpunk2077",
+     "name": "Minimap Widgets",
+     "ours": "3.3.0.0",
+     "latest": "3.3.0.1"
+    },
+    {
+     "id": 37384,
+     "domain": "cyberpunk2077",
+     "name": "Miscellaneous cyberware stat fixes",
+     "ours": "2.0.1",
+     "latest": "2.0.2"
+    },
+    {
+     "id": 4885,
+     "domain": "cyberpunk2077",
+     "name": "Mod Settings",
+     "ours": "0.2.38",
+     "latest": "0.2.39"
+    },
+    {
+     "id": 39059,
+     "domain": "cyberpunk2077",
+     "name": "Model 002 Cyber Arms for Masc and Fem V",
+     "ours": "1.0.1",
+     "latest": "1.0.2"
+    },
+    {
+     "id": 23084,
+     "domain": "cyberpunk2077",
+     "name": "Model 003 Cyber Arms for Masc and Fem V",
+     "ours": "1.2.2",
+     "latest": "1.2.3"
+    },
+    {
+     "id": 30935,
+     "domain": "cyberpunk2077",
+     "name": "Moonrise - Natural Lunar Phases",
+     "ours": "1.0.5",
+     "latest": "1.0.6"
+    },
+    {
+     "id": 31402,
+     "domain": "cyberpunk2077",
+     "name": "Much Better AI",
+     "ours": "3.3.1",
+     "latest": "3.31.2"
+    },
+    {
+     "id": 38736,
+     "domain": "cyberpunk2077",
+     "name": "MUSE - Expression Studio",
+     "ours": "2",
+     "latest": "2.2.0"
+    },
+    {
+     "id": 25552,
+     "domain": "cyberpunk2077",
+     "name": "Night City Traffic Overhaul",
+     "ours": "3.06",
+     "latest": "3.10"
+    },
+    {
+     "id": 4626,
+     "domain": "cyberpunk2077",
+     "name": "Panam Romanced Enhanced",
+     "ours": "2.6.3",
+     "latest": "2.6.4"
+    },
+    {
+     "id": 18839,
+     "domain": "cyberpunk2077",
+     "name": "PhotoMode-EX",
+     "ours": "1.5.0",
+     "latest": "1.5.2"
+    },
+    {
+     "id": 33680,
+     "domain": "cyberpunk2077",
+     "name": "Preem Edition Config",
+     "ours": "1.25",
+     "latest": "1.26"
+    },
+    {
+     "id": 3858,
+     "domain": "cyberpunk2077",
+     "name": "Ragdoll Physics Overhaul",
+     "ours": "3.1",
+     "latest": "3.1.1"
+    },
+    {
+     "id": 2380,
+     "domain": "cyberpunk2077",
+     "name": "RED4ext",
+     "ours": "1.31.1",
+     "latest": "1.32.3"
+    },
+    {
+     "id": 13378,
+     "domain": "cyberpunk2077",
+     "name": "RedFileSystem",
+     "ours": "0.16.1",
+     "latest": "0.17.0"
+    },
+    {
+     "id": 32312,
+     "domain": "cyberpunk2077",
+     "name": "RedFunctions",
+     "ours": "0.20.0",
+     "latest": "0.25.1"
+    },
+    {
+     "id": 34967,
+     "domain": "cyberpunk2077",
+     "name": "REDGraph",
+     "ours": "0.7.3",
+     "latest": "0.7.5"
+    },
+    {
+     "id": 30726,
+     "domain": "cyberpunk2077",
+     "name": "Redscript Configuration Framework",
+     "ours": "3.2.4",
+     "latest": "3.4.3"
+    },
+    {
+     "id": 37064,
+     "domain": "cyberpunk2077",
+     "name": "Replace the creepy food body AD from All Foods",
+     "ours": "2",
+     "latest": "3"
+    },
+    {
+     "id": 36560,
+     "domain": "cyberpunk2077",
+     "name": "ReWIRE (Raw Mouse Inputs - Snappier UI - Custom Cursors)",
+     "ours": "1.3.1",
+     "latest": "1.6.0"
+    },
+    {
+     "id": 22228,
+     "domain": "cyberpunk2077",
+     "name": "Say Something Damn It",
+     "ours": "1.18.1",
+     "latest": "1.18.2"
+    },
+    {
+     "id": 31128,
+     "domain": "cyberpunk2077",
+     "name": "Scannable Stash",
+     "ours": "1.2.2",
+     "latest": "1.3.0"
+    },
+    {
+     "id": 40555,
+     "domain": "cyberpunk2077",
+     "name": "Snowfall",
+     "ours": "1.0.0",
+     "latest": "1.3.0"
+    },
+    {
+     "id": 40222,
+     "domain": "cyberpunk2077",
+     "name": "Stats Screen Unlocked",
+     "ours": "1.0.0",
+     "latest": "1.0.1"
+    },
+    {
+     "id": 28873,
+     "domain": "cyberpunk2077",
+     "name": "True Flashlight - Immersive Tactical Lighting Gadget",
+     "ours": "1.8.2",
+     "latest": "1.8.3"
+    },
+    {
+     "id": 4197,
+     "domain": "cyberpunk2077",
+     "name": "TweakXL",
+     "ours": "1.12.2",
+     "latest": "1.13.1"
+    },
+    {
+     "id": 6328,
+     "domain": "cyberpunk2077",
+     "name": "Untrack Quest Ultimate - No Main Quest re-tracking - No leftovers",
+     "ours": "3.6.0",
+     "latest": "3.6.2"
+    },
+    {
+     "id": 33527,
+     "domain": "cyberpunk2077",
+     "name": "V Focus - Zoom Pan Tilt Rotate V in Inventory Wardrobe CC VA",
+     "ours": "2.0.6",
+     "latest": "2.0.8"
+    },
+    {
+     "id": 15123,
+     "domain": "cyberpunk2077",
+     "name": "Valentino Cyber Arms for Masc and Fem V with support for UV and VTK body mods",
+     "ours": "3.0.0",
+     "latest": "3.0.1"
+    },
+    {
+     "id": 13831,
+     "domain": "cyberpunk2077",
+     "name": "Valentino Cyber Knees Legs for Masc and Fem V with support for UV and VTK body mods",
+     "ours": "3.0.0",
+     "latest": "3.0.1"
+    },
+    {
+     "id": 30021,
+     "domain": "cyberpunk2077",
+     "name": "Veegee Shop 4",
+     "ours": "1.1.7",
+     "latest": "1.1.8"
+    },
+    {
+     "id": 4454,
+     "domain": "cyberpunk2077",
+     "name": "Virtual Car Dealer",
+     "ours": "3.0.2",
+     "latest": "3.1.0"
+    },
+    {
+     "id": 34195,
+     "domain": "cyberpunk2077",
+     "name": "Weapon Core Mod (WWCM)",
+     "ours": "1.1.6",
+     "latest": "1.1.9"
+    },
+    {
+     "id": 26589,
+     "domain": "cyberpunk2077",
+     "name": "Window Utils (GUI Library - Animation - Grid Alignment)",
+     "ours": "1.2.2",
+     "latest": "1.3.0"
+    },
+    {
+     "id": 16356,
+     "domain": "cyberpunk2077",
+     "name": "Zenitex Core Dependency (5.0)",
+     "ours": "5.1.8",
+     "latest": "6.0.1"
+    },
+    {
+     "id": 10090,
+     "domain": "cyberpunk2077",
+     "name": "Zenitex Virtual Atelier",
+     "ours": "4.13",
+     "latest": "4.14"
+    }
+   ],
+   "unavailable": []
+  }
+ ]
+}
