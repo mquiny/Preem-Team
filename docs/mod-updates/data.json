@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T01:00:09.713Z",
+ "generatedAt": "2026-12-22T02:00:10.516Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 113,
+    "checked": 153,
     "total": 1142,
     "startedAt": 1797894000198
    },
@@ -84,7 +84,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797904375948
+     },
      "mod": {
       "id": 20419,
       "domain": "cyberpunk2077",
@@ -250,7 +254,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797904372174
+     },
      "mod": {
       "id": 34353,
       "domain": "cyberpunk2077",
@@ -314,7 +322,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797902769006
+     },
      "mod": {
       "id": 4499,
       "domain": "cyberpunk2077",
@@ -407,7 +419,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797903173527
+     },
      "mod": {
       "id": 19448,
       "domain": "cyberpunk2077",
@@ -446,7 +462,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797903178093
+     },
      "mod": {
       "id": 8275,
       "domain": "cyberpunk2077",
@@ -485,7 +505,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797903182611
+     },
      "mod": {
       "id": 19125,
       "domain": "cyberpunk2077",
@@ -512,9 +536,183 @@
       }
      ],
      "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 40376,
+      "domain": "cyberpunk2077",
+      "name": "CCXL - Body Scars - Fem"
+     },
+     "ours": {
+      "id": 187559,
+      "name": "RGF - CCXL Body Scars - Fem - VTK EVB",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1796348727,
+      "description": "Download this if you use the VTK EVB (Enhanced Vanilla Body) body.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 187560,
+       "name": "RGF - CCXL Body Scars - Fem - VTK Eve",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1796348751,
+       "description": "Download this if you use the VTK Eve body.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 187561,
+       "name": "RGF - CCXL Body Scars - Fem - VTK RB",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1796348784,
+       "description": "Download this if you use the VTK RB (Realistic Butt) body.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 187562,
+       "name": "RGF - CCXL Body Scars - Fem - VTK VHD",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1796348821,
+       "description": "Download this if you use the VTK VHD (Vanilla HD) body.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 187563,
+       "name": "RGF - CCXL Body Scars - Fem - VTK VSS",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1796348868,
+       "description": "Download this if you use the VTK VSS (VTK Small Slim) body.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 187564,
+       "name": "RGF - CCXL Body Scars - Fem - VTK VVS",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1796348920,
+       "description": "Download this if you use the VTK VVS (VTK Vanilla Slim) body.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 7381,
+      "domain": "cyberpunk2077",
+      "name": "VV0LFDEN - Motorcycle Jacket - Fem Masc"
+     },
+     "ours": {
+      "id": 89664,
+      "name": "ROLLED SLEEVES Motorcycle Jacket",
+      "version": "2.0",
+      "category": "MAIN",
+      "uploaded": 1729210485,
+      "description": "With Garment Support! 10 colors, for Masc and FemV. Dynamic refits: EBB (&amp; RB), EBBP (&amp; RB), RB, Angel, Lush, Adonis and Gymfiend.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 89665,
+       "name": "FULL SLEEVES Motorcycle Jacket",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1729210543,
+       "description": "With Garment Support! 10 colors, for Masc and FemV. Dynamic refits: EBB (&amp; RB), EBBP (&amp; RB), RB, Angel, Lush, Adonis and Gymfiend.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 35156,
+      "domain": "cyberpunk2077",
+      "name": "RT(Ray Tracing) PT(Path Tracing) Contact Shadow FIX"
+     },
+     "ours": {
+      "id": 168838,
+      "name": "RT Contact Shadow Fix For 2.5",
+      "version": "1.1",
+      "category": "OPTIONAL",
+      "uploaded": 1793027596,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 193902,
+       "name": "RT Contact Shadow Fix For 2.51",
+       "version": "1.2",
+       "category": "MAIN",
+       "uploaded": 1797843212,
+       "description": "",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 29095,
+      "domain": "cyberpunk2077",
+      "name": "Ride or Die - Besties Pose Pack"
+     },
+     "ours": {
+      "id": 142960,
+      "name": "Ride Or Die Photomode FF",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1776851397,
+      "description": "[img]https://i.ibb.co/0y72b3jQ/PM-FF.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 142961,
+       "name": "Ride Or Die Photomode FM",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1776851438,
+       "description": "[img]https://i.ibb.co/39fdqNXM/PM-FM.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142962,
+       "name": "Ride Or Die Photomode MM",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1776851467,
+       "description": "[img]https://i.ibb.co/KpfTLB9f/PM-MM.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142963,
+       "name": "Ride Or Die Photomode MBF",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1776851535,
+       "description": "[img]https://i.ibb.co/bVMkm2S/PM-MBF.png[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
     }
    ],
-   "pushedAt": "2026-12-22T01:00:09.713Z"
+   "pushedAt": "2026-12-22T02:00:10.516Z"
   }
  ]
 }
