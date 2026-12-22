@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:00:10.993Z",
+ "generatedAt": "2026-12-22T20:00:15.075Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 266,
+    "checked": 304,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -3361,9 +3361,294 @@
       }
      ],
      "foundAt": 1797962406077
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 36527,
+      "domain": "cyberpunk2077",
+      "name": "Crowd Voice Unlocked"
+     },
+     "ours": {
+      "id": 180268,
+      "name": "Crowd Voice Unlocked - No Lip Sync",
+      "version": "1.2.1",
+      "category": "OLD_VERSION",
+      "uploaded": 1794972627,
+      "description": "No lip sync version.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 190384,
+       "name": "Crowd Voice Unlocked",
+       "version": "1.3.0",
+       "category": "MAIN",
+       "uploaded": 1797012131,
+       "description": "With ArchiveXL 1.28.8+: Performance friendly like the no lip sync version. Without ArchiveXL/with earlier ArchiveXL version: ~350MB RAM cost.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797969600720
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 31008,
+      "domain": "cyberpunk2077",
+      "name": "Cry X Maddy Mugshot poses"
+     },
+     "ours": {
+      "id": 150463,
+      "name": "Cry X Maddy Mugshot Fem",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1782832957,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 150470,
+       "name": "Cry X Maddy Mugshot Masc AMM",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1782834976,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 150474,
+       "name": "Cry X Maddy Mugshot Fem AMM",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1782835847,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797969601038
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 13846,
+      "domain": "cyberpunk2077",
+      "name": "Cyberarms Collection 3.0 - Archive-XL"
+     },
+     "ours": {
+      "id": 116841,
+      "name": "Cyberarms_Collection_3.0",
+      "version": "1.3",
+      "category": "MAIN",
+      "uploaded": 1754655259,
+      "description": "Recommended: - Virtual Atelier https://www.nexusmods.com/cyberpunk2077/mods/2987 Warning: Remove the previous versions from the game files",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 116842,
+       "name": "Cyberarms_Collection_3.0_UV",
+       "version": "1.3",
+       "category": "MAIN",
+       "uploaded": 1754655312,
+       "description": "UV Framework Version Recommended: - Virtual Atelier https://www.nexusmods.com/cyberpunk2077/mods/2987 Warning: Remove the previous versions from the game files",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797969602227
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 18874,
+      "domain": "cyberpunk2077",
+      "name": "Wearable Cybereyes (M-F) (AXL)"
+     },
+     "ours": {
+      "id": 97610,
+      "name": "Cybereyes - Kiroshi 10022",
+      "version": "1.0.1",
+      "category": "MAIN",
+      "uploaded": 1736624872,
+      "description": "[center][img]https://i.imgur.com/ydRF3eH.png[/img][/center]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 99813,
+       "name": "Cybereyes - Phantom",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1738190044,
+       "description": "[center][img]https://i.imgur.com/Hbs1D0E.png[/img][/center]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 106046,
+       "name": "Cybereyes - Kiroshi 10022 - BS version",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1744121900,
+       "description": "▶ Black Sclera version (can be used alongside the regular version)",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 97604,
+       "name": "Cybereyes - DualMoons",
+       "version": "1.0.2",
+       "category": "MAIN",
+       "uploaded": 1736621191,
+       "description": "[center][img]https://i.imgur.com/9UPKFlA.png[/img][/center]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797969602522
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 39119,
+      "domain": "cyberpunk2077",
+      "name": "Cyberware Bonus Stats Fix"
+     },
+     "ours": {
+      "id": 186505,
+      "name": "Cyberware Damage Bonus Fix (2.5)",
+      "version": "1.0.4",
+      "category": "OLD_VERSION",
+      "uploaded": 1796133258,
+      "description": "Most of the bugs fixed here is 2.5 only bugs.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 193965,
+       "name": "Cyberware Bonus Stats Fix (2.51)",
+       "version": "1.0.6",
+       "category": "MAIN",
+       "uploaded": 1797861741,
+       "description": "",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797969604414
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 21822,
+      "domain": "cyberpunk2077",
+      "name": "Dangerous Couples Pose Pack"
+     },
+     "ours": {
+      "id": 152481,
+      "name": "Dangerous (FF)",
+      "version": "2.0",
+      "category": "MAIN",
+      "uploaded": 1784308536,
+      "description": "Redux version of Dangerous for FF (AMM and PM; no props).",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 152483,
+       "name": "Dangerous (MBM)",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1784308604,
+       "description": "Redux version of Dangerous for MBM (AMM and PM; no props).",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 154196,
+       "name": "Dangerous (MBF)",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1785500714,
+       "description": "Redux version of Dangerous for MBF (AMM and PM; no props).",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 182900,
+       "name": "Dangerous (AIO)",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1795439583,
+       "description": "Redux version of Dangerous for all pairings (AMM and PM; no props)",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797969611373
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 23861,
+      "domain": "cyberpunk2077",
+      "name": "Exploded Vehicles Smoke Overhaul VFX"
+     },
+     "ours": {
+      "id": 173789,
+      "name": "Dark Smoke Full v2.02 (Cazanu's revision)",
+      "version": "2.02",
+      "category": "MAIN",
+      "uploaded": 1793837095,
+      "description": "Updated archive file name. Remove the existing \"VFX_ExplodedVehiclesOverhaul.archive\"",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 173790,
+       "name": "Black Smoke Full v2.02 (Cazanu's revision)",
+       "version": "2.02",
+       "category": "MAIN",
+       "uploaded": 1793837142,
+       "description": "Updated archive file name. Remove the existing \"VFX_ExplodedVehiclesOverhaul.archive\"",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797969612513
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 16586,
+      "domain": "cyberpunk2077",
+      "name": "Dave X Veegee Casual Style Outfit Pt9"
+     },
+     "ours": {
+      "id": 87013,
+      "name": "Dave X Veegee Casual Style Outfit Pt9 - VanillaArm",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1726277196,
+      "description": "Vanilla Arms with - Enhanced big breast only - EBB - EBB PUSH - EBBP - EBB PUSH and BIG BOOTY - EBBP RB - EBB - Enhanced Big Breast and RB - Big booty - EBBRB - Big booty Only - RB - Vaniilla",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 87014,
+       "name": "Dave X Veegee Casual Style Outfit Pt9 - SoloArms",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1726277379,
+       "description": "Solo Arms with - Enhanced big breast only - EBB - EBB PUSH - EBBP - EBB PUSH and BIG BOOTY - EBBP RB - EBB - Enhanced Big Breast and RB - Big booty - EBBRB - Big booty Only - RB - Vaniilla",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797969612726
     }
    ],
-   "pushedAt": "2026-12-22T19:00:10.993Z"
+   "pushedAt": "2026-12-22T20:00:15.075Z"
   }
  ]
 }
