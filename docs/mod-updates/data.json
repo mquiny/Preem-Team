@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:00:08.130Z",
+ "generatedAt": "2026-12-22T08:00:09.386Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 347,
+    "checked": 387,
     "total": 1142,
     "startedAt": 1797894000198
    },
@@ -1496,9 +1496,39 @@
       }
      ],
      "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 12121,
+      "domain": "cyberpunk2077",
+      "name": "Footsteps FX"
+     },
+     "ours": {
+      "id": 64553,
+      "name": "Atelier Store",
+      "version": "0.1",
+      "category": "OPTIONAL",
+      "uploaded": 1705119044,
+      "description": "Requires Virtual Atelier",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 64630,
+       "name": "FootstepsFX",
+       "version": "0.4",
+       "category": "MAIN",
+       "uploaded": 1705190392,
+       "description": "Now (hopefully) more compatible. Supports Sneakers, Boots, Heels, and Stilettos Support for Evelyn's heels (requires optional file) Now with better icons",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
     }
    ],
-   "pushedAt": "2026-12-22T07:00:08.130Z"
+   "pushedAt": "2026-12-22T08:00:09.386Z"
   }
  ]
 }
