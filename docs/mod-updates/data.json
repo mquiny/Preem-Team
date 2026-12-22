@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:22:50.638Z",
+ "generatedAt": "2026-12-22T14:00:09.912Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 35,
+    "checked": 70,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -2303,9 +2303,174 @@
       }
      ],
      "foundAt": 1797944407498
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 11093,
+      "domain": "cyberpunk2077",
+      "name": "Cyberdeck Collection - Archive XL"
+     },
+     "ours": {
+      "id": 58574,
+      "name": "Adshield Cyberdeck Collection - Vanilla",
+      "version": "1.1",
+      "category": "MAIN",
+      "uploaded": 1700608695,
+      "description": "This adds all three cyberdecks as an item for Fem V and Masc V, using Archive XL. And fixes the deck Songbird and Alt wear. Fit for Vanilla body, [compatible with Hyst EBB and EBBP] Update 1.1: FPP fix",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 109312,
+       "name": "Adshield Cyberdeck Colletion - Angel",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1747615455,
+       "description": "This adds all three cyberdecks as an item for Fem V and Masc V, using Archive XL. And fixes the deck Songbird and Alt wear. Fit for Angel body, Thanks to SneakyBlackCat [compatible with Hyst Angle] Update 1.1: FPP fix",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797948005946
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 8406,
+      "domain": "cyberpunk2077",
+      "name": "Tactical Crop Top - Archive XL"
+     },
+     "ours": {
+      "id": 45112,
+      "name": "Adshield Tactical Crop Top - Vanilla",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1685817096,
+      "description": "For Vanilla body users",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 45114,
+       "name": "Adshield Tactical Crop Top - LUSH",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1685817223,
+       "description": "Requires -KS- Lion's LUSH body",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 45115,
+       "name": "Adshield Tactical Crop Top - Valentine",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1685817286,
+       "description": "Requires Royalgore's Project Valentine",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 45116,
+       "name": "Adshield Tactical Crop Top - Vanilla Big",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1685817381,
+       "description": "Requires Vanilla Big",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 45117,
+       "name": "Adshield Tactical Crop Top - Vanilla Small",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1685817469,
+       "description": "Requires Small breast",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 50744,
+       "name": "Adshield Tactical Crop Top - BOOBA PUSH UP",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1696307064,
+       "description": "Requires Hyst Enhanced Big Breasts Push up [EBBP]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 79892,
+       "name": "Adshield Tactical Crop Top - Angel",
+       "version": "1.01",
+       "category": "MAIN",
+       "uploaded": 1718072348,
+       "description": "Requires Hyst Angel Body",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797948006098
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 27769,
+      "domain": "cyberpunk2077",
+      "name": "Night City Allies - CHARACTERS - ADDON"
+     },
+     "ours": {
+      "id": 143927,
+      "name": "Aerial Drones",
+      "version": "1.2",
+      "category": "OPTIONAL",
+      "uploaded": 1777625036,
+      "description": "This file adds 2 Aerial Drones ! [img]https://i.postimg.cc/DZYfhzF5/Aerial_drone_2.png[/img] [img]https://i.postimg.cc/bJFYPv8R/Aerial_drone_1.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 146645,
+       "name": "NCA - Characters - ADDON",
+       "version": "3.5",
+       "category": "MAIN",
+       "uploaded": 1779790626,
+       "description": "AIO with all the MERCS i ported ! 3.5 8ug8ear Added + 12 more Characters. [img]https://i.postimg.cc/WbZBWtYM/3-5.jpg[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797948006491
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 19191,
+      "domain": "cyberpunk2077",
+      "name": "Beanie's CCXL Salon - 21 Fem V Hairstyles"
+     },
+     "ours": {
+      "id": 100307,
+      "name": "All in One",
+      "version": "1.3",
+      "category": "MAIN",
+      "uploaded": 1738518052,
+      "description": "[img]https://i.imgur.com/Wdl5e1b.png[/img] [Excludes songbird messy] 1.2: Fixes for Big Bun and Long Mullet. 1.3: Fix for Long Mullet hp",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 101086,
+       "name": "Songbird Messy",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1739174376,
+       "description": "[img]https://i.imgur.com/dXmA84z.png[/img] Note - has large sections missing to accommodate bird's head cyberware. You are welcome to use the files to add a cap, if desired. Or you can load a cap separately: https://www.nexusmods.com/cyberpunk2077/mods/",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797948008762
     }
    ],
-   "pushedAt": "2026-12-22T13:22:50.638Z"
+   "pushedAt": "2026-12-22T14:00:09.912Z"
   }
  ]
 }
