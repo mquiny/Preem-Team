@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T06:00:09.400Z",
+ "generatedAt": "2026-12-22T07:00:08.130Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 307,
+    "checked": 347,
     "total": 1142,
     "startedAt": 1797894000198
    },
@@ -1319,9 +1319,186 @@
       }
      ],
      "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 17788,
+      "domain": "cyberpunk2077",
+      "name": "V's sexy piercing - Part 3 - (Archive XL)"
+     },
+     "ours": {
+      "id": 92032,
+      "name": "V's sexy piercings - Part 3 - (VANILLA)",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1731518306,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 113613,
+       "name": "V's sexy piercings - Part 3 - (SOLO ULTIMATE)",
+       "version": "1.01",
+       "category": "MAIN",
+       "uploaded": 1752428584,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 7054,
+      "domain": "cyberpunk2077",
+      "name": "VTK Vanilla HD Body for FemV - High Resolution Mesh and Textures - Plus Resources"
+     },
+     "ours": {
+      "id": 91914,
+      "name": "VTK Vanilla HD - Head",
+      "version": "3.1",
+      "category": "MAIN",
+      "uploaded": 1731434380,
+      "description": "New HD head mesh and morphtarget. Required for full material support!",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 91918,
+       "name": "VTK Vanilla HD - Body",
+       "version": "3.4",
+       "category": "MAIN",
+       "uploaded": 1731437744,
+       "description": "The body mod including arms and cyberarms.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 33420,
+      "domain": "cyberpunk2077",
+      "name": "Catalonia Hair - CCXL"
+     },
+     "ours": {
+      "id": 160308,
+      "name": "Veegee Catalonia Hair",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1789145071,
+      "description": "Use only ONE at a time - BOTH V Long hair in the back, shaved sides. [img]https://i.imgur.com/Fm6keLQ.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 160309,
+       "name": "Veegee Catalonia Hair   VER2",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1789145116,
+       "description": "Use only ONE at a time - BOTH V Shaved back, shaved sides. [img]https://i.imgur.com/yyupH9b.png[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 8668,
+      "domain": "cyberpunk2077",
+      "name": "Veegee rings - Archive XL"
+     },
+     "ours": {
+      "id": 46276,
+      "name": "Veegee Rings - FEM Only",
+      "version": "1.1",
+      "category": "MAIN",
+      "uploaded": 1688292138,
+      "description": "Fix disappearing hair.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 46538,
+       "name": "Veegee Rings - MALE Only",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1688808742,
+       "description": "MALE Only",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 4658,
+      "domain": "cyberpunk2077",
+      "name": "Vehicle Summon Tweaks"
+     },
+     "ours": {
+      "id": 25673,
+      "name": "Vehicle Summon Tweaks - Repair Cost",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1655396716,
+      "description": "Requires red4ext and TweakXL",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 25674,
+       "name": "Vehicle Summon Tweaks - Shorter Summon Distance",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1655396728,
+       "description": "Requires red4ext and TweakXL",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 114029,
+       "name": "Vehicle Summon Tweaks - Paid Summon",
+       "version": "2.3.0",
+       "category": "MAIN",
+       "uploaded": 1752834679,
+       "description": "Requires redscript",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 117082,
+       "name": "Vehicle Summon Tweaks - Sorting",
+       "version": "2.3.1",
+       "category": "MAIN",
+       "uploaded": 1754838472,
+       "description": "Requires redscript",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 146168,
+       "name": "Vehicle Summon Tweaks - Dismiss",
+       "version": "2.3.4",
+       "category": "MAIN",
+       "uploaded": 1779350650,
+       "description": "Requires redscript, Cyber Engine Tweaks, red4ext, Input Loader, ArchiveXL, Mod Settings",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
     }
    ],
-   "pushedAt": "2026-12-22T06:00:09.400Z"
+   "pushedAt": "2026-12-22T07:00:08.130Z"
   }
  ]
 }
