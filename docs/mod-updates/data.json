@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:00:11.521Z",
+ "generatedAt": "2026-12-22T22:00:10.650Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 343,
+    "checked": 383,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -609,11 +609,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797940305980
-     },
+     "status": "auto",
      "mod": {
       "id": 7381,
       "domain": "cyberpunk2077",
@@ -928,11 +924,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797939754125
-     },
+     "status": "auto",
      "mod": {
       "id": 29404,
       "domain": "cyberpunk2077",
@@ -3520,7 +3512,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797976461588
+     },
      "mod": {
       "id": 39119,
       "domain": "cyberpunk2077",
@@ -3658,7 +3654,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797976474546
+     },
      "mod": {
       "id": 37530,
       "domain": "cyberpunk2077",
@@ -3688,7 +3688,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797976467712
+     },
      "mod": {
       "id": 36738,
       "domain": "cyberpunk2077",
@@ -3793,9 +3797,138 @@
       }
      ],
      "foundAt": 1797973210161
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 38736,
+      "domain": "cyberpunk2077",
+      "name": "MUSE - Expression Studio"
+     },
+     "ours": {
+      "id": 184012,
+      "name": "Exceltrate Preem Edition",
+      "version": "2",
+      "category": "OLD_VERSION",
+      "uploaded": 1795648299,
+      "description": "Bare bones no UI.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 192740,
+       "name": "Muse",
+       "version": "2.2.0",
+       "category": "MAIN",
+       "uploaded": 1797593526,
+       "description": "The whole thing. 153 fem and 114 masc Photo Mode faces for V and anyone in the shot, scene saving, your NPVs and their outfits, and the Muse tongue built in. Works on game versions 2.51, 2.5 and 2.31. Name, export and share your saved faces.",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797976806311
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 5112,
+      "domain": "cyberpunk2077",
+      "name": "Faster Iguana Hatch"
+     },
+     "ours": {
+      "id": 54866,
+      "name": "Faster Iguana Hatch - 10 days",
+      "version": "2.0.2",
+      "category": "MAIN",
+      "uploaded": 1698323933,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 54867,
+       "name": "Faster Iguana Hatch - 30 days",
+       "version": "2.0.2",
+       "category": "MAIN",
+       "uploaded": 1698323945,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 54868,
+       "name": "Faster Iguana Hatch - 45 days",
+       "version": "2.0.2",
+       "category": "MAIN",
+       "uploaded": 1698323959,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797976808512
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 34456,
+      "domain": "cyberpunk2077",
+      "name": "Finisher Grace Fix"
+     },
+     "ours": {
+      "id": 163117,
+      "name": "Finisher Grace Fix - Fixed Version",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1790654961,
+      "description": "Use one version, not both.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 163118,
+       "name": "Finisher Grace Fix - Removed Version",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1790654986,
+       "description": "Use one version, not both.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797976808964
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 16236,
+      "domain": "cyberpunk2077",
+      "name": "Flashback Fixer"
+     },
+     "ours": {
+      "id": 183154,
+      "name": "Flashback Fixer (REDScript)",
+      "version": "1.5",
+      "category": "MAIN",
+      "uploaded": 1795489378,
+      "description": "Migrated to RCF / Redscript; RC1",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 186763,
+       "name": "Flashback Fixer (CET)",
+       "version": "1.5",
+       "category": "MAIN",
+       "uploaded": 1796200214,
+       "description": "nearly identical to 1.5, but in CET. For people prefer a more vanilla UI. If the setting menu of this mod is being weird, remove config.json (from previous version) in the mod folder before starting the game. RC3",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797976809550
     }
    ],
-   "pushedAt": "2026-12-22T21:00:11.521Z"
+   "pushedAt": "2026-12-22T22:00:10.650Z"
   }
  ]
 }
