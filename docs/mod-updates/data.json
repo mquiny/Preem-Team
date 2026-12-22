@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T02:00:10.516Z",
+ "generatedAt": "2026-12-22T03:00:08.127Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 153,
+    "checked": 193,
     "total": 1142,
     "startedAt": 1797894000198
    },
@@ -710,9 +710,192 @@
       }
      ],
      "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 18429,
+      "domain": "cyberpunk2077",
+      "name": "Beanie's Closet - SFW"
+     },
+     "ours": {
+      "id": 95258,
+      "name": "Ripped Jean Shorts",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1734494414,
+      "description": "[img]https://i.imgur.com/gb94VX3.png[/img] MASC + FEM V kisses to bby winks for refitting for masc",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 95259,
+       "name": "Cross Crop Top",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1734494497,
+       "description": "[img]https://i.imgur.com/yJCr05S.png[/img] FEM V",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 95264,
+       "name": "Silk Nightgown",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1734495394,
+       "description": "[img]https://i.imgur.com/8Ujkfjd.png[/img] FEM V",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 95265,
+       "name": "Flower Cutout Skirt",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1734495455,
+       "description": "[img]https://i.imgur.com/gGleRG3.png[/img] FEM V",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 95267,
+       "name": "Strappy Corset Dress",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1734495623,
+       "description": "[img]https://i.imgur.com/y6YfDf1.png[/img] FEM V",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 95268,
+       "name": "Gathered Skirt",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1734495666,
+       "description": "[img]https://i.imgur.com/8ysOdHR.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 95492,
+       "name": "Family Business Shirt",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1734658351,
+       "description": "[img]https://i.imgur.com/AFFLY5G.png[/img] VANILLA FEM + MASC V",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 108104,
+       "name": "Denim Flounce Skirt",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1746229878,
+       "description": "[img]https://i.imgur.com/cNd7sXB.png[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 31297,
+      "domain": "cyberpunk2077",
+      "name": "Road Name Sign Readable Colours"
+     },
+     "ours": {
+      "id": 151346,
+      "name": "Road Name Sign Colour - Close to Vanilla",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1783463198,
+      "description": "Changes signs in some districts to have more readable colours while staying as close to vanilla as possible This version has significantly more downloads because several collections use it (though I think the other version is better)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 175211,
+       "name": "Road Name Sign Colour - All Districts",
+       "version": "3",
+       "category": "MAIN",
+       "uploaded": 1794090562,
+       "description": "Changes all signs to have black background, white text and district-coloured footer",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 18979,
+      "domain": "cyberpunk2077",
+      "name": "Beautiful FRECKLES - Realistic Cheek Makeup Textures - Material Edit - BOTH V"
+     },
+     "ours": {
+      "id": 97552,
+      "name": "SET - I",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1736590645,
+      "description": "[img]https://i.imgur.com/3mzbQAh.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 97553,
+       "name": "SET - II",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1736590674,
+       "description": "[img]https://i.imgur.com/pI37hHL.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 97554,
+       "name": "SET - III",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1736590706,
+       "description": "[img]https://i.imgur.com/dQBXTo1.png[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "retired",
+     "status": "listed",
+     "mod": {
+      "id": 33326,
+      "domain": "cyberpunk2077",
+      "name": "Skyfall LUT"
+     },
+     "ours": {
+      "id": 168401,
+      "name": "SKYFALL LUT Switcher v2.5",
+      "version": "1.6",
+      "category": "OLD_VERSION",
+      "uploaded": 1792941742,
+      "description": "v2.5 compatibility patch",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 193869,
+       "name": "SKYFALL LUT 2.0",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1797828054,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
     }
    ],
-   "pushedAt": "2026-12-22T02:00:10.516Z"
+   "pushedAt": "2026-12-22T03:00:08.127Z"
   }
  ]
 }
