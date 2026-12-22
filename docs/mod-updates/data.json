@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:00:15.075Z",
+ "generatedAt": "2026-12-22T21:00:11.521Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 304,
+    "checked": 343,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -1691,6 +1691,15 @@
        "category": "MAIN",
        "uploaded": 1775888161,
        "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 141900,
+       "name": "(AMM)(F)EdgeofSpeed",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1775888011,
+       "description": "[img]https://i.imgur.com/NKliZGu.png[/img]",
        "mentionsNewVersion": false
       }
      ],
@@ -3646,9 +3655,147 @@
       }
      ],
      "foundAt": 1797969612726
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 37530,
+      "domain": "cyberpunk2077",
+      "name": "Long Range Dismemberment"
+     },
+     "ours": {
+      "id": 174658,
+      "name": "DismemberRange 1.0.0 - 90m (patch 2.5)",
+      "version": "1.0.0",
+      "category": "ARCHIVED",
+      "uploaded": 1794004664,
+      "description": "standalone - reduced range to 90m (theoretical max effective range for snipers)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 192152,
+       "name": "DismemberRange 1.0.1 (patch 2.51)",
+       "version": "1.0.1",
+       "category": "MAIN",
+       "uploaded": 1797445748,
+       "description": "standalone - main file with 150m range",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797973204135
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 36738,
+      "domain": "cyberpunk2077",
+      "name": "Dual Wielding Fix"
+     },
+     "ours": {
+      "id": 173054,
+      "name": "Dual Wielding Fix 1.0.0",
+      "version": "1.0.1",
+      "category": "OLD_VERSION",
+      "uploaded": 1793710058,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 193065,
+       "name": "Dual Wielding Fix (2.51)",
+       "version": "1.0.3",
+       "category": "MAIN",
+       "uploaded": 1797662559,
+       "description": "",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797973206248
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 10204,
+      "domain": "cyberpunk2077",
+      "name": "In The Mood For Love - Couple Pose Pack"
+     },
+     "ours": {
+      "id": 98859,
+      "name": "Ellie x BV - In The Mood For Love FF PM",
+      "version": "2.2.2",
+      "category": "MAIN",
+      "uploaded": 1737481445,
+      "description": "Photo Mode poses for FF",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 98869,
+       "name": "Ellie x BV - In The Mood For Love MF PM",
+       "version": "2.2.2",
+       "category": "MAIN",
+       "uploaded": 1737489550,
+       "description": "Photo mode poses for FM",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797973209844
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 16697,
+      "domain": "cyberpunk2077",
+      "name": "Wolfcut Hair Collection - CCXL"
+     },
+     "ours": {
+      "id": 109145,
+      "name": "Emo Wolfcut - CCXL",
+      "version": "2.0",
+      "category": "MAIN",
+      "uploaded": 1747433013,
+      "description": "updated to CCXL - no longer replaces basegame hair options. Requires latest ArchiveXL. For both Fem and Masc [img]https://staticdelivery.nexusmods.com/mods/3333/images/16697/16697-1747433271-1683122165.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 109146,
+       "name": "Hime Short - CCXL",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1747433137,
+       "description": "updated to CCXL - no longer replaces basegame hair options. Requires latest ArchiveXL. For Fem [img]https://i.imgur.com/DIMUWdo.jpeg[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 109147,
+       "name": "Hime Medium - CCXL",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1747433180,
+       "description": "updated to CCXL - no longer replaces basegame hair options. Requires latest ArchiveXL. For Fem [img]https://i.imgur.com/QGrcC9s.jpeg[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 109148,
+       "name": "Hime Long Jelly - CCXL",
+       "version": "2.0",
+       "category": "MAIN",
+       "uploaded": 1747433240,
+       "description": "updated to CCXL - no longer replaces basegame hair options. Requires latest ArchiveXL. For Fem [img]https://i.imgur.com/qWFJTie.jpeg[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797973210161
     }
    ],
-   "pushedAt": "2026-12-22T20:00:15.075Z"
+   "pushedAt": "2026-12-22T21:00:11.521Z"
   }
  ]
 }
