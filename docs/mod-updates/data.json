@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:00:09.912Z",
+ "generatedAt": "2026-12-22T15:00:11.776Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 70,
+    "checked": 109,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -2306,7 +2306,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797949964055
+     },
      "mod": {
       "id": 11093,
       "domain": "cyberpunk2077",
@@ -2336,7 +2340,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797950043124
+     },
      "mod": {
       "id": 8406,
       "domain": "cyberpunk2077",
@@ -2411,7 +2419,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797950050734
+     },
      "mod": {
       "id": 27769,
       "domain": "cyberpunk2077",
@@ -2441,7 +2453,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797950049536
+     },
      "mod": {
       "id": 19191,
       "domain": "cyberpunk2077",
@@ -2468,9 +2484,39 @@
       }
      ],
      "foundAt": 1797948008762
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 19497,
+      "domain": "cyberpunk2077",
+      "name": "Art Model Poses"
+     },
+     "ours": {
+      "id": 100332,
+      "name": "Art Model Poses",
+      "version": "1.0.1",
+      "category": "MAIN",
+      "uploaded": 1738536887,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 100333,
+       "name": "Art Model Poses (AMM)",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1738536946,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797951607578
     }
    ],
-   "pushedAt": "2026-12-22T14:00:09.912Z"
+   "pushedAt": "2026-12-22T15:00:11.776Z"
   }
  ]
 }
