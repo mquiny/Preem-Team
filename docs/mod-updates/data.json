@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T05:00:08.376Z",
+ "generatedAt": "2026-12-22T06:00:09.400Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 270,
+    "checked": 307,
     "total": 1142,
     "startedAt": 1797894000198
    },
@@ -1223,9 +1223,105 @@
       }
      ],
      "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 19697,
+      "domain": "cyberpunk2077",
+      "name": "The Sitting Collection Part 4 - Couples Poses"
+     },
+     "ours": {
+      "id": 119522,
+      "name": "The Sitting Collection Part 4 FxF",
+      "version": "1.1",
+      "category": "MAIN",
+      "uploaded": 1756489302,
+      "description": "!!!!REMOVE OLD FILE!!!!! Updated for 2.3 This file contains the FxF poses and includes both PM and AMM files. Not very Mod Manager friendly. Manual install advised. [img]https://i.imgur.com/VcvBsv8.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 119523,
+       "name": "The Sitting Collection Part 4 FxM",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1756489349,
+       "description": "!!!!REMOVE OLD FILE!!!!! Updated for 2.3 This file contains the FxM poses and includes both PM and AMM files. Not very Mod Manager friendly. Manual install advised. [img]https://i.imgur.com/Sb35SfG.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119524,
+       "name": "The Sitting Collection Part 4 MBxF",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1756489394,
+       "description": "!!!!REMOVE OLD FILE!!!!! Updated for 2.3 This file contains the MBxF poses and includes both PM and AMM files. Not very Mod Manager friendly. Manual install advised. [img]https://i.imgur.com/CwTJSDO.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119525,
+       "name": "The Sitting Collection Part 4 MBxM",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1756489439,
+       "description": "!!!!REMOVE OLD FILE!!!!! Updated for 2.3 This file contains the MBxM poses and includes both PM and AMM files. Not very Mod Manager friendly. Manual install advised. [img]https://i.imgur.com/d93vgSm.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119526,
+       "name": "The Sitting Collection Part 4 MxF",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1756489475,
+       "description": "!!!!REMOVE OLD FILE!!!!! Updated for 2.3 This file contains the MxF poses and includes both PM and AMM files. Not very Mod Manager friendly. Manual install advised. [img]https://i.imgur.com/1k0CTlb.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119527,
+       "name": "The Sitting Collection Part 4 MxM",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1756489522,
+       "description": "!!!!REMOVE OLD FILE!!!!! Updated for 2.3 This file contains the MxM poses and includes both PM and AMM files. Not very Mod Manager friendly. Manual install advised. [img]https://i.imgur.com/voEGMcG.png[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 28555,
+      "domain": "cyberpunk2077",
+      "name": "Tony's Adult Store 2 (Virtual Atelier)"
+     },
+     "ours": {
+      "id": 188124,
+      "name": "Tony Adult Store 2 (Virtual Atelier) V4.7",
+      "version": "4.7",
+      "category": "ARCHIVED",
+      "uploaded": 1796469776,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 191376,
+       "name": "Tony Adult Store 2 (Virtual Atelier) V4.8",
+       "version": "4.8",
+       "category": "MAIN",
+       "uploaded": 1797257231,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797894000198
     }
    ],
-   "pushedAt": "2026-12-22T05:00:08.376Z"
+   "pushedAt": "2026-12-22T06:00:09.400Z"
   }
  ]
 }
