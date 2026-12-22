@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:00:14.999Z",
+ "generatedAt": "2026-12-22T18:00:09.142Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 149,
+    "checked": 227,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -2741,9 +2741,609 @@
       }
      ],
      "foundAt": 1797955214356
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 21990,
+      "domain": "cyberpunk2077",
+      "name": "ALMOST PERFECT COLLECTION - CCXL HAIR"
+     },
+     "ours": {
+      "id": 131984,
+      "name": "CCXL - QUIET",
+      "version": "4",
+      "category": "MAIN",
+      "uploaded": 1767769650,
+      "description": "1/6/2026 - updated model",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 131985,
+       "name": "CCXL - VIESSA BUN",
+       "version": "4",
+       "category": "MAIN",
+       "uploaded": 1767769683,
+       "description": "1/6/2026 - updated model + adjusted hairline",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 131986,
+       "name": "CCXL - AMIRA",
+       "version": "4",
+       "category": "MAIN",
+       "uploaded": 1767769743,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 131987,
+       "name": "CCXL - TAMARYN",
+       "version": "4",
+       "category": "MAIN",
+       "uploaded": 1767769782,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 131988,
+       "name": "CCXL - VICONIA",
+       "version": "4",
+       "category": "MAIN",
+       "uploaded": 1767769860,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 131991,
+       "name": "CCXL - BAI",
+       "version": "5",
+       "category": "MAIN",
+       "uploaded": 1767775270,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 131992,
+       "name": "CCXL - MARKIONA",
+       "version": "5",
+       "category": "MAIN",
+       "uploaded": 1767775313,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 131994,
+       "name": "CCXL - ZOEY",
+       "version": "5",
+       "category": "MAIN",
+       "uploaded": 1767775411,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 131996,
+       "name": "CCXL - AMELIA",
+       "version": "5",
+       "category": "MAIN",
+       "uploaded": 1767777708,
+       "description": "known issues: hair clips with left ear because there was originally a headset with it",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 137821,
+       "name": "CCXL - GRACE",
+       "version": "7",
+       "category": "MAIN",
+       "uploaded": 1772264270,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142765,
+       "name": "CCXL - CALISTA",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655374,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142766,
+       "name": "CCXL - CHARLENE",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655412,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142767,
+       "name": "CCXL - CHARLOTTE",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655447,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142768,
+       "name": "CCXL - FRAGILE DS2",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655471,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142769,
+       "name": "CCXL - FRAGILE",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655489,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142770,
+       "name": "CCXL - FREYNA CURLY BOB",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655512,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142771,
+       "name": "CCXL - FREYNA WOLFCUT",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655545,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142772,
+       "name": "CCXL - GLEY BEACH",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655572,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142774,
+       "name": "CCXL - GUIDE BOB",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655604,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142775,
+       "name": "CCXL - INES BOB",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655627,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142776,
+       "name": "CCXL - INES BUN",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655647,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142777,
+       "name": "CCXL - MAJA",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655665,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142778,
+       "name": "CCXL - MINA",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655682,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142779,
+       "name": "CCXL - SERENA BOB",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655698,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142780,
+       "name": "CCXL - SERENA PONY",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655717,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 142781,
+       "name": "CCXL - SIDNEY",
+       "version": "8",
+       "category": "MAIN",
+       "uploaded": 1776655738,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 157782,
+       "name": "CCXL - JAK",
+       "version": "9",
+       "category": "MAIN",
+       "uploaded": 1787734104,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 157783,
+       "name": "CCXL - NICHOLAS",
+       "version": "9",
+       "category": "MAIN",
+       "uploaded": 1787734228,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 157786,
+       "name": "CCXL - HELEN V2",
+       "version": "9",
+       "category": "MAIN",
+       "uploaded": 1787735882,
+       "description": "updated 8/26 - updated haircap, model and physics",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 157787,
+       "name": "CCXL - GLEY UPDO",
+       "version": "9",
+       "category": "MAIN",
+       "uploaded": 1787736000,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 157788,
+       "name": "CCXL - HELENA",
+       "version": "9",
+       "category": "MAIN",
+       "uploaded": 1787736049,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797962400847
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 107,
+      "domain": "cyberpunk2077",
+      "name": "Cyber Engine Tweaks"
+     },
+     "ours": {
+      "id": 168615,
+      "name": "CET 1.38.1 - Game version 2.5",
+      "version": "1.38.1",
+      "category": "ARCHIVED",
+      "uploaded": 1792978138,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 192275,
+       "name": "CET 1.39.2 - Game version 2.51",
+       "version": "1.39.2",
+       "category": "MAIN",
+       "uploaded": 1797472199,
+       "description": "",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797962402949
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 27447,
+      "domain": "cyberpunk2077",
+      "name": "CODE P0L4R1S - Female Pose Pack"
+     },
+     "ours": {
+      "id": 135648,
+      "name": "CODE P0L4R1S - PHOTO MODE",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1770714284,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 135649,
+       "name": "CODE P0L4R1S - AMM",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1770714683,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797962403292
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 23876,
+      "domain": "cyberpunk2077",
+      "name": "Beanie's CCXL Salon - Xeoxun Hair Pack"
+     },
+     "ours": {
+      "id": 119619,
+      "name": "Camille - Fem",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1756566662,
+      "description": "[img]https://i.imgur.com/z1EtZhu.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 119620,
+       "name": "Camille - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756566719,
+       "description": "[img]https://i.imgur.com/sJ2jogn.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119621,
+       "name": "Castle - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567055,
+       "description": "[img]https://i.imgur.com/iaHfMot.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119622,
+       "name": "Castle - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567078,
+       "description": "[img]https://i.imgur.com/FJJWvBV.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119623,
+       "name": "Crew - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567100,
+       "description": "[img]https://i.imgur.com/3pViXce.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119624,
+       "name": "Crew Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567126,
+       "description": "[img]https://i.imgur.com/VodSL6O.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119625,
+       "name": "Curly Bun - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567155,
+       "description": "[img]https://i.imgur.com/1uRRN4R.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119626,
+       "name": "Curly Bun - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567182,
+       "description": "[img]https://i.imgur.com/JuBb1Zk.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119627,
+       "name": "Day Off Bun - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567203,
+       "description": "[img]https://i.imgur.com/Ybxy8Ov.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119628,
+       "name": "Day Off Bun - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567228,
+       "description": "[img]https://i.imgur.com/GMp06ij.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119629,
+       "name": "Dread Bun - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567287,
+       "description": "Contains optional AXL equippable accessories (pictured). [img]https://i.imgur.com/BVUs4Gm.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119630,
+       "name": "Dread Bun - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567319,
+       "description": "Contains optional AXL equippable accessories (not pictured). [img]https://i.imgur.com/0BrAsXd.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119631,
+       "name": "High Messy Bun - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567342,
+       "description": "[img]https://i.imgur.com/L0W4HFi.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119632,
+       "name": "High Messy Bun - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567368,
+       "description": "[img]https://i.imgur.com/AqgrrCa.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119634,
+       "name": "Mid Bun - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567424,
+       "description": "[img]https://i.imgur.com/g495yWv.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119635,
+       "name": "Mid Bun - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567464,
+       "description": "[img]https://i.imgur.com/pEQPc6H.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119636,
+       "name": "Tiffany Ponytail - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567489,
+       "description": "[img]https://i.imgur.com/hpZooZo.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119637,
+       "name": "Tiffany Ponytail - Masc",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567513,
+       "description": "[img]https://i.imgur.com/t0ys3hn.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119638,
+       "name": "Vincent - Fem",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1756567536,
+       "description": "[img]https://i.imgur.com/DnOCJmN.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119645,
+       "name": "Vincent - Masc",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1756573284,
+       "description": "[img]https://i.imgur.com/v66STbm.png[/img] 1.1: Resolved an issue where it had the wrong archive name.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119646,
+       "name": "All in One - Masc",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1756573396,
+       "description": "[img]https://i.imgur.com/MGEMFM7.png[/img] v1.1: resolved issue with Vincent and Crew having the same name.",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119730,
+       "name": "Kaia Braids - Fem",
+       "version": "1.2",
+       "category": "MAIN",
+       "uploaded": 1756649867,
+       "description": "[img]https://i.imgur.com/JlUo7IL.png[/img]",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 119731,
+       "name": "All in One - Fem",
+       "version": "1.2",
+       "category": "MAIN",
+       "uploaded": 1756649977,
+       "description": "[img]https://i.imgur.com/yBNrv4E.png[/img] v1.2: Fixed Kaia braids being accidentally pathed to the Tiffany ponytail, preventing them from showing up if you didn't have both installed.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797962404795
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 27013,
+      "domain": "cyberpunk2077",
+      "name": "Canyon construction ramp"
+     },
+     "ours": {
+      "id": 174105,
+      "name": "Canyon Ramps 2.31 Game version",
+      "version": "1.0.2",
+      "category": "MAIN",
+      "uploaded": 1793906463,
+      "description": "Initial release",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 174106,
+       "name": "Oranje3 Canyon Ramps 2.5 Game version",
+       "version": "1.0.2",
+       "category": "MAIN",
+       "uploaded": 1793906525,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797962406077
     }
    ],
-   "pushedAt": "2026-12-22T16:00:14.999Z"
+   "pushedAt": "2026-12-22T18:00:09.142Z"
   }
  ]
 }
