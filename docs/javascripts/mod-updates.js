@@ -18,6 +18,9 @@
     swapped: { text: "Swapped", group: "fine" },
     auto: { text: "Now in the collection", group: "fine" }
   };
+  // "No swap needed" is long and rarely needs reopening, so it starts folded
+  // away. A search, or picking that filter, opens it.
+  var fineOpen = false;
   var GROUPS = [
     ["swap", "Needs swapping"],
     ["check", "To check"],
@@ -203,8 +206,23 @@
       GROUPS.forEach(function (g) {
         var inGroup = shown.filter(function (i) { return groupOf(i) === g[0]; });
         if (!inGroup.length) return;
-        list.appendChild(el("h3", "pt-mu-group-title is-" + g[0], g[1] + " (" + inGroup.length + ")"));
-        inGroup.forEach(function (item) { list.appendChild(card(item, block, onChange)); });
+        var foldable = g[0] === "fine";
+        var open = !foldable || fineOpen || q !== "" || mode === "fine";
+        var title = el("h3", "pt-mu-group-title is-" + g[0]);
+        if (foldable) {
+          var toggle = el("button", "pt-mu-fold", (open ? "▾ " : "▸ ") + g[1] + " (" + inGroup.length + ")");
+          toggle.type = "button";
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          toggle.addEventListener("click", function () {
+            fineOpen = !open;
+            draw();
+          });
+          title.appendChild(toggle);
+        } else {
+          title.textContent = g[1] + " (" + inGroup.length + ")";
+        }
+        list.appendChild(title);
+        if (open) inGroup.forEach(function (item) { list.appendChild(card(item, block, onChange)); });
       });
     }
     search.addEventListener("input", draw);

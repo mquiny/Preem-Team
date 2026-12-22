@@ -264,3 +264,16 @@
 .pt-mu-action.is-check { color: var(--pt-mu-check); }
 .pt-mu-action:hover { background: rgba(255, 255, 255, 0.08); }
 .pt-mu-error { color: #ff6b6b; font-size: 0.78rem; }
+
+.pt-mu-fold {
+  padding: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.pt-mu-fold:hover { text-decoration: underline; }
