@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:00:10.847Z",
+ "generatedAt": "2026-12-22T13:22:50.638Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -1188,10 +1188,10 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
       "by": "mquiny",
-      "at": 1797939824087
+      "at": 1797944530563
      },
      "mod": {
       "id": 25980,
@@ -1838,7 +1838,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944545981
+     },
      "mod": {
       "id": 30565,
       "domain": "cyberpunk2077",
@@ -1895,7 +1899,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944552828
+     },
      "mod": {
       "id": 33856,
       "domain": "cyberpunk2077",
@@ -1934,7 +1942,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944557179
+     },
      "mod": {
       "id": 31471,
       "domain": "cyberpunk2077",
@@ -1973,7 +1985,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944542871
+     },
      "mod": {
       "id": 28944,
       "domain": "cyberpunk2077",
@@ -2012,7 +2028,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944552023
+     },
      "mod": {
       "id": 23969,
       "domain": "cyberpunk2077",
@@ -2051,7 +2071,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944558998
+     },
      "mod": {
       "id": 8919,
       "domain": "cyberpunk2077",
@@ -2081,7 +2105,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944536678
+     },
      "mod": {
       "id": 26220,
       "domain": "cyberpunk2077",
@@ -2111,7 +2139,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944537675
+     },
      "mod": {
       "id": 27060,
       "domain": "cyberpunk2077",
@@ -2141,7 +2173,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797944560974
+     },
      "mod": {
       "id": 18370,
       "domain": "cyberpunk2077",
@@ -2269,7 +2305,7 @@
      "foundAt": 1797944407498
     }
    ],
-   "pushedAt": "2026-12-22T13:00:10.847Z"
+   "pushedAt": "2026-12-22T13:22:50.638Z"
   }
  ]
 }
