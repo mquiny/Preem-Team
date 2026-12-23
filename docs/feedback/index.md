@@ -14,6 +14,13 @@ on Discord.
 
 <div class="grid cards pt-feedback-grid" markdown="1">
 
+<!-- FEEDBACK:ENTRY:1585129299432968204:START -->
+-   > "bunch of polished turds in here"
+
+    ![](https://cdn.discordapp.com/avatars/284822463781535754/8c160f5a480f811dbf471f63b10d4b75.webp?size=128){ .pt-feedback-avatar } **excelatrate** · *#🎤┃feedback* · [View original message](https://discord.com/channels/1543366600525217802/1547734597091987517/1585129299432968204)
+<!-- FEEDBACK:ENTRY:1585129299432968204:END -->
+
+
 <!-- FEEDBACK:ENTRY:1568609162412302347:START -->
 -   > "I’ve been a long time ncr user back while it was still a whole pack and not segmented but Id been having a lot of fps drops and stutters with the last few revisions, so thought I’d try something different and this collection is brilliant. Even with all the 2.5 jank (thanks Cdpr) this mod pack runs incredibly and I love the dark future implementation. Thank you guys for such an amazing collection :…"
 
