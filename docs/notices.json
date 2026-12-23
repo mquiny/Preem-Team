@@ -2,14 +2,14 @@
   "notices": [
     {
       "id": "patch-2-51",
-      "rev": 1,
-      "title": "Preem Edition is not 2.51 compatible yet",
-      "message": "**Stay on game version 2.5** and don't install the 2.51 update until the [Changelog](changelog/) says we support it.\n\nUpdated by accident? Follow [How to Downgrade](guides/downgrading/).\n\n**Current Status: Core Mods Updated, Still awaiting other framework mods to be 2.51 compatible.**",
-      "style": "warning",
+      "rev": 2,
+      "title": "Preem Edition is nearly 2.51 ready",
+      "message": "**Stay on game version 2.5** and don't install the 2.51 update until the [Changelog](changelog/) says we support it.\n\nUpdated by accident? Follow [How to Downgrade](guides/downgrading/).\n\n**Current Status: Core Mods Updated, Most framework mods also updated. Running through some additional mods**",
+      "style": "purple",
       "collapsible": true,
       "dismiss": "confirm",
       "until": null,
-      "icon": "chip",
+      "icon": "wrench",
       "confirmText": "I've read this and I'll stay on 2.5"
     },
     {
