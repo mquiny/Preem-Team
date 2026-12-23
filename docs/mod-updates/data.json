@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:00:09.721Z",
+ "generatedAt": "2026-12-23T00:00:16.755Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 421,
+    "checked": 460,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -3812,7 +3812,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797983153714
+     },
      "mod": {
       "id": 38736,
       "domain": "cyberpunk2077",
@@ -3953,7 +3957,11 @@
     },
     {
      "kind": "scan",
-     "status": "listed",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1797983088872
+     },
      "mod": {
       "id": 39753,
       "domain": "cyberpunk2077",
@@ -4040,9 +4048,168 @@
       }
      ],
      "foundAt": 1797980407182
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 36413,
+      "domain": "cyberpunk2077",
+      "name": "Better Iconic Boar Carver"
+     },
+     "ours": {
+      "id": 185565,
+      "name": "Iconic Boar Carver - Carver Abilities (2.5)",
+      "version": "1.0.2",
+      "category": "OPTIONAL",
+      "uploaded": 1795965632,
+      "description": "- With lore matched unique abilities. - Use only one file.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 189545,
+       "name": "Iconic Boar Carver (2.51)",
+       "version": "1.1.0",
+       "category": "MAIN",
+       "uploaded": 1796751315,
+       "description": "Boar Carver with weaken and make target prone to dismemberment abilities.",
+       "mentionsNewVersion": true
+      },
+      {
+       "id": 189546,
+       "name": "Iconic Boar Carver - Mod Slots",
+       "version": "1.1.0",
+       "category": "MAIN",
+       "uploaded": 1796751363,
+       "description": "Boar Carver x-MOD2.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797984006599
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 20588,
+      "domain": "cyberpunk2077",
+      "name": "Immersive Night City Fixes"
+     },
+     "ours": {
+      "id": 184927,
+      "name": "Immersive Night City Fixes",
+      "version": "0.38",
+      "category": "OPTIONAL",
+      "uploaded": 1795861226,
+      "description": "[url=https://postimg.cc/87S3kPrQ][img]https://i.postimg.cc/CxBVNRh1/patch38.png[/img][/url] For Patch 2.5 DO NOT USE IT for Patch 2.31 or earlier !!!",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 192368,
+       "name": "Immersive Night City Fixes",
+       "version": "0.39",
+       "category": "MAIN",
+       "uploaded": 1797502403,
+       "description": "[url=https://postimg.cc/23n0Q5dr][img]https://i.postimg.cc/jqFBrwLw/patch39.png[/img][/url] For Patch 2.51 DO NOT USE IT for Patch 2.5 or earlier !!!",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797984009340
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 27040,
+      "domain": "cyberpunk2077",
+      "name": "Immersive Night City Fixes - CORE"
+     },
+     "ours": {
+      "id": 169648,
+      "name": "Immersive Night City Fixes CORE",
+      "version": "1.5",
+      "category": "OPTIONAL",
+      "uploaded": 1793136544,
+      "description": "[url=https://postimg.cc/jDpYTcZx][img]https://i.postimg.cc/d01s8SCy/title.png[/img][/url] Updated for Patch 2.5",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 192106,
+       "name": "Immersive Night City Fixes CORE",
+       "version": "1.6",
+       "category": "MAIN",
+       "uploaded": 1797437539,
+       "description": "[url=https://postimg.cc/jDpYTcZx][img]https://i.postimg.cc/d01s8SCy/title.png[/img][/url] Updated for Patch 2.51",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797984009564
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 36809,
+      "domain": "cyberpunk2077",
+      "name": "Immersive Audio Distance"
+     },
+     "ours": {
+      "id": 175553,
+      "name": "Immersive Audio Distance (2.5)",
+      "version": "1.2.1",
+      "category": "OLD_VERSION",
+      "uploaded": 1794153989,
+      "description": "- Compatible update for Immersive Audio Volume, nothing else changed from 1.2.0. - Use the Quest Dialogue slider: 35 % = short reach, like real talk. 100 % = half fade, default. 200 % = vanilla. - For game version 2.5.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 189655,
+       "name": "Immersive Audio Distance (2.51)",
+       "version": "1.2.2",
+       "category": "MAIN",
+       "uploaded": 1796778919,
+       "description": "For game version 2.51.",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1797984012616
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 28099,
+      "domain": "cyberpunk2077",
+      "name": "Impact Kill Looting Fix"
+     },
+     "ours": {
+      "id": 138953,
+      "name": "Impact Kill Looting Fix",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1772990693,
+      "description": "The .zip file containing the ImpactKillLootingFix.archive file Unzip in the Cyberpunk 2077 folder so that the .archive file ends up in the Cyberpunk 2077\\archive\\pc\\mod folder",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 139143,
+       "name": "Impact Kill Looting Fix Experimental (Car Bodies)",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1773166581,
+       "description": "The .zip file containing the ImpactKillLootingFixExperimental.archive file Added 'fix' to look bodies inside cars Unzip in the Cyberpunk 2077 folder so that the .archive file ends up in the Cyberpunk 2077\\archive\\pc\\mod folder",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797984012727
     }
    ],
-   "pushedAt": "2026-12-22T23:00:09.721Z"
+   "pushedAt": "2026-12-23T00:00:16.755Z"
   }
  ]
 }
