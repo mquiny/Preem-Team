@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:00:16.755Z",
+ "generatedAt": "2026-12-23T01:00:14.722Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 460,
+    "checked": 496,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -4207,9 +4207,279 @@
       }
      ],
      "foundAt": 1797984012727
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 25613,
+      "domain": "cyberpunk2077",
+      "name": "Vectors of Joi"
+     },
+     "ours": {
+      "id": 185997,
+      "name": "Joi_girlmask_no_logo",
+      "version": "3.2",
+      "category": "MAIN",
+      "uploaded": 1796050987,
+      "description": "Joi in blue, no logo",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 185999,
+       "name": "Joi_girlmask_A",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051007,
+       "description": "Joi in blue, logo variant A",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186000,
+       "name": "Joi_girlmask_B",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051022,
+       "description": "Joi in blue, logo variant B",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186001,
+       "name": "Joi_girlmask_C",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051041,
+       "description": "Joi in blue, logo variant C",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186002,
+       "name": "Joi_girlmask_W",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051059,
+       "description": "Joi in blue, logo variant W",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186003,
+       "name": "Joi_gungirl",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051087,
+       "description": "Joi in blue, Wallace wordmark and kanjis",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186004,
+       "name": "Joi_vatnajokull",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051113,
+       "description": "Joi in purple, Wallace kanjis",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186005,
+       "name": "BR_greaser",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051130,
+       "description": "golden grid \"Turtle Meat\" kanjis, Blade Runner (1982) advert b-roll",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186006,
+       "name": "BR_cyberhub",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051154,
+       "description": "full atari logo w text, classic rainbow texture",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186007,
+       "name": "BR_cyberhub_no_text",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051176,
+       "description": "atari rainbow texture, symbol only, no text",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186010,
+       "name": "BR_SPINNER_vatnajokull",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051269,
+       "description": "purple Peugeot Spinner and logos (featured in the Blade Runner movies)",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 186011,
+       "name": "BR_cyberhub_2049",
+       "version": "3.2",
+       "category": "MAIN",
+       "uploaded": 1796051292,
+       "description": "mimics texture from BR2049 billboard",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797987603439
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 9152,
+      "domain": "cyberpunk2077",
+      "name": "Jon Vk Close Quarters Combat - PM Pose Set"
+     },
+     "ours": {
+      "id": 51080,
+      "name": "Jon Vk Close Quarters Combat Set - 2.0 (Test)",
+      "version": "1.11",
+      "category": "MAIN",
+      "uploaded": 1696449775,
+      "description": "This version is meant to work for 2.0, and is based off feedbacks that mixing V1 and V1.1 files worked. Please take the time to report back on this version -even if it worked.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 51088,
+       "name": "Jon Vk Close Quarters Combat Set - PL DLC",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1696451080,
+       "description": "To be used with the Phantom Liberty DLC. Also adds Nibbles replacer compatibility ! Please report back any issues.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797987605047
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 7803,
+      "domain": "cyberpunk2077",
+      "name": "Kwek's Aviators With NPC Colors - New Colors - Holo - Female Male ArchiveXL"
+     },
+     "ours": {
+      "id": 41137,
+      "name": "Kwek's Aviators With NPC and New Colors - FemaleV",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1679161853,
+      "description": "PLEASE PICK ONLY ONE!",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 41138,
+       "name": "Kwek's Aviators With NPC and New Colors - MaleV",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1679161883,
+       "description": "PLEASE PICK ONLY ONE!",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797987610254
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 7409,
+      "domain": "cyberpunk2077",
+      "name": "Kwek's Head Aviator Glasses - ArchiveXL EquipmentEX"
+     },
+     "ours": {
+      "id": 39240,
+      "name": "Kwek's Head Aviator Glasses - FemaleV",
+      "version": "1.0.1",
+      "category": "MAIN",
+      "uploaded": 1676249930,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 39241,
+       "name": "Kwek's Head Aviator Glasses - MaleV",
+       "version": "1.0.1",
+       "category": "MAIN",
+       "uploaded": 1676249958,
+       "description": "PLEASE USE ONLY ONE!! MaleV",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797987610376
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 7640,
+      "domain": "cyberpunk2077",
+      "name": "Kwek's Nose Aviator Glasses - ArchiveXL EquipmentEX"
+     },
+     "ours": {
+      "id": 40344,
+      "name": "Kwek's Nose Aviator Glasses - FemaleV",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1678125490,
+      "description": "PICK ONLY ONE FILE!",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 40345,
+       "name": "Kwek's Nose Aviator Glasses - MaleV",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1678125529,
+       "description": "PICK ONLY ONE FILE!",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797987610530
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 7440,
+      "domain": "cyberpunk2077",
+      "name": "Kwek's Sporty Glasses - ArchiveXL EquipmentEX"
+     },
+     "ours": {
+      "id": 39360,
+      "name": "Kwek's Sporty Glasses - FemaleV",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1676484550,
+      "description": "PLEASE USE ONLY ONE!",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 39361,
+       "name": "Kwek's Sporty Glasses - MaleV",
+       "version": "1.0.0",
+       "category": "MAIN",
+       "uploaded": 1676484579,
+       "description": "PLEASE USE ONLY ONE!",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797987610790
     }
    ],
-   "pushedAt": "2026-12-23T00:00:16.755Z"
+   "pushedAt": "2026-12-23T01:00:14.722Z"
   }
  ]
 }
