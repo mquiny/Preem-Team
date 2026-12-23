@@ -1,60 +1,31 @@
 #!/usr/bin/env node
-// Applies an incoming changelog payload (fired by ncrbot's
+// Applies an incoming changelog payload (fired by the bot's
 // utils/siteChangelogDispatcher.js as a `repository_dispatch` event) to
-// docs/changelog/index.md + archive.md, following the process defined in
-// docs/changelog/template.md.
+// docs/changelog/index.md, following docs/changelog/template.md.
 //
-// Multiple collections are tracked independently: each has its own
-// collapsible section (a <details class="pt-changelog-collection">) on
-// both index.md and archive.md, keyed by collection_slug. Posting an
-// update for one collection only ever touches that collection's own
-// section — every other collection's section is left untouched. On
-// index.md, that section holds exactly one "current" card+popup, expanded
-// by default. On archive.md, it holds every past release for that
-// collection, newest first.
+// The page is for Preem Edition only: the latest release is shown in full, and
+// the one it replaces drops into the "Previous versions" list below it as a
+// card that opens a popup. Payloads for other collections are ignored.
 //
 // Invoked by .github/workflows/changelog-dispatch.yml with the payload
 // JSON in the CHANGELOG_PAYLOAD env var.
 //
 // Payload fields: collection_slug, version, game_version, date, author,
-// source_channel, added_items, updated_items, removed_items (each a
+// source_channel (the last two aren't shown), added_items, updated_items, removed_items (each a
 // pre-built Markdown bullet list, or "" if that category is empty).
 
 const fs = require("fs");
 const path = require("path");
 
 const INDEX_PATH = path.join(__dirname, "..", "docs", "changelog", "index.md");
-const ARCHIVE_PATH = path.join(__dirname, "..", "docs", "changelog", "archive.md");
+const COLLECTION = "buqwx3"; // Preem Edition
+const THUMBNAIL = "preem_edition.webp";
+// An outline written in the Admin Panel, waiting for the next release.
+const HIGHLIGHTS_PATH = path.join(__dirname, "changelog-highlights.json");
 
-const CURRENT_GRID_START = "<!-- CHANGELOG:CURRENT:START -->";
-const CURRENT_GRID_END = "<!-- CHANGELOG:CURRENT:END -->";
-const ARCHIVE_GRID_START = "<!-- CHANGELOG:ENTRIES:START -->";
-const ARCHIVE_GRID_END = "<!-- CHANGELOG:ENTRIES:END -->";
-
-// Collection slug -> thumbnail filename in docs/changelog/assets/. Add a
-// line here (and drop the image in that folder) whenever a new collection
-// starts posting to the site. A slug with no entry here just gets a
-// text-only card — nothing breaks, it's purely cosmetic.
-const COLLECTION_IMAGES = {
-  usushu: "cpe.webp",
-  "9htmlb": "sub2.webp",
-  jzmqt4: "e33.webp",
-  buqwx3: "preem_edition.webp"
-};
-
-// Collection slug -> display name used as the <summary> label on its
-// collapsible section. A slug with no entry here just falls back to the
-// raw slug — nothing breaks, it's purely cosmetic.
-const COLLECTION_NAMES = {
-  usushu: "CPE Collection",
-  "9htmlb": "Subnautica 2 Reborn",
-  jzmqt4: "Expedition 33",
-  buqwx3: "Preem Edition"
-};
-
-function collectionLabel(slug) {
-  return COLLECTION_NAMES[slug] || slug;
-}
+const START = `<!-- CHANGELOG:CURRENT:ENTRY:${COLLECTION}:START -->`;
+const END = `<!-- CHANGELOG:CURRENT:ENTRY:${COLLECTION}:END -->`;
+const PREVIOUS = `<!-- CHANGELOG:ARCHIVE:${COLLECTION}:PREPEND_HERE -->`;
 
 function readPayload() {
   const raw = process.env.CHANGELOG_PAYLOAD;
@@ -100,188 +71,178 @@ function buildSection(heading, items, headingClass) {
   return `${headingLine}\n\n${items}\n\n`;
 }
 
-function buildModalBody(payload) {
-  let body = `## ${payload.version}\n\n`;
+const escapeHtml = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+// "Preem Edition-36" is revision 36.
+const revisionOf = (version) => (/-(\d+)\s*$/.exec(version) || [])[1];
+
+// How many mods that revision holds, from Nexus. The entry still goes up
+// without the figure if Nexus can't say.
+async function modCount(revision) {
+  if (!revision) return null;
+  const query = `{ collectionRevision(slug: "${COLLECTION}", domainName: "cyberpunk2077", revision: ${revision}, viewAdultContent: true) { modCount } }`;
+  try {
+    const res = await fetch("https://api.nexusmods.com/v2/graphql", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ query }),
+      signal: AbortSignal.timeout(15000)
+    });
+    return (await res.json()).data.collectionRevision.modCount || null;
+  } catch (e) {
+    console.log(`No mod count for revision ${revision}: ${e.message}`);
+    return null;
+  }
+}
+
+// Discord's way of writing, turned into the site's. Anything that only means
+// something inside Discord is dropped, as is everything under a "---" line.
+function fromDiscord(text) {
+  const out = [];
+  let last = "";
+  for (const raw of String(text).replace(/\r\n/g, "\n").split("\n")) {
+    if (/^\s*-{3,}\s*$/.test(raw)) break;
+    let line = raw
+      .replace(/<a?:\w+:\d+>|<[#@][!&]?\d+>|@everyone|@here/g, "")
+      .replace(/<t:(\d+)(?::\w)?>/g, (m, at) => new Date(at * 1000).toISOString().slice(0, 10));
+    line = escapeHtml(line).replace(/^&gt;/, ">").replace(/\*\*\s*(.+?)\s*\*\*/g, "**$1**").trim();
+    if (!line || /^([-*•]|#+)$/.test(line)) continue;
+    const title = /^\*\*([^*]+)\*\*$/.exec(line);
+    const kind = title || /^#{1,3} /.test(line) ? "title" : /^[-*•] /.test(line) ? "item" : "words";
+    if (title) line = `#### ${title[1].replace(/[\s:-]+$/, "")}`;
+    else if (kind === "title") line = `#### ${line.replace(/^#+ /, "")}`;
+    else if (kind === "item") line = `- ${line.slice(2).trim()}`;
+    // List items sit together; everything else is its own block.
+    if (out.length && !(kind === "item" && last === "item")) out.push("");
+    out.push(line);
+    last = kind;
+  }
+  return out.join("\n");
+}
+
+// The waiting outline, if this release is the one it was waiting for.
+function dueOutline(payload) {
+  let waiting;
+  try {
+    waiting = JSON.parse(fs.readFileSync(HIGHLIGHTS_PATH, "utf8"));
+  } catch {
+    return null;
+  }
+  if (!waiting?.text) return null;
+  if (waiting.version && Number(payload.game_version) < Number(waiting.version)) return null;
+  const heading = fromDiscord(waiting.heading || "").replace(/^#+ /, "");
+  const body = fromDiscord(waiting.text);
+  return { id: waiting.noticeId, markdown: [heading ? `### ${heading}` : "", body].filter(Boolean).join("\n\n") };
+}
+
+// The coloured line under the chips.
+function buildMeta(payload, mods) {
+  const revision = revisionOf(payload.version);
+  return `<p class="pt-changelog-meta">` + [
+    `Game Version <b class="pt-meta-game">${escapeHtml(payload.game_version)}</b>`,
+    revision ? `Revision <b class="pt-meta-rev">${revision}</b>` : "",
+    mods ? `Mods <b class="pt-meta-mods">${mods.toLocaleString("en-GB")}</b>` : "",
+    `Released: <b class="pt-meta-date">${escapeHtml(payload.date)}</b>`
+  ].filter(Boolean).join(" · ") + `</p>`;
+}
+
+function buildModalBody(payload, mods, outline) {
+  let body = `## Preem Edition\n\n`;
   body += `${buildChipsHtml(payload)}\n\n`;
-  body += `\`${payload.date}\` · Game Version \`${payload.game_version}\` · Posted by **${payload.author}** · Synced from \`${payload.source_channel}\`\n\n`;
+  body += `${buildMeta(payload, mods)}\n\n`;
+  if (outline) {
+    body += `<div class="pt-changelog-outline" markdown="1">\n\n${outline.markdown}\n\n</div>\n\n`;
+    body += `<p class="pt-changelog-full">Full mod changes</p>\n\n`;
+  }
   body += buildSection("Added", payload.added_items, "pt-changelog-h-added");
   body += buildSection("Updated", payload.updated_items, null);
   body += buildSection("Removed", payload.removed_items, "pt-changelog-h-removed");
   return body.trim();
 }
 
-// Returns one collection's card <button> + <dialog> pair as a single
-// markdown="1"-ready HTML fragment, NOT wrapped in its own entry markers
-// (the caller adds those, since index.md and archive.md wrap entries
-// differently — index.md keys them by slug, archive.md doesn't need to).
-// Both button and dialog need markdown="1" on themselves, not just the
-// innermost div — md_in_html treats a whole subtree as opaque raw HTML
-// the moment it hits an ancestor without that attribute, any depth deep.
-function buildCardAndDialog(payload, dialogId) {
-  const thumbFile = COLLECTION_IMAGES[payload.collection_slug];
-  const thumbImg = thumbFile
-    ? `<img class="pt-changelog-card-thumb" src="assets/${thumbFile}" alt="">`
-    : "";
+// The latest release, shown on the page itself. The date line is what the
+// site header and the Admin Panel read the game version from.
+function buildCurrent(payload, mods, outline) {
+  const [heading, ...rest] = buildModalBody(payload, mods, outline).split("\n");
+  return [
+    `<div class="pt-changelog-current" markdown="1">`,
+    ``,
+    heading,
+    ``,
+    `<p class="pt-changelog-card-date">${payload.date} · CP2077 ${payload.game_version}</p>`,
+    ``,
+    rest.join("\n").trim(),
+    ``,
+    `</div>`
+  ].join("\n");
+}
 
-  const card = [
-    `<button type="button" class="pt-changelog-card" data-pt-changelog-open="${dialogId}">`,
-    thumbImg,
+// Turns the release on the page into a card and popup for the previous list.
+function toCard(block, taken) {
+  const revision = /class="pt-meta-rev">(\d+)</.exec(block);
+  const date = /<p class="pt-changelog-card-date">([^<]+)<\/p>\n*/.exec(block);
+  if (!revision || !date) throw new Error("The current release in changelog/index.md isn't in the expected shape");
+  const version = `Preem Edition-${revision[1]}`;
+  const inner = block
+    .slice(block.indexOf('markdown="1">') + 'markdown="1">'.length, block.lastIndexOf("</div>"))
+    .replace(date[0], "")
+    .trim();
+  const chips = inner.split("\n").filter((l) => l.startsWith('<span class="pt-chip ')).join("\n");
+
+  // A version posted twice must not end up with two popups sharing an id.
+  let id = `changelog-${slugify(version)}`;
+  for (let n = 2; taken.includes(`id="${id}"`); n += 1) id = `changelog-${slugify(version)}-${n}`;
+
+  return [
+    `<button type="button" class="pt-changelog-card" data-pt-changelog-open="${id}">`,
+    `<img class="pt-changelog-card-thumb" src="assets/${THUMBNAIL}" alt="">`,
     `<span class="pt-changelog-card-body">`,
-    `<span class="pt-changelog-card-version">${payload.version}</span>`,
-    `<span class="pt-changelog-card-date">${payload.date} · CP2077 ${payload.game_version}</span>`,
-    `<span class="pt-changelog-card-chips">${buildChipsHtml(payload)}</span>`,
+    `<span class="pt-changelog-card-version">${version}</span>`,
+    `<span class="pt-changelog-card-date">${date[1]}</span>`,
+    `<span class="pt-changelog-card-chips">${chips}</span>`,
     `</span>`,
-    `</button>`
-  ].filter(Boolean).join("\n");
-
-  const dialog = [
-    `<dialog class="pt-changelog-modal" id="${dialogId}" markdown="1">`,
+    `</button>`,
+    ``,
+    `<dialog class="pt-changelog-modal" id="${id}" markdown="1">`,
     `<div class="pt-changelog-modal-inner" markdown="1">`,
     ``,
     `<button type="button" class="pt-changelog-modal-close" data-pt-changelog-close aria-label="Close changelog">×</button>`,
     ``,
-    buildModalBody(payload),
+    inner,
     ``,
     `</div>`,
     `</dialog>`
   ].join("\n");
-
-  return `${card}\n\n${dialog}`;
 }
 
-// Wraps a collection's card grid in its own collapsible <details> section,
-// labelled via COLLECTION_NAMES. Starts collapsed on both index.md and
-// archive.md -- visitors open whichever collection they actually want to
-// read. `innerHtml` is whatever markers/entries go inside the grid div.
-function buildCollectionSection(slug, innerHtml) {
-  return [
-    `<details class="pt-changelog-collection" markdown="1" data-collection-slug="${slug}">`,
-    `<summary>${collectionLabel(slug)}</summary>`,
-    `<div class="pt-changelog-cards" markdown="1">`,
-    ``,
-    innerHtml,
-    ``,
-    `</div>`,
-    `</details>`
-  ].join("\n");
-}
-
-// Finds `<!-- MARKER:START -->...<!-- MARKER:END -->` (inclusive) inside
-// `content`, returning null if not present.
-function findMarkedBlock(content, start, end) {
-  const startIdx = content.indexOf(start);
-  if (startIdx === -1) return null;
-  const endIdx = content.indexOf(end, startIdx);
-  if (endIdx === -1) return null;
-  return {
-    block: content.slice(startIdx, endIdx + end.length),
-    startIdx,
-    endIdx: endIdx + end.length
-  };
-}
-
-function main() {
+async function main() {
   const payload = readPayload();
-  const slug = payload.collection_slug;
-  if (!slug) {
-    throw new Error("Payload is missing collection_slug");
+  if (!payload.collection_slug) throw new Error("Payload is missing collection_slug");
+  if (payload.collection_slug !== COLLECTION) {
+    console.log(`Ignoring "${payload.collection_slug}": the Changelog page is for Preem Edition only.`);
+    return;
   }
 
-  let indexContent = fs.readFileSync(INDEX_PATH, "utf8");
-  let archiveContent = fs.readFileSync(ARCHIVE_PATH, "utf8");
-
-  const grid = findMarkedBlock(indexContent, CURRENT_GRID_START, CURRENT_GRID_END);
-  if (!grid) {
-    throw new Error("Could not find CHANGELOG:CURRENT markers in changelog/index.md");
+  let content = fs.readFileSync(INDEX_PATH, "utf8").replace(/\r\n/g, "\n");
+  const start = content.indexOf(START);
+  const end = content.indexOf(END);
+  if (start === -1 || end === -1 || !content.includes(PREVIOUS)) {
+    throw new Error("Could not find the CHANGELOG markers in changelog/index.md");
   }
 
-  const { start: entryStart, end: entryEnd } = entryMarkers(slug);
-  const existingEntry = findMarkedBlock(indexContent, entryStart, entryEnd);
+  const old = toCard(content.slice(start + START.length, end).trim(), content);
+  const outline = dueOutline(payload);
+  const mods = await modCount(revisionOf(payload.version));
+  content = content.slice(0, start) + `${START}\n${buildCurrent(payload, mods, outline)}\n` + content.slice(end);
+  content = content.replace(PREVIOUS, () => `${PREVIOUS}\n\n${old}`);
 
-  const dialogId = `changelog-current-${slug}`;
-  const newEntryInner = buildCardAndDialog(payload, dialogId);
-  const newEntryBlock = `${entryStart}\n${newEntryInner}\n${entryEnd}`;
-
-  let archivedEntryForThisSlug = null;
-
-  if (existingEntry) {
-    // This collection already has a card (and therefore already has its own
-    // collapsible section) — pull its old card out to archive, then swap in
-    // the fresh one in the exact same spot. The surrounding <details> for
-    // this collection is untouched.
-    const versionMatch = existingEntry.block.match(/<span class="pt-changelog-card-version">([^<]+)<\/span>/);
-    const oldVersion = versionMatch ? versionMatch[1] : "entry";
-    // Guard against two archived entries ending up with the same id (e.g.
-    // a collection re-posted with an identical version string while
-    // testing) -- that would break click-to-open for whichever one isn't
-    // first, since both a <button> and a <dialog> would share one id.
-    let archiveDialogId = `changelog-${slugify(oldVersion)}`;
-    let suffix = 2;
-    while (archiveContent.includes(`id="${archiveDialogId}"`)) {
-      archiveDialogId = `changelog-${slugify(oldVersion)}-${suffix}`;
-      suffix += 1;
-    }
-
-    let oldInner = existingEntry.block
-      .replace(entryStart, "")
-      .replace(entryEnd, "")
-      .trim();
-    archivedEntryForThisSlug = oldInner.split(dialogId).join(archiveDialogId);
-
-    indexContent =
-      indexContent.slice(0, existingEntry.startIdx) +
-      newEntryBlock +
-      indexContent.slice(existingEntry.endIdx);
-  } else {
-    // First time this collection has posted — it has no section yet, so
-    // build a whole new collapsible section (card grid + this one entry)
-    // and add it to the top of the CURRENT list. Nothing to archive yet.
-    const collectionSection = buildCollectionSection(slug, newEntryBlock);
-    const insertAt = grid.startIdx + CURRENT_GRID_START.length;
-    indexContent =
-      indexContent.slice(0, insertAt) +
-      `\n\n${collectionSection}` +
-      indexContent.slice(insertAt);
-  }
-
-  fs.writeFileSync(INDEX_PATH, indexContent, "utf8");
-
-  if (archivedEntryForThisSlug) {
-    const archiveGrid = findMarkedBlock(archiveContent, ARCHIVE_GRID_START, ARCHIVE_GRID_END);
-    if (!archiveGrid) {
-      throw new Error("Could not find CHANGELOG:ENTRIES markers in changelog/archive.md");
-    }
-
-    const prependMarker = archivePrependMarker(slug);
-    const prependIdx = archiveContent.indexOf(prependMarker);
-
-    if (prependIdx !== -1) {
-      // This collection already has its own archive section — prepend the
-      // newly-retired entry right after its marker, pushing its older
-      // entries down. Every other collection's section is untouched.
-      const insertAt = prependIdx + prependMarker.length;
-      archiveContent =
-        archiveContent.slice(0, insertAt) +
-        `\n\n${archivedEntryForThisSlug}` +
-        archiveContent.slice(insertAt);
-    } else {
-      // First-ever archived entry for this collection — build its
-      // collapsible section (with its own prepend marker for next time)
-      // and add it to the top of the archive list.
-      const sectionInner = `${prependMarker}\n\n${archivedEntryForThisSlug}`;
-      const collectionSection = buildCollectionSection(slug, sectionInner);
-      const insertAt = archiveGrid.startIdx + ARCHIVE_GRID_START.length;
-      archiveContent =
-        archiveContent.slice(0, insertAt) +
-        `\n\n${collectionSection}` +
-        archiveContent.slice(insertAt);
-    }
-
-    fs.writeFileSync(ARCHIVE_PATH, archiveContent, "utf8");
-  }
-
-  const archivedNote = archivedEntryForThisSlug ? "previous entry archived" : "first entry for this collection";
-  console.log(`Changelog updated for "${slug}": "${payload.version}" is now live (${archivedNote}).`);
+  fs.writeFileSync(INDEX_PATH, content, "utf8");
+  // Marked used so the same outline can't go on a second release.
+  if (outline) fs.writeFileSync(HIGHLIGHTS_PATH, `${JSON.stringify({ used: outline.id })}\n`);
+  console.log(`Changelog updated: "${payload.version}" is now live, and the one before is in Previous versions.`);
 }
 
-main();
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

@@ -19,7 +19,7 @@
       .then(function (res) { return res.text(); })
       .then(function (html) {
         var page = new DOMParser().parseFromString(html, "text/html");
-        var card = page.querySelector('[data-pt-changelog-open="changelog-current-buqwx3"] .pt-changelog-card-date');
+        var card = page.querySelector('.pt-changelog-current .pt-changelog-card-date');
         var found = card && /CP2077 ([\d.]+)/.exec(card.textContent);
         return { game: found ? found[1] : null };
       });

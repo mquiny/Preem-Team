@@ -79,7 +79,7 @@ extra_css:
   - stylesheets/backgrounds.css?v=21
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
-  - stylesheets/changelog.css?v=1
+  - stylesheets/changelog.css?v=4
   - stylesheets/showcase.css?v=1
   - stylesheets/issue-viewer.css?v=1
   - stylesheets/streetcred.css?v=1
@@ -111,9 +111,7 @@ nav:
       - Installing and Using RESHADE: guides/reshade.md
       - Adding Personal Mods to Preem Edition: guides/adding_personal_mods.md
   - Community: community/index.md
-  - Changelog:
-      - Current Revision: changelog/index.md
-      - Archived Revisions: changelog/archive.md
+  - Changelog: changelog/index.md
   - FAQ: faq/index.md
   - Showcase:
       - showcase/index.md
@@ -225,4 +223,4 @@ extra_javascript:
   - javascripts/notices.js?v=1
   - javascripts/mod-updates.js?v=4
   - javascripts/health-check.js?v=1
-  - javascripts/header-stats.js?v=1
+  - javascripts/header-stats.js?v=2

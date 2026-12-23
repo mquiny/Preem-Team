@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "Preem Team Bot"
           git config user.email "actions@github.com"
-          git add docs/changelog/index.md docs/changelog/archive.md docs/notices.json
+          git add docs/changelog/index.md docs/notices.json scripts/changelog-highlights.json
           if git diff --cached --quiet; then
             echo "No changelog changes to commit"
             exit 0

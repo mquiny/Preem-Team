@@ -113,7 +113,7 @@ GPUs, or shader cache not yet built.
    first launch, this allows the shader cache to build; subsequent runs
    are smoother.
 2. If stuttering persists, switch to the **"Lite"** variant of the
-   collection mentioned in the [Changelog](../changelog/archive.md).
+   collection mentioned in the [Changelog](../changelog/index.md).
 3. Selectively disable the heaviest ReShade effects (screen-space
    reflections, ray-traced-style filters) via the ReShade overlay
    (default hotkey: `Home`).

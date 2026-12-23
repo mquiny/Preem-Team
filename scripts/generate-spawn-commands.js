@@ -63,8 +63,7 @@ const MANUAL_ENTRIES_PATH = path.join(__dirname, '..', 'docs', 'commands', 'manu
 const MANUAL_EXCLUSIONS_PATH = path.join(__dirname, '..', 'docs', 'commands', 'manual-exclusions.json');
 const HISTORY_PATH = path.join(__dirname, '..', 'docs', 'commands', 'assets', 'mod-history.json');
 const CHANGELOG_PATHS = [
-  path.join(__dirname, '..', 'docs', 'changelog', 'index.md'),
-  path.join(__dirname, '..', 'docs', 'changelog', 'archive.md')
+  path.join(__dirname, '..', 'docs', 'changelog', 'index.md')
 ];
 const DOMAIN = 'cyberpunk2077';
 const NEXUS_API_KEY = process.env.NEXUS_API_KEY;
@@ -349,9 +348,9 @@ function findRevisionForMod(modName) {
     const lines = content.split('\n');
     let currentVersion = null;
     for (const line of lines) {
-      const versionMatch = line.match(/^##\s+(.+)$/);
+      const versionMatch = line.match(/class="pt-meta-rev">(\d+)</);
       if (versionMatch) {
-        currentVersion = versionMatch[1].trim();
+        currentVersion = `Preem Edition-${versionMatch[1]}`;
         continue;
       }
       if (currentVersion && line.includes(modName)) {

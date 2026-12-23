@@ -129,17 +129,19 @@
 /* Section headings inside a changelog popup — Added/Removed get their own
    colour; "Updated" is left alone since h3s are already yellow site-wide
    ([data-md-color-scheme="slate"] .md-typeset h3 in extra.css). */
-.pt-changelog-modal-inner h3.pt-changelog-h-added {
+.pt-changelog-modal-inner h3.pt-changelog-h-added,
+.md-typeset .pt-changelog-current h3.pt-changelog-h-added {
   color: #78ffa0;
   text-shadow: none;
 }
 
-.pt-changelog-modal-inner h3.pt-changelog-h-removed {
+.pt-changelog-modal-inner h3.pt-changelog-h-removed,
+.md-typeset .pt-changelog-current h3.pt-changelog-h-removed {
   color: #ff4d4d;
   text-shadow: none;
 }
 
-/* ---- per-collection collapsible group (index.md + archive.md) ----
+/* ---- per-collection collapsible group ("Previous versions") ----
    Same accordion look as the install steps ([data-pt-steps] / .pt-step in
    steps.css) so the whole site's collapsible sections feel consistent. */
 .pt-changelog-collection {
@@ -172,4 +174,70 @@
 .pt-changelog-collection > .pt-changelog-cards {
   margin: 0;
   padding: 0 1em 1em 1em;
+}
+
+/* The latest release, front and centre. */
+.pt-changelog-current {
+  border: 1px solid rgba(0, 246, 255, 0.25);
+  border-left: 3px solid var(--pt-neon-cyan);
+  border-radius: 0.4rem;
+  margin: 1.2em 0;
+  padding: 0 1.2em 0.4em;
+}
+
+.md-typeset .pt-changelog-current .pt-changelog-card-date {
+  display: none; /* read by the header; the line under the chips shows the same */
+}
+
+/* Previous versions: one slim row each, not a wall of pictures. */
+.md-typeset .pt-changelog-collection > .pt-changelog-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+}
+
+.md-typeset .pt-changelog-collection .pt-changelog-card {
+  width: 100%;
+}
+
+.md-typeset .pt-changelog-collection .pt-changelog-card-thumb {
+  display: none;
+}
+
+.md-typeset .pt-changelog-collection .pt-changelog-card-body {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3em 1em;
+  width: 100%;
+}
+
+.md-typeset .pt-changelog-collection .pt-changelog-card-chips {
+  margin: 0 0 0 auto;
+}
+
+/* The details line, in the same colours as the figures under the header. */
+.md-typeset .pt-changelog-meta b.pt-meta-game { color: #3dff9e; }
+.md-typeset .pt-changelog-meta b.pt-meta-rev { color: #fcee0a; }
+.md-typeset .pt-changelog-meta b.pt-meta-mods { color: #ff4fa8; }
+.md-typeset .pt-changelog-meta b.pt-meta-date { color: #8c9cff; }
+
+/* The written outline of a release, set apart from the mod lists under it. */
+.md-typeset .pt-changelog-outline {
+  background: rgba(0, 246, 255, 0.06);
+  border: 1px solid rgba(0, 246, 255, 0.28);
+  border-radius: 0.4rem;
+  margin: 1.2em 0;
+  padding: 0 1.2em 0.2em;
+}
+
+.md-typeset .pt-changelog-full {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.55);
+  font-family: var(--md-code-font);
+  letter-spacing: 0.08em;
+  margin: 1.6em 0 0;
+  padding-bottom: 0.4em;
+  text-transform: uppercase;
 }

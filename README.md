@@ -35,7 +35,6 @@ docs/
     example_guide.md
   changelog/
     index.md
-    archive.md
     template.md
   faq/
     index.md
