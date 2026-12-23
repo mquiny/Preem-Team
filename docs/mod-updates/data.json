@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:00:15.253Z",
+ "generatedAt": "2026-12-23T11:00:15.676Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 828,
+    "checked": 866,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -5116,9 +5116,39 @@
       }
      ],
      "foundAt": 1798020001251
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 25552,
+      "domain": "cyberpunk2077",
+      "name": "Night City Traffic Overhaul"
+     },
+     "ours": {
+      "id": 169059,
+      "name": "Stronger Siren Lights for vanilla NCPD vehicles",
+      "version": "1.1",
+      "category": "OPTIONAL",
+      "uploaded": 1793060091,
+      "description": "Increases the range of siren lights of vanilla NCPD vehicles to match the ones added to NCTO (replacer)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 169062,
+       "name": "NightCityTrafficOverhaul v2.51 (2.31 and 2.5)",
+       "version": "2.51",
+       "category": "MAIN",
+       "uploaded": 1793060208,
+       "description": "Requires MOD SETTINGS!",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1798023605537
     }
    ],
-   "pushedAt": "2026-12-23T10:00:15.253Z"
+   "pushedAt": "2026-12-23T11:00:15.676Z"
   }
  ]
 }
