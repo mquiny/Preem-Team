@@ -28,6 +28,26 @@
   --pt-notice-tint: rgba(61, 255, 154, 0.1);
 }
 
+.md-typeset .pt-notice--pink {
+  --pt-notice: #ff6ad5;
+  --pt-notice-tint: rgba(255, 106, 213, 0.12);
+}
+
+.md-typeset .pt-notice--orange {
+  --pt-notice: #ff9e2c;
+  --pt-notice-tint: rgba(255, 158, 44, 0.12);
+}
+
+.md-typeset .pt-notice--purple {
+  --pt-notice: #b57bff;
+  --pt-notice-tint: rgba(181, 123, 255, 0.12);
+}
+
+.md-typeset .pt-notice--white {
+  --pt-notice: #e8e8f2;
+  --pt-notice-tint: rgba(232, 232, 242, 0.12);
+}
+
 .md-typeset .pt-notice > .pt-notice-title {
   margin: 0;
   padding: 0.6rem 2.2rem 0.6rem 2rem;

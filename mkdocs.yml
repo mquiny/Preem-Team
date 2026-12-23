@@ -88,7 +88,7 @@ extra_css:
   - stylesheets/config-version-history.css?v=1
   - stylesheets/nav-dropdown.css?v=1
   - stylesheets/feedback.css?v=3
-  - stylesheets/notices.css?v=1
+  - stylesheets/notices.css?v=2
   - stylesheets/mod-updates.css?v=4
   - stylesheets/health-check.css?v=1
   - stylesheets/header-stats.css?v=2
