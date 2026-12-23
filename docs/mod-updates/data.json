@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T04:00:17.183Z",
+ "generatedAt": "2026-12-23T06:00:16.436Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 602,
+    "checked": 682,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -202,7 +202,7 @@
       "version": "1.0.3",
       "category": "MAIN",
       "uploaded": 1793906917,
-      "description": "Minor update - Game versions 2.21 2.3 &amp; 2.31",
+      "description": "Minor update - Game versions 2.21 2.3 & 2.31",
       "mentionsNewVersion": false
      },
      "files": [
@@ -254,45 +254,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797904372174
-     },
-     "mod": {
-      "id": 34353,
-      "domain": "cyberpunk2077",
-      "name": "Photomode UI Improvements"
-     },
-     "ours": {
-      "id": 187977,
-      "name": "PNE 1.3 full expressions",
-      "version": "1.5.2",
-      "category": "ARCHIVED",
-      "uploaded": 1796431683,
-      "description": "Only for xBaebsae's Photomode NPCs Extended 1.3, with the main file: photo mode's expressions on the 14 PNE appearances whose faces differ from PNE 1.0. Don't install it with an older PNE: Judy gets a second face.",
-      "mentionsNewVersion": false
-     },
-     "files": [
-      {
-       "id": 192765,
-       "name": "PhotoModeUIImprovements",
-       "version": "1.5.4",
-       "category": "MAIN",
-       "uploaded": 1797598853,
-       "description": "1.5.4: Tarot cards (Monoline, HUD Dossier); rebuilt Shapes; light boxes and colour swatches on the Lights tab; My images folders; Taunts pack for V (Animations add-on); Full Collision off by default; faster photo mode; fixes.",
-       "mentionsNewVersion": false
-      }
-     ],
-     "foundAt": 1797894000198
-    },
-    {
-     "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797898193718
-     },
+     "status": "auto",
      "mod": {
       "id": 22104,
       "domain": "cyberpunk2077",
@@ -4918,9 +4880,39 @@
       }
      ],
      "foundAt": 1797998405022
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 12490,
+      "domain": "cyberpunk2077",
+      "name": "Nova City 2 (Custom Weather and Lighting - Exposure Overhaul)"
+     },
+     "ours": {
+      "id": 187433,
+      "name": "Nova City",
+      "version": "2.5.1",
+      "category": "OLD_VERSION",
+      "uploaded": 1796320693,
+      "description": "[img]https://i.imgur.com/524Tlgo.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 194629,
+       "name": "Nova City (2.5)",
+       "version": "2.5.2",
+       "category": "MAIN",
+       "uploaded": 1797986081,
+       "description": "[img]https://i.imgur.com/8mddoLt.png[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798005601190
     }
    ],
-   "pushedAt": "2026-12-23T04:00:17.183Z"
+   "pushedAt": "2026-12-23T06:00:16.436Z"
   }
  ]
 }
