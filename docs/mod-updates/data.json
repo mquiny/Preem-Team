@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:00:07.870Z",
+ "generatedAt": "2026-12-23T04:00:17.183Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 564,
+    "checked": 602,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -4822,9 +4822,105 @@
       }
      ],
      "foundAt": 1797994802431
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 22903,
+      "domain": "cyberpunk2077",
+      "name": "Milfgaard ad extended or replaced"
+     },
+     "ours": {
+      "id": 114770,
+      "name": "Milfgaard Advertisement Replacement",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1753294962,
+      "description": "Standalone ad replacer, changes only Milfguard Ad. If you want to make sure it overrides any other ad mod, add 2 or 3 # (hashes) at the beginning of the .archive file name. If it doesn't last resort is many ! (exclamation marks).",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 116997,
+       "name": "Milfgaard Advertisement Extended",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1754776207,
+       "description": "Second option, instead of replacing, add new one! Why replace when u can have both? Neeeeew coooooonteeeeent :)",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797998400643
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 12784,
+      "domain": "cyberpunk2077",
+      "name": "Alternative Phone Icon (2.5 Compatible)"
+     },
+     "ours": {
+      "id": 67182,
+      "name": "LEGACY - Modern Phone Icon - Thin Version",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1707016644,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 67218,
+       "name": "LEGACY - Modern Phone Icon - Thicker Version",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1707051680,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 67351,
+       "name": "LEGACY - Brick Phone Icon - Old School Version",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1707135907,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 167856,
+       "name": "Modern Phone Icon - iPhone Version",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1792771450,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 167857,
+       "name": "Modern Phone Icon - Samsung Version (No Buttons)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1792771481,
+       "description": "",
+       "mentionsNewVersion": false
+      },
+      {
+       "id": 167858,
+       "name": "Modern Phone Icon - Samsung Version (With Buttons)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1792771508,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797998405022
     }
    ],
-   "pushedAt": "2026-12-23T03:00:07.870Z"
+   "pushedAt": "2026-12-23T04:00:17.183Z"
   }
  ]
 }
