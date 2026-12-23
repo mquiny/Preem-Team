@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:00:14.459Z",
+ "generatedAt": "2026-12-23T10:00:15.253Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 791,
+    "checked": 828,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -5086,9 +5086,39 @@
       }
      ],
      "foundAt": 1798016400956
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 29636,
+      "domain": "cyberpunk2077",
+      "name": "Sandevistan QuickMelee And Other Bugs Fixes"
+     },
+     "ours": {
+      "id": 145256,
+      "name": "Sandevistan Aiming Blocked Fix",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1778739172,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 153634,
+       "name": "Sandevistan Preemptive End Fix",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1785158902,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798020001251
     }
    ],
-   "pushedAt": "2026-12-23T09:00:14.459Z"
+   "pushedAt": "2026-12-23T10:00:15.253Z"
   }
  ]
 }
