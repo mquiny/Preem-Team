@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T07:00:14.604Z",
+ "generatedAt": "2026-12-23T09:00:14.459Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 714,
+    "checked": 791,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -924,11 +924,7 @@
     },
     {
      "kind": "retired",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797939808828
-     },
+     "status": "listed",
      "mod": {
       "id": 33326,
       "domain": "cyberpunk2077",
@@ -945,11 +941,11 @@
      },
      "files": [
       {
-       "id": 193869,
+       "id": 194655,
        "name": "SKYFALL LUT 2.0",
-       "version": "2.0",
+       "version": "2.1",
        "category": "MAIN",
-       "uploaded": 1797828054,
+       "uploaded": 1797988908,
        "description": "",
        "mentionsNewVersion": false
       }
@@ -5060,9 +5056,39 @@
       }
      ],
      "foundAt": 1798009206708
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 32656,
+      "domain": "cyberpunk2077",
+      "name": "Road Name Sign Fixes and Additions"
+     },
+     "ours": {
+      "id": 175206,
+      "name": "RoadNameSignFixes DLC",
+      "version": "4",
+      "category": "OLD_VERSION",
+      "uploaded": 1794089955,
+      "description": "Use this file if you have Phantom Liberty installed. !! If updating from version 1, check that \"archive/pc/mod/roadnamesignfixesremovals.xl\" is removed; there should be \"roadnamesignfixesremovals_DLC.xl\" Not compatible with game 2.31 - use mod version 2",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 194576,
+       "name": "RoadNameSignFixes NO DLC",
+       "version": "5",
+       "category": "MAIN",
+       "uploaded": 1797975250,
+       "description": "Use this file if you don't have Phantom Liberty installed !! If updating from version 1, check that \"archive/pc/mod/roadnamesignfixesremovals.xl\" is removed; there should be \"roadnamesignfixesremovals_NODLC.xl\" Game 2.31 -> mod v2 Game 2.5 -> mod v4",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798016400956
     }
    ],
-   "pushedAt": "2026-12-23T07:00:14.604Z"
+   "pushedAt": "2026-12-23T09:00:14.459Z"
   }
  ]
 }
