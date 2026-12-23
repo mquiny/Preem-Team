@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:00:14.722Z",
+ "generatedAt": "2026-12-23T02:00:11.331Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,7 +7,7 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 496,
+    "checked": 528,
     "total": 1071,
     "startedAt": 1797943976286
    },
@@ -4477,9 +4477,129 @@
       }
      ],
      "foundAt": 1797987610790
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 39650,
+      "domain": "cyberpunk2077",
+      "name": "Lanterns Reworked"
+     },
+     "ours": {
+      "id": 183984,
+      "name": "Lanterns Reworked - 2K version",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1795641196,
+      "description": "Copy the contents of the zip file into your Cyberpunk 2077 folder, or install with Vortex.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 183985,
+       "name": "Lanterns Reworked - 4K version",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1795641248,
+       "description": "Copy the contents of the zip file into your Cyberpunk 2077 folder, or install with Vortex.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797991204518
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 27709,
+      "domain": "cyberpunk2077",
+      "name": "The Fifth Element Collection (M-F) (GS) (AXL)"
+     },
+     "ours": {
+      "id": 166642,
+      "name": "Leeloo's Croptop",
+      "version": "1.1.0",
+      "category": "MAIN",
+      "uploaded": 1792233550,
+      "description": "[center][img]https://i.postimg.cc/HW9Nny6t/file-croptop.png[/img][/center]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 166643,
+       "name": "Korben's Tank Top",
+       "version": "1.1.0",
+       "category": "MAIN",
+       "uploaded": 1792233564,
+       "description": "[center][img]https://i.postimg.cc/FzpCBMfd/file-tank.png[/img][/center]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797991205296
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 2592,
+      "domain": "cyberpunk2077",
+      "name": "Limited HUD"
+     },
+     "ours": {
+      "id": 112197,
+      "name": "Limited HUD - Simple HUD Toggle",
+      "version": "2.19.0",
+      "category": "OPTIONAL",
+      "uploaded": 1750848601,
+      "description": "Standalone mod for HUD toggle, by default uses F1 hotkey. Requires redscript, red4ext, Codeware, Input Loader and Mod Settings (optional)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 177960,
+       "name": "Limited HUD",
+       "version": "2.23.2",
+       "category": "MAIN",
+       "uploaded": 1794575534,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797991207178
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 28197,
+      "domain": "cyberpunk2077",
+      "name": "Look Back - Female Pose Pack"
+     },
+     "ours": {
+      "id": 139587,
+      "name": "Look Back - PM",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1773501307,
+      "description": "[img]https://cdn.imgchest.com/files/651bb27f27bf.png[/img]",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 139588,
+       "name": "Look Back - AMM",
+       "version": "1.0",
+       "category": "MAIN",
+       "uploaded": 1773501351,
+       "description": "[img]https://cdn.imgchest.com/files/860692607bcf.png[/img]",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1797991207390
     }
    ],
-   "pushedAt": "2026-12-23T01:00:14.722Z"
+   "pushedAt": "2026-12-23T02:00:11.331Z"
   }
  ]
 }
