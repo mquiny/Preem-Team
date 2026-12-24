@@ -20,6 +20,13 @@ gets featured here automatically once it either picks up reactions from
 
 <div class="grid cards" markdown="1">
 
+<!-- SHOWCASE:ENTRY:1585731384733868245:START -->
+-   ![Screenshot posted by waitwhat0204 in #🌄┃preem-gallery](assets/1585731384733868245.jpg)
+    **Playing around with lf and charli. The photo mode is really cool I want to master it as idk what the mods can really do. Test shot of my V.**
+    *Posted by `waitwhat0204` in #🌄┃preem-gallery*
+    [View original post](https://discord.com/channels/1543366600525217802/1543381631073525850/1585731384733868245)
+<!-- SHOWCASE:ENTRY:1585731384733868245:END -->
+
 <!-- SHOWCASE:ENTRY:1584759053626769429:START -->
 -   ![Screenshot posted by emilykaldwin in #🌄┃preem-gallery](assets/1584759053626769429.png)
     **A photodump experiment**
