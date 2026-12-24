@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T18:00:00.706Z",
+ "generatedAt": "2026-12-24T23:00:09.701Z",
  "collections": [
   {
    "slug": "buqwx3",
    "display": "Preem Edition",
-   "completedAt": "2026-12-23T18:00:00.514Z",
+   "completedAt": "2026-12-24T23:00:09.495Z",
    "checked": 1071,
-   "upToDate": 987,
+   "upToDate": 975,
    "outdated": [
     {
      "id": 3850,
@@ -21,6 +21,13 @@
      "name": "Always First Equip",
      "ours": "2.2.2",
      "latest": "2.2.3"
+    },
+    {
+     "id": 26674,
+     "domain": "cyberpunk2077",
+     "name": "Apartment Toys",
+     "ours": "1.2.1",
+     "latest": "1.2.2"
     },
     {
      "id": 4198,
@@ -219,6 +226,20 @@
      "latest": "1.0.1"
     },
     {
+     "id": 40639,
+     "domain": "cyberpunk2077",
+     "name": "General Dynamics RM277 (WWCM)",
+     "ours": "1.0.1",
+     "latest": "1.0.2"
+    },
+    {
+     "id": 34191,
+     "domain": "cyberpunk2077",
+     "name": "Gepard M6 Lynx (WWCM)",
+     "ours": "1.1.1",
+     "latest": "1.1.2"
+    },
+    {
      "id": 40659,
      "domain": "cyberpunk2077",
      "name": "GPS improvements - Faster not shorter navigation",
@@ -287,6 +308,20 @@
      "name": "Input Loader",
      "ours": "0.2.6",
      "latest": "0.2.7"
+    },
+    {
+     "id": 4508,
+     "domain": "cyberpunk2077",
+     "name": "Judy Romanced Enhanced",
+     "ours": "2.4.3",
+     "latest": "2.4.4"
+    },
+    {
+     "id": 4990,
+     "domain": "cyberpunk2077",
+     "name": "Kerry Romanced Enhanced",
+     "ours": "2.2.2",
+     "latest": "2.2.3"
     },
     {
      "id": 14948,
@@ -373,11 +408,18 @@
      "latest": "1.0.6"
     },
     {
+     "id": 34521,
+     "domain": "cyberpunk2077",
+     "name": "Mossberg 590 (WWCM)",
+     "ours": "1.1.1",
+     "latest": "1.1.2"
+    },
+    {
      "id": 31402,
      "domain": "cyberpunk2077",
      "name": "Much Better AI",
      "ours": "3.3.1",
-     "latest": "3.31.2"
+     "latest": "3.4.1"
     },
     {
      "id": 38736,
@@ -398,7 +440,14 @@
      "domain": "cyberpunk2077",
      "name": "Nova City 2 (Custom Weather and Lighting - Exposure Overhaul)",
      "ours": "2.5.1",
-     "latest": "2.6.0"
+     "latest": "2.6.1"
+    },
+    {
+     "id": 29190,
+     "domain": "cyberpunk2077",
+     "name": "Nova Optics (Gameplay ENV Tuning with Vehicle Exposure Fix)",
+     "ours": "1.4.2",
+     "latest": "1.5.0"
     },
     {
      "id": 4626,
@@ -478,6 +527,13 @@
      "latest": "1.6.0"
     },
     {
+     "id": 4870,
+     "domain": "cyberpunk2077",
+     "name": "River Romanced Enhanced",
+     "ours": "2.7.1",
+     "latest": "2.7.2"
+    },
+    {
      "id": 32656,
      "domain": "cyberpunk2077",
      "name": "Road Name Sign Fixes and Additions",
@@ -499,6 +555,20 @@
      "latest": "1.3.0"
     },
     {
+     "id": 34522,
+     "domain": "cyberpunk2077",
+     "name": "Scorpion EVO 4 (WWCM)",
+     "ours": "1.1.1",
+     "latest": "1.1.2"
+    },
+    {
+     "id": 34193,
+     "domain": "cyberpunk2077",
+     "name": "SIG M7 Spear (WWCM)",
+     "ours": "1.1.3",
+     "latest": "1.1.4"
+    },
+    {
      "id": 40555,
      "domain": "cyberpunk2077",
      "name": "Snowfall",
@@ -513,11 +583,18 @@
      "latest": "1.0.1"
     },
     {
+     "id": 34592,
+     "domain": "cyberpunk2077",
+     "name": "The Grid (Custom Street Light Hours - Weather Effects - Blackouts)",
+     "ours": "1.0.1",
+     "latest": "1.1.1"
+    },
+    {
      "id": 37031,
      "domain": "cyberpunk2077",
      "name": "Torrent (Rain - Snow - Water - Lightning)",
      "ours": "1.5.0",
-     "latest": "1.5.1"
+     "latest": "1.6.0"
     },
     {
      "id": 28873,
@@ -562,6 +639,13 @@
      "latest": "3.0.1"
     },
     {
+     "id": 30021,
+     "domain": "cyberpunk2077",
+     "name": "Veegee Shop 4",
+     "ours": "1.1.7",
+     "latest": "1.1.8"
+    },
+    {
      "id": 4454,
      "domain": "cyberpunk2077",
      "name": "Virtual Car Dealer",
@@ -573,7 +657,7 @@
      "domain": "cyberpunk2077",
      "name": "Weapon Core Mod (WWCM)",
      "ours": "1.1.6",
-     "latest": "1.1.9"
+     "latest": "1.2.0-hotfix"
     },
     {
      "id": 26589,
