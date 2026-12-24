@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:01:04.301Z",
+ "generatedAt": "2026-12-24T23:00:07.567Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5280,9 +5280,39 @@
       }
      ],
      "foundAt": 1798023605537
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 34195,
+      "domain": "cyberpunk2077",
+      "name": "Weapon Core Mod (WWCM)"
+     },
+     "ours": {
+      "id": 188478,
+      "name": "WWCM 1.1.6 Redscript",
+      "version": "1.1.6",
+      "category": "OLD_VERSION",
+      "uploaded": 1796515672,
+      "description": "fire mode / stock motion fix",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 195277,
+       "name": "WeaponCoreMod 1.2.0-hotfix",
+       "version": "1.2.0-hotfix",
+       "category": "MAIN",
+       "uploaded": 1798150789,
+       "description": "Motion bug fix. Adds laser / light keys and fire selector motion support for weapons that use them.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798153206838
     }
    ],
-   "pushedAt": "2026-12-23T17:01:04.301Z"
+   "pushedAt": "2026-12-24T23:00:07.567Z"
   }
  ]
 }
