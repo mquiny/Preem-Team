@@ -29,6 +29,75 @@ hide:
 
 <p class="pt-changelog-meta">Game Version <b class="pt-meta-game">2.51</b> · Revision <b class="pt-meta-rev">36</b> · Mods <b class="pt-meta-mods">1,242</b> · Released: <b class="pt-meta-date">2026-12-25</b></p>
 
+<div class="pt-changelog-outline" markdown="1">
+
+### 🔥 Preem Edition: Revision 36 🔥
+
+**This is a huge update, and no new save is needed.**
+
+**We strongly recommend a [nuclear install](../guides/nuclear_install.md) so all configs can install properly.**
+
+#### 🆕 What's new
+
+- **ECC** - ECC has been added to help expand how you can customize your V, you can also customize NPCs as well, this includes changing their bodies.
+- **Skyfall Dive** - Adds new diving, gliding and landing mechanics and animations inspired by Ghost in the Shell.
+- **Clothing** - This update brings a ton of new outfits for you to try on. Check them out in the Atelier
+- **LizziesBD is back** - Watch a braindance from a catalog at Lizzie's Bar. Spend time (bar, hangouts, ...) in BD with known favorite characters or just relax in zen and other BDs. Don't imagine it, feel it.
+- **Character creation** - Giving you more control on how to create your V, additional Piercings, more cool cyberware, tons of new hairstyles, and some awesome tattoos to help your V stand out from the crowd
+- **Weapons** - (WZ.55, Desert Eagle, Steyr AUG, Valentinos Cache), We have expanded the weapons available in Preem Edition, all have been handpicked for balance, so no gun will ever feel too overpowering.
+- **Ferris Wheel Enhanced** - Lets V ride the Pacifica Ferris Wheel! So now you can ride both attractions (Rollercoaster and Ferris Wheel), with the LizziesBD mod, you can even choose who you want to join you on the Rollercoaster.
+- **Immersive Air Traffic** - Sends more AVs on the sky, up to density 10, with stacked lanes, varied speeds and fly patterns, and mixed looks. Current Preem Edition default is set to 2
+- **Hardcore Recoil** - Overhauls gunplay into a tactical-inspired shooting model, designed to make firefights tense and rewarding. If you want a challenge that respects your FPS and aiming skill, this is the one
+- **Aerial Slide** - Press Crouch in the air and V slides before touching the ground, then lands in the slide at full speed. Air dash out of the slide, and get the dash back when the slide touches the ground.
+- **Device Quickhack** - Makes almost every device in Night City worth hacking. 21 kinds of devices and 8 tactical hacks, 5 of them made by CDPR but never put on a cyberdeck.
+- **Quickhack Target Preview** - Preview who your quickhacks can reach: blast radius, chain/spread targets, distract, lures and backup calls. Vanilla style.
+- **Panam Palmer** - A full rework of Panam's body and outfits, made to look natural up close and to hold that look at any distance, for all you Panam Enjoyer lovers.
+- **Judy Stan** - A full rework of Judy's body and outfits, made to look natural up close and to hold that look at any distance, for all you Judy Stan lovers.
+
+#### 🛠️ QOL
+
+- **Readable Shards** - Improves the readability of shards.
+- **ThreadSwap** - Immersive outfit switching at apartment wardrobes and open car trunks, plus towels at mirrors and temporary motorcycle helmets. Includes keyword-based outfit rotation, optional fade to black and clothing sounds.
+- **Weapon Misalignment Fix** - Fixes the gun sitting too low and too close in hip fire after V gets knocked down and only reload a save can fix.
+- **TwinTone Expanded** - Expand your TwinTone collection to 64 generic and 32 unique paint schemes per vehicle model.
+
+#### 🔫 More Immersive Features
+
+- **Immersive Vending Machines** - Adds animated ads to Night City's vending machines, gives many of them food and drinks that match their ads, and fixes a few immersion-breaking issues.
+- **Immersive Door Opening** - Press or hold F at a door and V opens it herself: a quick touch, a kick, a knock or a hand on the door, with effects you pick.
+
+And many many more.
+
+#### 💡 Snow was disabled this revision
+
+Snow was disabled in this update, as it had a bigger impact on performance than we'd like. If you wish to re-enable snow, simply re-install the [snowfall mod](https://www.nexusmods.com/cyberpunk2077/mods/40555).
+
+#### 🔧 Other changes
+
+**What's been updated**
+
+- All Core Framework mods updated to 2.51
+- Zenitex is back, and we have included his Store located in City Center
+- Kiroshi Optics - Deep Scan Protocol, has been re-added
+- Sonara has been updated to use AudioXL, so it has been added back
+
+**⚙️ Config Changes**
+
+Complete rewrite of the config files - Will do a deeper breakdown in the coming days. (This is why we recommend a [nuclear install](../guides/nuclear_install.md) this time round)
+
+**🚨 Note regarding presets**
+
+ECC uses its own preset system, ACU presets that are currently in the collection do not support ECC as of yet. If you wish to use a preset included with Preem Edition, simply disable ECC ([Extended Character Creation](https://www.nexusmods.com/cyberpunk2077/mods/39232)), and install [ACU - Character Preset Manager](https://www.nexusmods.com/cyberpunk2077/mods/3850), then once in game you can load the preset, finish creating your V, then save the game (which will save the character), and then follow the steps in reverse to re-add ECC.
+
+**❌ Preventing Game Updates**
+
+Don't forget after updating to follow the steps in [our downgrading guide](../guides/downgrading.md) on how to prevent Steam/GOG/Epic (especially Epic) from updating your game if a future update comes out, this will help ensure your game and collection still runs if we get another surprise update.
+
+</div>
+
+<details class="pt-changelog-full-list" markdown="1">
+<summary>Full mod changes</summary>
+
 ### Added {: .pt-changelog-h-added }
 
 - [Actually Fast Travel](https://www.nexusmods.com/cyberpunk2077/mods/41810) (v1.0.0)
@@ -289,6 +358,8 @@ hide:
 - [Unique V Body Rig Framework - ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/29927) (v1)
 - [V Focus - Zoom Pan Tilt Rotate V in Inventory Wardrobe CC VA](https://www.nexusmods.com/cyberpunk2077/mods/33527) (v2.0.6)
 - [VTK Textures for Judy](https://www.nexusmods.com/cyberpunk2077/mods/18006) (v1.7)
+
+</details>
 
 </div>
 <!-- CHANGELOG:CURRENT:ENTRY:buqwx3:END -->

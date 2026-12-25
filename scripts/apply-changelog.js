@@ -152,11 +152,15 @@ function buildModalBody(payload, mods, outline) {
   body += `${buildMeta(payload, mods)}\n\n`;
   if (outline) {
     body += `<div class="pt-changelog-outline" markdown="1">\n\n${outline.markdown}\n\n</div>\n\n`;
-    body += `<p class="pt-changelog-full">Full mod changes</p>\n\n`;
   }
-  body += buildSection("Added", payload.added_items, "pt-changelog-h-added");
-  body += buildSection("Updated", payload.updated_items, null);
-  body += buildSection("Removed", payload.removed_items, "pt-changelog-h-removed");
+  const lists =
+    buildSection("Added", payload.added_items, "pt-changelog-h-added") +
+    buildSection("Updated", payload.updated_items, null) +
+    buildSection("Removed", payload.removed_items, "pt-changelog-h-removed");
+  // Under a written outline the mod lists are folded away until asked for.
+  body += outline && lists
+    ? `<details class="pt-changelog-full-list" markdown="1">\n<summary>Full mod changes</summary>\n\n${lists}</details>`
+    : lists;
   return body.trim();
 }
 
