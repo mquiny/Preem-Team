@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:00:07.830Z",
+ "generatedAt": "2026-12-25T10:00:07.822Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5336,9 +5336,69 @@
       }
      ],
      "foundAt": 1798185608732
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 17226,
+      "domain": "cyberpunk2077",
+      "name": "Better Eye Shadow Mask"
+     },
+     "ours": {
+      "id": 149417,
+      "name": "Better Eye Shadow Mask - Realistic",
+      "version": "1.2",
+      "category": "MAIN",
+      "uploaded": 1782116606,
+      "description": "Unpack only one .zip at the time to Cyberpunk folder. Read the description to know the difference between the versions.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 150032,
+       "name": "Better Eye Shadow Mask - BigEyes Half",
+       "version": "1.2",
+       "category": "MAIN",
+       "uploaded": 1782555818,
+       "description": "Unpack only one .zip at the time to Cyberpunk folder. Read the description to know the difference between the versions.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798192806860
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 17226,
+      "domain": "cyberpunk2077",
+      "name": "Better Eye Shadow Mask"
+     },
+     "ours": {
+      "id": 149417,
+      "name": "Better Eye Shadow Mask - Realistic",
+      "version": "1.2",
+      "category": "MAIN",
+      "uploaded": 1782116606,
+      "description": "Unpack only one .zip at the time to Cyberpunk folder. Read the description to know the difference between the versions.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 150033,
+       "name": "Better Eye Shadow Mask - BigEyes Full",
+       "version": "1.2",
+       "category": "MAIN",
+       "uploaded": 1782555909,
+       "description": "Unpack only one .zip at the time to Cyberpunk folder. Read the description to know the difference between the versions.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798192807266
     }
    ],
-   "pushedAt": "2026-12-25T09:00:07.830Z"
+   "pushedAt": "2026-12-25T10:00:07.822Z"
   }
  ]
 }
