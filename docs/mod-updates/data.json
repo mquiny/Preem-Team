@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:00:07.567Z",
+ "generatedAt": "2026-12-25T08:00:09.354Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -8,7 +8,7 @@
    "scan": {
     "complete": true,
     "checked": 1066,
-    "total": 1071,
+    "total": 1161,
     "startedAt": 1797943976286
    },
    "items": [
@@ -5310,9 +5310,39 @@
       }
      ],
      "foundAt": 1798153206838
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 41020,
+      "domain": "cyberpunk2077",
+      "name": "Ariadne Crate Fix"
+     },
+     "ours": {
+      "id": 189810,
+      "name": "Ariadne Crate Fix",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1796839405,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 190670,
+       "name": "H10 Reward Crates Fix",
+       "version": "1.0.1",
+       "category": "MAIN",
+       "uploaded": 1797097534,
+       "description": "Removes Meredith/Gilchrist's crate, Mr. Hands' crate and the Roach Race box after you loot them.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798185608732
     }
    ],
-   "pushedAt": "2026-12-24T23:00:07.567Z"
+   "pushedAt": "2026-12-25T08:00:09.354Z"
   }
  ]
 }
