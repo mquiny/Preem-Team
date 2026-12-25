@@ -79,7 +79,7 @@ extra_css:
   - stylesheets/backgrounds.css?v=21
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
-  - stylesheets/changelog.css?v=6
+  - stylesheets/changelog.css?v=7
   - stylesheets/showcase.css?v=1
   - stylesheets/issue-viewer.css?v=1
   - stylesheets/streetcred.css?v=1

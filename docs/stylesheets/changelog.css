@@ -232,35 +232,66 @@
   padding: 0 1.2em 0.2em;
 }
 
-/* The mod lists under an outline, closed until asked for. */
+/* The mod lists under an outline, closed until asked for. The bar is drawn as
+   a button, saying what a click does, so it isn't taken for an empty box. */
 .md-typeset details.pt-changelog-full-list {
   background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 2px solid var(--pt-neon-cyan);
   border-radius: 0.4rem;
-  box-shadow: none;
+  box-shadow: 0 0 12px rgba(0, 246, 255, 0.25);
   font-size: inherit;
   margin: 1.2em 0;
   padding: 0 1.2em;
 }
 
 .md-typeset details.pt-changelog-full-list > summary {
-  background: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6em;
+  background: rgba(0, 246, 255, 0.12);
   cursor: pointer;
-  display: list-item;
-  list-style: disclosure-closed inside;
+  list-style: none;
   margin: 0 -1.2em;
-  padding: 0.75em 1.2em;
+  padding: 0.9em 1.2em;
   font-family: var(--md-code-font);
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--pt-neon-cyan);
 }
 
-.md-typeset details.pt-changelog-full-list > summary::before,
-.md-typeset details.pt-changelog-full-list > summary::after {
+.md-typeset details.pt-changelog-full-list > summary:hover,
+.md-typeset details.pt-changelog-full-list > summary:focus-visible {
+  background: rgba(0, 246, 255, 0.22);
+}
+
+.md-typeset details.pt-changelog-full-list > summary::-webkit-details-marker {
   display: none;
 }
 
-.md-typeset details.pt-changelog-full-list[open] > summary {
-  list-style-type: disclosure-open;
+.md-typeset details.pt-changelog-full-list > summary::before {
+  display: none;
+}
+
+/* The button on the right of the bar. */
+.md-typeset details.pt-changelog-full-list > summary::after {
+  content: "Click to show ▼";
+  position: static;
+  transform: none;
+  width: auto;
+  height: auto;
+  -webkit-mask: none;
+  mask: none;
+  background: var(--pt-neon-cyan);
+  border-radius: 0.3rem;
+  color: #0b0f16;
+  padding: 0.3em 0.8em;
+  letter-spacing: 0.04em;
+}
+
+.md-typeset details.pt-changelog-full-list[open] > summary::after {
+  content: "Click to hide ▲";
+  transform: none;
 }

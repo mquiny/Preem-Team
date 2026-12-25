@@ -68,10 +68,6 @@ hide:
 
 And many many more.
 
-#### 💡 Snow was disabled this revision
-
-Snow was disabled in this update, as it had a bigger impact on performance than we'd like. If you wish to re-enable snow, simply re-install the [snowfall mod](https://www.nexusmods.com/cyberpunk2077/mods/40555).
-
 #### 🔧 Other changes
 
 **What's been updated**
@@ -88,6 +84,10 @@ Complete rewrite of the config files - Will do a deeper breakdown in the coming 
 **🚨 Note regarding presets**
 
 ECC uses its own preset system, ACU presets that are currently in the collection do not support ECC as of yet. If you wish to use a preset included with Preem Edition, simply disable ECC ([Extended Character Creation](https://www.nexusmods.com/cyberpunk2077/mods/39232)), and install [ACU - Character Preset Manager](https://www.nexusmods.com/cyberpunk2077/mods/3850), then once in game you can load the preset, finish creating your V, then save the game (which will save the character), and then follow the steps in reverse to re-add ECC.
+
+**💡 Snow was disabled this revision**
+
+Snow was disabled in this update, as it had a bigger impact on performance than we'd like. If you wish to re-enable snow, simply re-install the [snowfall mod](https://www.nexusmods.com/cyberpunk2077/mods/40555).
 
 **❌ Preventing Game Updates**
 
