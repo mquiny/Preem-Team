@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:00:08.705Z",
+ "generatedAt": "2026-12-25T14:00:10.002Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -3682,11 +3682,7 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797976474546
-     },
+     "status": "auto",
      "mod": {
       "id": 37530,
       "domain": "cyberpunk2077",
@@ -3716,11 +3712,7 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797976467712
-     },
+     "status": "auto",
      "mod": {
       "id": 36738,
       "domain": "cyberpunk2077",
@@ -5384,9 +5376,69 @@
       }
      ],
      "foundAt": 1798192807266
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 11077,
+      "domain": "cyberpunk2077",
+      "name": "Lizzie's Braindances"
+     },
+     "ours": {
+      "id": 169704,
+      "name": "Dark Future mod features",
+      "version": "3.20.2",
+      "category": "OPTIONAL",
+      "uploaded": 1793144447,
+      "description": "Adds features for Dark Future mod. After watching a BD it restores random amount of energy (20 - 40) and nerve (20 - 80). Will be expanded in future updates.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 193125,
+       "name": "Lizzie's Braindances - game version 2.5",
+       "version": "3.27",
+       "category": "MAIN",
+       "uploaded": 1797677256,
+       "description": "Read install instructions on Description tab.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798207208424
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 11077,
+      "domain": "cyberpunk2077",
+      "name": "Lizzie's Braindances"
+     },
+     "ours": {
+      "id": 169704,
+      "name": "Dark Future mod features",
+      "version": "3.20.2",
+      "category": "OPTIONAL",
+      "uploaded": 1793144447,
+      "description": "Adds features for Dark Future mod. After watching a BD it restores random amount of energy (20 - 40) and nerve (20 - 80). Will be expanded in future updates.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 193126,
+       "name": "Lizzie's Braindances - Customer's Guide",
+       "version": "3.27",
+       "category": "MAIN",
+       "uploaded": 1797677266,
+       "description": "Contains detailed description of every feature of this mod. It's more up to date than description on this page.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798207208876
     }
    ],
-   "pushedAt": "2026-12-25T13:00:08.705Z"
+   "pushedAt": "2026-12-25T14:00:10.002Z"
   }
  ]
 }
