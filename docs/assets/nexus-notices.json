@@ -1,6 +1,13 @@
 {
   "images": [
     {
+      "id": "nx-5420bec360",
+      "file": "docs/assets/nexus/nx-5420bec360.png",
+      "name": "Preem Edition is now 2.51 Compatible",
+      "link": "https://preem.team/installation/updating_cpe_collection/",
+      "v": 1798176344002
+    },
+    {
       "id": "nx-4517554459",
       "file": "docs/assets/nexus/nx-4517554459.png",
       "name": "Preem Edition is nearly ready for 2.51.",
