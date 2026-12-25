@@ -20,6 +20,13 @@ gets featured here automatically once it either picks up reactions from
 
 <div class="grid cards" markdown="1">
 
+<!-- SHOWCASE:ENTRY:1586077651469082806:START -->
+-   ![Screenshot posted by deku202 in #🌄┃preem-gallery](assets/1586077651469082806.png)
+    **Showcase submission**
+    *Posted by `deku202` in #🌄┃preem-gallery*
+    [View original post](https://discord.com/channels/1543366600525217802/1543381631073525850/1586077651469082806)
+<!-- SHOWCASE:ENTRY:1586077651469082806:END -->
+
 <!-- SHOWCASE:ENTRY:1585576613419024386:START -->
 -   ![Screenshot posted by pauljongun in #🌄┃preem-gallery](assets/1585576613419024386.png)
     **sorry if it was too much of a dump but if you guys have any tips on anything it would be appreciated I'm trying to get better at em**
