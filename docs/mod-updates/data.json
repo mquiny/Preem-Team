@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:00:09.660Z",
+ "generatedAt": "2026-12-25T18:00:11.961Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -4101,11 +4101,7 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1798043842620
-     },
+     "status": "auto",
      "mod": {
       "id": 20588,
       "domain": "cyberpunk2077",
@@ -4135,11 +4131,7 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1798043844204
-     },
+     "status": "auto",
      "mod": {
       "id": 27040,
       "domain": "cyberpunk2077",
@@ -5415,9 +5407,39 @@
       }
      ],
      "foundAt": 1798207208876
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 25613,
+      "domain": "cyberpunk2077",
+      "name": "Vectors of Joi"
+     },
+     "ours": {
+      "id": 185997,
+      "name": "Joi_girlmask_no_logo",
+      "version": "3.2",
+      "category": "MAIN",
+      "uploaded": 1796050987,
+      "description": "Joi in blue, no logo",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 195596,
+       "name": "Joi_girlmask (video vector board) (blue)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1798210073,
+       "description": "short clip of Joi posing hand to chin, native board color (blue)",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798221611224
     }
    ],
-   "pushedAt": "2026-12-25T17:00:09.660Z"
+   "pushedAt": "2026-12-25T18:00:11.961Z"
   }
  ]
 }
