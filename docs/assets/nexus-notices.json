@@ -6,13 +6,6 @@
       "name": "Preem Edition is now 2.51 Compatible",
       "link": "https://preem.team/installation/updating_cpe_collection/",
       "v": 1798176344002
-    },
-    {
-      "id": "nx-glamdoc",
-      "name": "Known issue: Glamdoc menus not working",
-      "link": "",
-      "file": "docs/assets/nexus_notice_glamdoc.png",
-      "v": 1
     }
   ]
 }
