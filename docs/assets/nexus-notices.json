@@ -8,13 +8,6 @@
       "v": 1798176344002
     },
     {
-      "id": "nx-takemura",
-      "name": "Known issue: stuck waiting for a phone call",
-      "link": "",
-      "file": "docs/assets/nexus_notice_takemura.png",
-      "v": 1
-    },
-    {
       "id": "nx-glamdoc",
       "name": "Known issue: Glamdoc menus not working",
       "link": "",
