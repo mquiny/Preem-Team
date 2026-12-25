@@ -23,43 +23,6 @@ hide:
 
 <p class="pt-changelog-card-date">2026-12-25 · CP2077 2.51</p>
 
-<span class="pt-chip pt-chip--updated">Updated</span>
-
-<p class="pt-changelog-meta">Game Version <b class="pt-meta-game">2.51</b> · Revision <b class="pt-meta-rev">38</b> · Mods <b class="pt-meta-mods">1,241</b> · Released: <b class="pt-meta-date">2026-12-25</b></p>
-
-### Updated
-
-- [Miscellaneous cyberware stat fixes](https://www.nexusmods.com/cyberpunk2077/mods/37384) (v2.0.2 → v2.0.3)
-- [Preem Edition Config](https://www.nexusmods.com/cyberpunk2077/mods/33680) (v1.30 → v1.31)
-
-</div>
-<!-- CHANGELOG:CURRENT:ENTRY:buqwx3:END -->
-<!-- CHANGELOG:CURRENT:END -->
-
-<details class="pt-changelog-collection" markdown="1" data-collection-slug="buqwx3">
-<summary>Previous versions</summary>
-<div class="pt-changelog-cards" markdown="1">
-
-<!-- CHANGELOG:ARCHIVE:buqwx3:PREPEND_HERE -->
-
-<button type="button" class="pt-changelog-card" data-pt-changelog-open="changelog-preem-edition-36">
-<img class="pt-changelog-card-thumb" src="assets/preem_edition.webp" alt="">
-<span class="pt-changelog-card-body">
-<span class="pt-changelog-card-version">Preem Edition-36</span>
-<span class="pt-changelog-card-date">2026-12-25 · CP2077 2.51</span>
-<span class="pt-changelog-card-chips"><span class="pt-chip pt-chip--added">Added</span>
-<span class="pt-chip pt-chip--updated">Updated</span>
-<span class="pt-chip pt-chip--removed">Removed</span></span>
-</span>
-</button>
-
-<dialog class="pt-changelog-modal" id="changelog-preem-edition-36" markdown="1">
-<div class="pt-changelog-modal-inner" markdown="1">
-
-<button type="button" class="pt-changelog-modal-close" data-pt-changelog-close aria-label="Close changelog">×</button>
-
-## Preem Edition
-
 <span class="pt-chip pt-chip--added">Added</span>
 <span class="pt-chip pt-chip--updated">Updated</span>
 <span class="pt-chip pt-chip--removed">Removed</span>
@@ -326,6 +289,68 @@ hide:
 - [Unique V Body Rig Framework - ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/29927) (v1)
 - [V Focus - Zoom Pan Tilt Rotate V in Inventory Wardrobe CC VA](https://www.nexusmods.com/cyberpunk2077/mods/33527) (v2.0.6)
 - [VTK Textures for Judy](https://www.nexusmods.com/cyberpunk2077/mods/18006) (v1.7)
+
+</div>
+<!-- CHANGELOG:CURRENT:ENTRY:buqwx3:END -->
+<!-- CHANGELOG:CURRENT:END -->
+
+<details class="pt-changelog-collection" markdown="1" data-collection-slug="buqwx3">
+<summary>Previous versions</summary>
+<div class="pt-changelog-cards" markdown="1">
+
+<!-- CHANGELOG:ARCHIVE:buqwx3:PREPEND_HERE -->
+
+<button type="button" class="pt-changelog-card" data-pt-changelog-open="changelog-preem-edition-38">
+<img class="pt-changelog-card-thumb" src="assets/preem_edition.webp" alt="">
+<span class="pt-changelog-card-body">
+<span class="pt-changelog-card-version">Preem Edition-38</span>
+<span class="pt-changelog-card-date">2026-12-25 · CP2077 2.51</span>
+<span class="pt-changelog-card-chips"><span class="pt-chip pt-chip--updated">Updated</span></span>
+</span>
+</button>
+
+<dialog class="pt-changelog-modal" id="changelog-preem-edition-38" markdown="1">
+<div class="pt-changelog-modal-inner" markdown="1">
+
+<button type="button" class="pt-changelog-modal-close" data-pt-changelog-close aria-label="Close changelog">×</button>
+
+## Preem Edition
+
+<span class="pt-chip pt-chip--updated">Updated</span>
+
+<p class="pt-changelog-meta">Game Version <b class="pt-meta-game">2.51</b> · Revision <b class="pt-meta-rev">38</b> · Mods <b class="pt-meta-mods">1,241</b> · Released: <b class="pt-meta-date">2026-12-25</b></p>
+
+### Updated
+
+- [Miscellaneous cyberware stat fixes](https://www.nexusmods.com/cyberpunk2077/mods/37384) (v2.0.2 → v2.0.3)
+- [Preem Edition Config](https://www.nexusmods.com/cyberpunk2077/mods/33680) (v1.30 → v1.31)
+
+</div>
+</dialog>
+
+<button type="button" class="pt-changelog-card" data-pt-changelog-open="changelog-preem-edition-37">
+<img class="pt-changelog-card-thumb" src="assets/preem_edition.webp" alt="">
+<span class="pt-changelog-card-body">
+<span class="pt-changelog-card-version">Preem Edition-37</span>
+<span class="pt-changelog-card-date">2026-12-25 · CP2077 2.51</span>
+<span class="pt-changelog-card-chips"><span class="pt-chip pt-chip--removed">Removed</span></span>
+</span>
+</button>
+
+<dialog class="pt-changelog-modal" id="changelog-preem-edition-37" markdown="1">
+<div class="pt-changelog-modal-inner" markdown="1">
+
+<button type="button" class="pt-changelog-modal-close" data-pt-changelog-close aria-label="Close changelog">×</button>
+
+## Preem Edition
+
+<span class="pt-chip pt-chip--removed">Removed</span>
+
+<p class="pt-changelog-meta">Game Version <b class="pt-meta-game">2.51</b> · Revision <b class="pt-meta-rev">37</b> · Mods <b class="pt-meta-mods">1,241</b> · Released: <b class="pt-meta-date">2026-12-25</b></p>
+
+### Removed {: .pt-changelog-h-removed }
+
+- [Advanced Crash Reporter](https://www.nexusmods.com/cyberpunk2077/mods/34403) (v1.9.0)
 
 </div>
 </dialog>
