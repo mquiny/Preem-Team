@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:00:08.338Z",
+ "generatedAt": "2026-12-25T17:00:09.660Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -4088,15 +4088,6 @@
      },
      "files": [
       {
-       "id": 189545,
-       "name": "Iconic Boar Carver (2.51)",
-       "version": "1.1.0",
-       "category": "MAIN",
-       "uploaded": 1796751315,
-       "description": "Boar Carver with weaken and make target prone to dismemberment abilities.",
-       "mentionsNewVersion": true
-      },
-      {
        "id": 189546,
        "name": "Iconic Boar Carver - Mod Slots",
        "version": "1.1.0",
@@ -4178,11 +4169,7 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1798043840654
-     },
+     "status": "auto",
      "mod": {
       "id": 36809,
       "domain": "cyberpunk2077",
@@ -5430,7 +5417,7 @@
      "foundAt": 1798207208876
     }
    ],
-   "pushedAt": "2026-12-25T16:00:08.338Z"
+   "pushedAt": "2026-12-25T17:00:09.660Z"
   }
  ]
 }
