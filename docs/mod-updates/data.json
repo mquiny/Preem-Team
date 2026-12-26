@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-26T12:31:12.204Z",
+ "generatedAt": "2026-12-26T12:31:33.155Z",
  "collections": [
+  {
+   "guildId": "1543366600525217802",
+   "slug": "9htmlb",
+   "display": "Subnautica 2 Reborn",
+   "scan": {
+    "complete": false,
+    "checked": 0,
+    "total": null,
+    "startedAt": 1798288269291
+   },
+   "items": [],
+   "pushedAt": "2026-12-26T12:31:10.102Z"
+  },
+  {
+   "guildId": "1543366600525217802",
+   "slug": "jzmqt4",
+   "display": "E33",
+   "scan": {
+    "complete": false,
+    "checked": 0,
+    "total": null,
+    "startedAt": 1798288271747
+   },
+   "items": [],
+   "pushedAt": "2026-12-26T12:31:12.204Z"
+  },
   {
    "guildId": "1543366600525217802",
    "slug": "buqwx3",
@@ -5768,35 +5794,39 @@
       }
      ],
      "foundAt": 1798286413673
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 41322,
+      "domain": "cyberpunk2077",
+      "name": "Skyfall Dive"
+     },
+     "ours": {
+      "id": 194241,
+      "name": "Immersive Third Person - Skyfall Dive",
+      "version": "3.3",
+      "category": "MAIN",
+      "uploaded": 1797911347,
+      "description": "Only install one main file.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 194242,
+       "name": "Complete Third Person Overhaul - Skyfall Dive",
+       "version": "1.3",
+       "category": "MAIN",
+       "uploaded": 1797911364,
+       "description": "Final landing animation will differ in this version. Only install one main file.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798288273768
     }
    ],
-   "pushedAt": "2026-12-26T12:00:19.283Z"
-  },
-  {
-   "guildId": "1543366600525217802",
-   "slug": "9htmlb",
-   "display": "Subnautica 2 Reborn",
-   "scan": {
-    "complete": false,
-    "checked": 0,
-    "total": null,
-    "startedAt": 1798288269291
-   },
-   "items": [],
-   "pushedAt": "2026-12-26T12:31:10.102Z"
-  },
-  {
-   "guildId": "1543366600525217802",
-   "slug": "jzmqt4",
-   "display": "E33",
-   "scan": {
-    "complete": false,
-    "checked": 0,
-    "total": null,
-    "startedAt": 1798288271747
-   },
-   "items": [],
-   "pushedAt": "2026-12-26T12:31:12.204Z"
+   "pushedAt": "2026-12-26T12:31:33.155Z"
   }
  ]
 }
