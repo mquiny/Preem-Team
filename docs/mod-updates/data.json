@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:00:19.283Z",
+ "generatedAt": "2026-12-26T12:31:10.102Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5771,6 +5771,19 @@
     }
    ],
    "pushedAt": "2026-12-26T12:00:19.283Z"
+  },
+  {
+   "guildId": "1543366600525217802",
+   "slug": "9htmlb",
+   "display": "Subnautica 2 Reborn",
+   "scan": {
+    "complete": false,
+    "checked": 0,
+    "total": null,
+    "startedAt": 1798288269291
+   },
+   "items": [],
+   "pushedAt": "2026-12-26T12:31:10.102Z"
   }
  ]
 }
