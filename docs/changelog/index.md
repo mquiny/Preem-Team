@@ -37,7 +37,7 @@ hide:
 
 **We strongly recommend a [nuclear install](../guides/nuclear_install.md) so all configs can install properly.**
 
-#### 🆕 What's new
+## 🆕 What's new
 
 - **ECC** - ECC has been added to help expand how you can customize your V, you can also customize NPCs as well, this includes changing their bodies.
 - **Skyfall Dive** - Adds new diving, gliding and landing mechanics and animations inspired by Ghost in the Shell.
@@ -54,42 +54,42 @@ hide:
 - **Panam Palmer** - A full rework of Panam's body and outfits, made to look natural up close and to hold that look at any distance, for all you Panam Enjoyer lovers.
 - **Judy Stan** - A full rework of Judy's body and outfits, made to look natural up close and to hold that look at any distance, for all you Judy Stan lovers.
 
-#### 🛠️ QOL
+## 🛠️ QOL
 
 - **Readable Shards** - Improves the readability of shards.
 - **ThreadSwap** - Immersive outfit switching at apartment wardrobes and open car trunks, plus towels at mirrors and temporary motorcycle helmets. Includes keyword-based outfit rotation, optional fade to black and clothing sounds.
 - **Weapon Misalignment Fix** - Fixes the gun sitting too low and too close in hip fire after V gets knocked down and only reload a save can fix.
 - **TwinTone Expanded** - Expand your TwinTone collection to 64 generic and 32 unique paint schemes per vehicle model.
 
-#### 🔫 More Immersive Features
+## 🔫 More Immersive Features
 
 - **Immersive Vending Machines** - Adds animated ads to Night City's vending machines, gives many of them food and drinks that match their ads, and fixes a few immersion-breaking issues.
 - **Immersive Door Opening** - Press or hold F at a door and V opens it herself: a quick touch, a kick, a knock or a hand on the door, with effects you pick.
 
 And many many more.
 
-#### 🔧 Other changes
+## 🔧 Other changes
 
-**What's been updated**
+#### What's been updated
 
 - All Core Framework mods updated to 2.51
 - Zenitex is back, and we have included his Store located in City Center
 - Kiroshi Optics - Deep Scan Protocol, has been re-added
 - Sonara has been updated to use AudioXL, so it has been added back
 
-**⚙️ Config Changes**
+## ⚙️ Config Changes
 
 Complete rewrite of the config files - Will do a deeper breakdown in the coming days. (This is why we recommend a [nuclear install](../guides/nuclear_install.md) this time round)
 
-**🚨 Note regarding presets**
+## 🚨 Note regarding presets
 
 ECC uses its own preset system, ACU presets that are currently in the collection do not support ECC as of yet. If you wish to use a preset included with Preem Edition, simply disable ECC ([Extended Character Creation](https://www.nexusmods.com/cyberpunk2077/mods/39232)), and install [ACU - Character Preset Manager](https://www.nexusmods.com/cyberpunk2077/mods/3850), then once in game you can load the preset, finish creating your V, then save the game (which will save the character), and then follow the steps in reverse to re-add ECC.
 
-**💡 Snow was disabled this revision**
+## 💡 Snow was disabled this revision
 
 Snow was disabled in this update, as it had a bigger impact on performance than we'd like. If you wish to re-enable snow, simply re-install the [snowfall mod](https://www.nexusmods.com/cyberpunk2077/mods/40555).
 
-**❌ Preventing Game Updates**
+## ❌ Preventing Game Updates
 
 Don't forget after updating to follow the steps in [our downgrading guide](../guides/downgrading.md) on how to prevent Steam/GOG/Epic (especially Epic) from updating your game if a future update comes out, this will help ensure your game and collection still runs if we get another surprise update.
 
