@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T08:00:08.332Z",
+ "generatedAt": "2026-12-26T10:00:08.467Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5404,9 +5404,39 @@
       }
      ],
      "foundAt": 1798221611224
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 32744,
+      "domain": "cyberpunk2077",
+      "name": "De Tomaso Pantera GTS - ArchiveXL"
+     },
+     "ours": {
+      "id": 157921,
+      "name": "void_De_Tomaso_Pantera_GTS",
+      "version": "1.1",
+      "category": "OLD_VERSION",
+      "uploaded": 1787831797,
+      "description": "car with default body setup, black glossy car paint. download the customisation tutorials to learn how to customise the car.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 195550,
+       "name": "void_De_Tomaso_Pantera_GTS_Garage",
+       "version": "1.2",
+       "category": "MAIN",
+       "uploaded": 1798201693,
+       "description": "adds customisation of body colours through Garage by theCyanideX",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798279207440
     }
    ],
-   "pushedAt": "2026-12-26T08:00:08.332Z"
+   "pushedAt": "2026-12-26T10:00:08.467Z"
   }
  ]
 }
