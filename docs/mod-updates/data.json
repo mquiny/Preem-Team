@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:00:10.813Z",
+ "generatedAt": "2026-12-26T01:00:08.909Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5154,11 +5154,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1798043892299
-     },
+     "status": "auto",
      "mod": {
       "id": 29636,
       "domain": "cyberpunk2077",
@@ -5431,7 +5427,7 @@
      "foundAt": 1798221611224
     }
    ],
-   "pushedAt": "2026-12-25T23:00:10.813Z"
+   "pushedAt": "2026-12-26T01:00:08.909Z"
   }
  ]
 }
