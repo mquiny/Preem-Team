@@ -86,7 +86,7 @@ function parseModFolderName(folderName) {
   let m = folderName.match(/^(.*?)\s+(\d{2,7})\s+([\d.]+)\s+\d{4}-\d{2}-\d{2}T\d{2}-\d{2}Z\s+\S+?(?:\s+\([^)]*\))?\s*$/);
   if (m) return { name: m[1].trim(), modId: Number(m[2]), version: m[3] };
 
-  m = folderName.match(/^(.*)-(\d{2,7})-([\d-]+)-(\d{9,11})$/);
+  m = folderName.match(/^(.*)-(\d{2,7})-([\d-]+[a-z]?)-(\d{9,11})$/);
   if (m) return { name: m[1].trim(), modId: Number(m[2]), version: m[3].replace(/-/g, '.') };
 
   return { name: folderName.trim(), modId: null, version: null };
@@ -201,6 +201,23 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+// The mods in the collection's latest revision, so that ones it has dropped
+// come off the page even while their folders are still on this PC.
+async function publishedMods() {
+  const ask = async (query) => (await (await fetch('https://api.nexusmods.com/v2/graphql', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query })
+  })).json()).data;
+  const at = 'domainName: "cyberpunk2077", viewAdultContent: true';
+  const revision = (await ask(`{ collection(slug: "buqwx3", ${at}) { latestPublishedRevision { revisionNumber } } }`))
+    .collection.latestPublishedRevision.revisionNumber;
+  const { modFiles } = (await ask(`{ collectionRevision(slug: "buqwx3", revision: ${revision}, ${at}) { modFiles { file { modId } } } }`)).collectionRevision;
+  const ids = new Set(modFiles.map((m) => m.file?.modId).filter(Boolean));
+  if (!ids.size) throw new Error(`Nexus listed no mods for revision ${revision}`);
+  return { revision: String(revision), ids };
+}
+
 async function main() {
   const rawArgs = process.argv.slice(2);
   let currentRevision = null;
@@ -218,9 +235,9 @@ async function main() {
     console.error('Usage: node generate-spawn-commands.js [--revision=N] <root folder 1> [root folder 2] ...');
     process.exit(1);
   }
-  if (!currentRevision) {
-    console.warn('No --revision=N given -- newly detected additions/removals will be logged with revision "unknown" unless found by name in the changelog.');
-  }
+  // Stops here if Nexus can't say, rather than publishing dropped mods again.
+  const published = await publishedMods();
+  currentRevision = currentRevision || published.revision;
 
   const modsByKey = new Map();
   for (const root of roots) {
@@ -281,7 +298,13 @@ async function main() {
 
   const excluded = applyManualExclusions(results);
   const autoMerged = mergeDuplicatesByCommandSet(excluded);
-  const { combined, skipped } = addManualEntries(autoMerged);
+  let { combined, skipped } = addManualEntries(autoMerged);
+  // Entries with no mod ID can't be checked against Nexus, so they stay.
+  const dropped = combined.filter((e) => e.modId != null && !published.ids.has(e.modId));
+  if (dropped.length) {
+    console.log(`Left out ${dropped.length} mod(s) not in revision ${published.revision}: ${dropped.map((e) => e.name).join(', ')}`);
+  }
+  combined = combined.filter((e) => !dropped.includes(e));
   combined.sort((a, b) => a.name.localeCompare(b.name));
 
   // Diff against whatever spawn_commands.json already contained, BEFORE
@@ -338,7 +361,7 @@ function readJsonSafe(filePath, fallback) {
 // changelog file text; good enough for this (changelog entries are
 // short markdown link lines like "- [Mod Name](url) (v1.2)"), not
 // trying to be a real markdown parser.
-function findRevisionForMod(modName) {
+function findRevisionForMod(modName, heading) {
   if (!modName) return null;
 
   for (const changelogPath of CHANGELOG_PATHS) {
@@ -347,16 +370,23 @@ function findRevisionForMod(modName) {
 
     const lines = content.split('\n');
     let currentVersion = null;
+    let section = null;
+    let found = null;
     for (const line of lines) {
       const versionMatch = line.match(/class="pt-meta-rev">(\d+)</);
       if (versionMatch) {
         currentVersion = `Preem Edition-${versionMatch[1]}`;
+        section = null;
         continue;
       }
-      if (currentVersion && line.includes(modName)) {
-        return currentVersion;
+      const title = line.match(/^### (Added|Updated|Removed)\b/);
+      if (title) section = title[1];
+      // The latest such release, in the list that says so.
+      else if (section === heading && line.includes(`[${modName}]`)) {
+        if (!found || Number(currentVersion.split('-')[1]) > Number(found.split('-')[1])) found = currentVersion;
       }
     }
+    if (found) return found;
   }
 
   return null;
@@ -402,7 +432,7 @@ function recordModHistory(newlyAdded, newlyRemoved, currentRevision) {
       modId: e.modId,
       name: e.name,
       url: e.url,
-      revisionConfirmed: findRevisionForMod(e.name),
+      revisionConfirmed: findRevisionForMod(e.name, 'Added'),
       scanRevision: currentRevision || null,
       dateDetected: today
     });
@@ -414,7 +444,7 @@ function recordModHistory(newlyAdded, newlyRemoved, currentRevision) {
       modId: e.modId,
       name: e.name,
       url: e.url,
-      revisionConfirmed: findRevisionForMod(e.name),
+      revisionConfirmed: findRevisionForMod(e.name, 'Removed'),
       scanRevision: currentRevision || null,
       dateDetected: today
     });
