@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:00:08.909Z",
+ "generatedAt": "2026-12-26T03:00:08.051Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -800,15 +800,6 @@
        "category": "MAIN",
        "uploaded": 1734495455,
        "description": "[img]https://i.imgur.com/gGleRG3.png[/img] FEM V",
-       "mentionsNewVersion": false
-      },
-      {
-       "id": 95267,
-       "name": "Strappy Corset Dress",
-       "version": "1.0",
-       "category": "MAIN",
-       "uploaded": 1734495623,
-       "description": "[img]https://i.imgur.com/y6YfDf1.png[/img] FEM V",
        "mentionsNewVersion": false
       },
       {
@@ -5120,11 +5111,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1798043892697
-     },
+     "status": "auto",
      "mod": {
       "id": 32656,
       "domain": "cyberpunk2077",
@@ -5427,7 +5414,7 @@
      "foundAt": 1798221611224
     }
    ],
-   "pushedAt": "2026-12-26T01:00:08.909Z"
+   "pushedAt": "2026-12-26T03:00:08.051Z"
   }
  ]
 }
