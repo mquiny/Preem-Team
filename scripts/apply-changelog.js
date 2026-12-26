@@ -135,6 +135,12 @@ function dueOutline(payload) {
   return { id: waiting.noticeId, markdown: [heading ? `### ${heading}` : "", body].filter(Boolean).join("\n\n") };
 }
 
+// Stands in until the release is written up from the Admin Panel.
+function placeholder(payload) {
+  const revision = revisionOf(payload.version);
+  return { markdown: `### 🔥 Preem Edition${revision ? `: Revision ${revision}` : ""} 🔥\n\n*To be finalized.*` };
+}
+
 // The coloured line under the chips.
 function buildMeta(payload, mods) {
   const revision = revisionOf(payload.version);
@@ -237,7 +243,7 @@ async function main() {
   const old = toCard(content.slice(start + START.length, end).trim(), content);
   const outline = dueOutline(payload);
   const mods = await modCount(revisionOf(payload.version));
-  content = content.slice(0, start) + `${START}\n${buildCurrent(payload, mods, outline)}\n` + content.slice(end);
+  content = content.slice(0, start) + `${START}\n${buildCurrent(payload, mods, outline || placeholder(payload))}\n` + content.slice(end);
   content = content.replace(PREVIOUS, () => `${PREVIOUS}\n\n${old}`);
 
   fs.writeFileSync(INDEX_PATH, content, "utf8");
