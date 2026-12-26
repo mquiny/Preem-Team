@@ -38,8 +38,7 @@
         const count = Math.max(1, Number(part("winners").value) || 1);
         show(
           `Entries: ${ids.length}`,
-          `Fingerprint: ${await hex(ids.join("\n"))}`,
-          "It should match the one posted when entries closed.",
+          `This number was published ${new Date((1595431050 + (round - 1) * 30) * 1000).toLocaleString()}, which should be a minute or so after the end time on the giveaway post.`,
           `Randomness from drand: ${randomness}`,
           ...ranking.slice(0, count).map((id, i) => `${i + 1}. ${id}`),
           "Anyone who had left the server is skipped, and the next in line wins."

@@ -223,5 +223,5 @@ extra_javascript:
   - javascripts/notices.js?v=1
   - javascripts/mod-updates.js?v=4
   - javascripts/health-check.js?v=1
-  - javascripts/giveaway-check.js?v=1
+  - javascripts/giveaway-check.js?v=2
   - javascripts/header-stats.js?v=2
