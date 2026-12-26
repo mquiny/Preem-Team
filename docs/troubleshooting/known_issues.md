@@ -23,23 +23,6 @@ reference.
 
 <!-- KNOWN-ISSUES:OPEN:START -->
 
-<!-- KNOWN-ISSUE:p-dfdc57b3e0:START -->
-??? warning "Stuck waiting for a phone call (game version 2.5)"
-    You can get stuck waiting for a phone call from Takemura in the early game. If this happens, follow these steps.
-
-    1. Open your **Cyber Engine Tweaks** window with your chosen hotkey
-    2. Open the console by clicking the **"Console"** button in the CET window
-    3. Input the following command and press **Enter**:
-
-        ```
-        Game.GetQuestsSystem():SetFactStr("q005_takemura_call", 1)
-        ```
-
-    4. Enter V's apartment (re-enter if you are currently inside)
-
-    *Posted December 14, 2026*
-<!-- KNOWN-ISSUE:p-dfdc57b3e0:END -->
-
 <!-- KNOWN-ISSUE:p-ef304d01fc:START -->
 ??? warning "Glamdoc menus not working (game version 2.5)"
     The Glamdoc menus aren't working for some players.
@@ -64,6 +47,23 @@ reference.
 ## Resolved Issues
 
 <!-- KNOWN-ISSUES:RESOLVED:START -->
+
+<!-- KNOWN-ISSUE:p-dfdc57b3e0:START -->
+??? success "Stuck waiting for a phone call (game version 2.5)"
+    You can get stuck waiting for a phone call from Takemura in the early game. If this happens, follow these steps.
+
+    1. Open your **Cyber Engine Tweaks** window with your chosen hotkey
+    2. Open the console by clicking the **"Console"** button in the CET window
+    3. Input the following command and press **Enter**:
+
+        ```
+        Game.GetQuestsSystem():SetFactStr("q005_takemura_call", 1)
+        ```
+
+    4. Enter V's apartment (re-enter if you are currently inside)
+
+    *Posted December 14, 2026. resolved December 26, 2026*
+<!-- KNOWN-ISSUE:p-dfdc57b3e0:END -->
 
 <!-- KNOWN-ISSUE:1548094758218506261:START -->
 ??? success "NIF (Native Interactions Framework) - [Mod no longer in collection]"
