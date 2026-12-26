@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:37:13.023Z",
+ "generatedAt": "2026-12-26T12:37:14.719Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -899,10 +899,10 @@
     },
     {
      "kind": "retired",
-     "status": "dismissed",
+     "status": "swap",
      "marked": {
       "by": "mquiny",
-      "at": 1798043891823
+      "at": 1798288613555
      },
      "mod": {
       "id": 33326,
@@ -1192,10 +1192,10 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
       "by": "mquiny",
-      "at": 1797939829214
+      "at": 1798288411337
      },
      "mod": {
       "id": 29547,
@@ -3271,10 +3271,10 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
       "by": "mquiny",
-      "at": 1797964265388
+      "at": 1798288410505
      },
      "mod": {
       "id": 27013,
@@ -3999,10 +3999,10 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
       "by": "mquiny",
-      "at": 1798043837911
+      "at": 1798288409333
      },
      "mod": {
       "id": 36413,
@@ -4160,7 +4160,7 @@
      "status": "dismissed",
      "marked": {
       "by": "mquiny",
-      "at": 1798043890414
+      "at": 1798288599008
      },
      "mod": {
       "id": 25613,
@@ -5013,10 +5013,10 @@
     },
     {
      "kind": "retired",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
       "by": "mquiny",
-      "at": 1798043880012
+      "at": 1798288390728
      },
      "mod": {
       "id": 17980,
@@ -5107,10 +5107,10 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
       "by": "mquiny",
-      "at": 1798043873753
+      "at": 1798288406524
      },
      "mod": {
       "id": 25552,
@@ -5141,7 +5141,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288595397
+     },
      "mod": {
       "id": 34195,
       "domain": "cyberpunk2077",
@@ -5171,7 +5175,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288429433
+     },
      "mod": {
       "id": 41020,
       "domain": "cyberpunk2077",
@@ -5201,7 +5209,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288431190
+     },
      "mod": {
       "id": 17226,
       "domain": "cyberpunk2077",
@@ -5231,7 +5243,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288431190
+     },
      "mod": {
       "id": 17226,
       "domain": "cyberpunk2077",
@@ -5261,7 +5277,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288475428
+     },
      "mod": {
       "id": 11077,
       "domain": "cyberpunk2077",
@@ -5291,7 +5311,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288475428
+     },
      "mod": {
       "id": 11077,
       "domain": "cyberpunk2077",
@@ -5321,7 +5345,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288599008
+     },
      "mod": {
       "id": 25613,
       "domain": "cyberpunk2077",
@@ -5351,7 +5379,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288464247
+     },
      "mod": {
       "id": 32744,
       "domain": "cyberpunk2077",
@@ -5381,7 +5413,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288606543
+     },
      "mod": {
       "id": 33489,
       "domain": "cyberpunk2077",
@@ -5411,7 +5447,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288613555
+     },
      "mod": {
       "id": 33326,
       "domain": "cyberpunk2077",
@@ -5441,7 +5481,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288476948
+     },
      "mod": {
       "id": 10770,
       "domain": "cyberpunk2077",
@@ -5471,7 +5515,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288476948
+     },
      "mod": {
       "id": 10770,
       "domain": "cyberpunk2077",
@@ -5501,7 +5549,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288476948
+     },
      "mod": {
       "id": 10770,
       "domain": "cyberpunk2077",
@@ -5531,7 +5583,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288600739
+     },
      "mod": {
       "id": 33018,
       "domain": "cyberpunk2077",
@@ -5561,7 +5617,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288414818
+     },
      "mod": {
       "id": 41617,
       "domain": "cyberpunk2077",
@@ -5591,7 +5651,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288468310
+     },
      "mod": {
       "id": 42145,
       "domain": "cyberpunk2077",
@@ -5621,7 +5685,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288467477
+     },
      "mod": {
       "id": 39464,
       "domain": "cyberpunk2077",
@@ -5651,7 +5719,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288467477
+     },
      "mod": {
       "id": 39464,
       "domain": "cyberpunk2077",
@@ -5681,7 +5753,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288467477
+     },
      "mod": {
       "id": 39464,
       "domain": "cyberpunk2077",
@@ -5711,7 +5787,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288467477
+     },
      "mod": {
       "id": 39464,
       "domain": "cyberpunk2077",
@@ -5741,7 +5821,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288467477
+     },
      "mod": {
       "id": 39464,
       "domain": "cyberpunk2077",
@@ -5771,7 +5855,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "dismissed",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798288477776
+     },
      "mod": {
       "id": 41322,
       "domain": "cyberpunk2077",
@@ -5800,7 +5888,7 @@
      "foundAt": 1798288273768
     }
    ],
-   "pushedAt": "2026-12-26T12:31:33.155Z"
+   "pushedAt": "2026-12-26T12:37:14.719Z"
   }
  ]
 }
