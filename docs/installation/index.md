@@ -11,7 +11,7 @@ description: Step-by-step installation guide for the Preem Team PE collection.
 > `> RISK LEVEL: LOW, IF YOU FOLLOW THE STEPS`
 
 This page walks you through installing the full Preem Team collection, start
-to finish. Follow it top to bottom, don't skip steps, don't improvise, and
+to finish. Follow it top to bottom, don't skip steps, make sure to read all info boxes, don't improvise, and
 you'll have a stable, modded Night City by the end of it.
 
 !!! danger "Read this before you touch anything"
