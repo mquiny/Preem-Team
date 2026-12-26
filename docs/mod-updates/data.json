@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:00:08.467Z",
+ "generatedAt": "2026-12-26T11:00:11.596Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -80,11 +80,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797939746819
-     },
+     "status": "auto",
      "mod": {
       "id": 20419,
       "domain": "cyberpunk2077",
@@ -182,11 +178,7 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797898161604
-     },
+     "status": "auto",
      "mod": {
       "id": 25617,
       "domain": "cyberpunk2077",
@@ -669,11 +661,7 @@
     },
     {
      "kind": "scan",
-     "status": "swap",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797939715489
-     },
+     "status": "auto",
      "mod": {
       "id": 35156,
       "domain": "cyberpunk2077",
@@ -1131,11 +1119,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1797939820176
-     },
+     "status": "auto",
      "mod": {
       "id": 24859,
       "domain": "cyberpunk2077",
@@ -5081,15 +5065,6 @@
      },
      "files": [
       {
-       "id": 194188,
-       "name": "QuestTriggerFixes 1.4 Compatibility",
-       "version": "1.4",
-       "category": "MAIN",
-       "uploaded": 1797902178,
-       "description": "- Fixed no dialogue for Misty for minor arcana (both in You Tell Me & Tomorrow Never Knows) - Added support for Patch 2.51",
-       "mentionsNewVersion": true
-      },
-      {
        "id": 194190,
        "name": "QuestTriggerFixes 1.4 AIO",
        "version": "1.4",
@@ -5434,9 +5409,159 @@
       }
      ],
      "foundAt": 1798279207440
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 33489,
+      "domain": "cyberpunk2077",
+      "name": "Toyota Celica Supra A60 - ArchiveXL"
+     },
+     "ours": {
+      "id": 163003,
+      "name": "void_Toyota_Celica_Supra_A60",
+      "version": "1.0.3",
+      "category": "OLD_VERSION",
+      "uploaded": 1790602881,
+      "description": "car only, one click install, stock body kit, black paint.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 195555,
+       "name": "void_Toyota_Celica_Supra_A60_Garage",
+       "version": "1.1",
+       "category": "MAIN",
+       "uploaded": 1798202306,
+       "description": "adds customisation of body colours, vinyls, trunk audio accessories through Garage by theCyanideX",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798282809125
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 33326,
+      "domain": "cyberpunk2077",
+      "name": "Skyfall LUT"
+     },
+     "ours": {
+      "id": 193871,
+      "name": "SKYFALL 2.0 LUT Switcher",
+      "version": "2.0",
+      "category": "OPTIONAL",
+      "uploaded": 1797828129,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 195790,
+       "name": "SKYFALL LUT 2.0",
+       "version": "2.5",
+       "category": "MAIN",
+       "uploaded": 1798257946,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798282809376
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 10770,
+      "domain": "cyberpunk2077",
+      "name": "Pubic Hairstyle Pack - The Witch's Inkwell"
+     },
+     "ours": {
+      "id": 56719,
+      "name": "Pubic Hairstyle SET 1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1699360503,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 56722,
+       "name": "Pubic Hairstyle SET 2",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1699360570,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798282809629
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 10770,
+      "domain": "cyberpunk2077",
+      "name": "Pubic Hairstyle Pack - The Witch's Inkwell"
+     },
+     "ours": {
+      "id": 56719,
+      "name": "Pubic Hairstyle SET 1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1699360503,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 56724,
+       "name": "Pubic Hairstyle SET 3",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1699360604,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798282810293
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 10770,
+      "domain": "cyberpunk2077",
+      "name": "Pubic Hairstyle Pack - The Witch's Inkwell"
+     },
+     "ours": {
+      "id": 56719,
+      "name": "Pubic Hairstyle SET 1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1699360503,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 56725,
+       "name": "Pubic Hairstyle SET 4",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1699360627,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798282810558
     }
    ],
-   "pushedAt": "2026-12-26T10:00:08.467Z"
+   "pushedAt": "2026-12-26T11:00:11.596Z"
   }
  ]
 }
