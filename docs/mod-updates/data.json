@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:00:11.596Z",
+ "generatedAt": "2026-12-26T12:00:19.283Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -1035,33 +1035,6 @@
       "mentionsNewVersion": false
      },
      "files": [
-      {
-       "id": 69907,
-       "name": "Simple Chin Line - Bigger",
-       "version": "1",
-       "category": "MAIN",
-       "uploaded": 1708979120,
-       "description": "Slot 1",
-       "mentionsNewVersion": false
-      },
-      {
-       "id": 69908,
-       "name": "Tri Chin Line",
-       "version": "1",
-       "category": "MAIN",
-       "uploaded": 1708979150,
-       "description": "Slot 1",
-       "mentionsNewVersion": false
-      },
-      {
-       "id": 69909,
-       "name": "Inverted Cross",
-       "version": "1",
-       "category": "MAIN",
-       "uploaded": 1708979207,
-       "description": "Slot 4",
-       "mentionsNewVersion": false
-      },
       {
        "id": 69910,
        "name": "Back Neck n Head Line Pattern",
@@ -3332,11 +3305,7 @@
     },
     {
      "kind": "scan",
-     "status": "dismissed",
-     "marked": {
-      "by": "mquiny",
-      "at": 1798043899745
-     },
+     "status": "auto",
      "mod": {
       "id": 36527,
       "domain": "cyberpunk2077",
@@ -5559,9 +5528,249 @@
       }
      ],
      "foundAt": 1798282810558
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 33018,
+      "domain": "cyberpunk2077",
+      "name": "Vault Anywhere"
+     },
+     "ours": {
+      "id": 164675,
+      "name": "Vault Anywhere",
+      "version": "1.1.0",
+      "category": "MAIN",
+      "uploaded": 1791437289,
+      "description": "- Smooth and enhanced vault. - Use one, not both.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 164676,
+       "name": "Vault Anywhere - Auto Vault",
+       "version": "1.1.0",
+       "category": "MAIN",
+       "uploaded": 1791437305,
+       "description": "- Ecrobatic and automatic vault. - Use one, not both.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286410869
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 41617,
+      "domain": "cyberpunk2077",
+      "name": "Ad System Overhaul"
+     },
+     "ours": {
+      "id": 194286,
+      "name": "Ad System Overhaul",
+      "version": "1.1.0",
+      "category": "MAIN",
+      "uploaded": 1797923358,
+      "description": "Sharp ads all over Night City, for game 2.5 and 2.51. Every animated ad plays, and mistakes in the game's own ads are fixed. Requires RED4ext and ArchiveXL.",
+      "mentionsNewVersion": true
+     },
+     "files": [
+      {
+       "id": 194288,
+       "name": "Ad System Overhaul - Game v2.31",
+       "version": "1.1.0.231",
+       "category": "MAIN",
+       "uploaded": 1797923402,
+       "description": "The whole mod for game version 2.31. Install this instead of the main file. Requires RED4ext 1.30.0 and ArchiveXL 1.27.5.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286411965
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 42145,
+      "domain": "cyberpunk2077",
+      "name": "Immersive Crouch Indicator"
+     },
+     "ours": {
+      "id": 195164,
+      "name": "Immersive Crouch Indicator - Animated",
+      "version": "1.0.1",
+      "category": "MAIN",
+      "uploaded": 1798130335,
+      "description": "Animated icons.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 195165,
+       "name": "Immersive Crouch Indicator - Still",
+       "version": "1.0.1",
+       "category": "MAIN",
+       "uploaded": 1798130346,
+       "description": "Still icons.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286412207
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 39464,
+      "domain": "cyberpunk2077",
+      "name": "Eagul x ZXR - Eagul's Songbird Hair - CCXL - MCH"
+     },
+     "ours": {
+      "id": 183525,
+      "name": "Eagul x ZXR - CCXL Hair - Songbird V1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1795571011,
+      "description": "v1 for Fem",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 183527,
+       "name": "Eagul x ZXR  - CCXL Hair - Songbird V2",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1795571086,
+       "description": "v2 for Fem",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286412500
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 39464,
+      "domain": "cyberpunk2077",
+      "name": "Eagul x ZXR - Eagul's Songbird Hair - CCXL - MCH"
+     },
+     "ours": {
+      "id": 183525,
+      "name": "Eagul x ZXR - CCXL Hair - Songbird V1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1795571011,
+      "description": "v1 for Fem",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 183528,
+       "name": "Eagul x ZXR - CCXL Hair - Songbird V2 - Masc",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1795571116,
+       "description": "v2 for Masc",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286412824
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 39464,
+      "domain": "cyberpunk2077",
+      "name": "Eagul x ZXR - Eagul's Songbird Hair - CCXL - MCH"
+     },
+     "ours": {
+      "id": 183525,
+      "name": "Eagul x ZXR - CCXL Hair - Songbird V1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1795571011,
+      "description": "v1 for Fem",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 183532,
+       "name": "Eagul X ZXR - CCXL Hair - Songbird V2 - MCH",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1795571411,
+       "description": "v2 MCH for Fem",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286413093
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 39464,
+      "domain": "cyberpunk2077",
+      "name": "Eagul x ZXR - Eagul's Songbird Hair - CCXL - MCH"
+     },
+     "ours": {
+      "id": 183525,
+      "name": "Eagul x ZXR - CCXL Hair - Songbird V1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1795571011,
+      "description": "v1 for Fem",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 183549,
+       "name": "Eagul x ZXR - CCXL Hair - Songbird - V1 - Masc",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1795574282,
+       "description": "v1 for Masc",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286413410
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 39464,
+      "domain": "cyberpunk2077",
+      "name": "Eagul x ZXR - Eagul's Songbird Hair - CCXL - MCH"
+     },
+     "ours": {
+      "id": 183525,
+      "name": "Eagul x ZXR - CCXL Hair - Songbird V1",
+      "version": "1",
+      "category": "MAIN",
+      "uploaded": 1795571011,
+      "description": "v1 for Fem",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 187118,
+       "name": "Eagul x ZXR - CCXL Hair - Songbird V2 - Masc - MCH",
+       "version": "2",
+       "category": "MAIN",
+       "uploaded": 1796237143,
+       "description": "v2 MCH for Masc",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798286413673
     }
    ],
-   "pushedAt": "2026-12-26T11:00:11.596Z"
+   "pushedAt": "2026-12-26T12:00:19.283Z"
   }
  ]
 }
