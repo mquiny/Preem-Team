@@ -819,7 +819,7 @@ Game.HangoutsRomancesDebug()
 <summary><span class="pt-mod-group-icon">🎥</span><span class="pt-mod-group-name">Camera & Exploration</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-thirdperson" data-tags="3rd person camera tpp">
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-thirdperson" data-tags="3rd person camera tpp" data-nexus="32203">
 <span class="pt-mod-card-name">Third Person</span>
 <span class="pt-mod-card-tagline">Full third-person camera for walking, driving and combat.</span>
 </button>
@@ -900,7 +900,7 @@ Switches back to first person instantly whenever you want it in the CET Menu.
 <summary><span class="pt-mod-group-icon">🚗</span><span class="pt-mod-group-name">Vehicles & Driving</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-supra" data-tags="car toyota tuner">
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-supra" data-tags="car toyota tuner" data-nexus="27955">
 <span class="pt-mod-card-name">Toyota Supra Mk3</span>
 <span class="pt-mod-card-tagline">A street-tuner icon, in world spawns and on V's computer.</span>
 </button>
@@ -2205,7 +2205,7 @@ know more, view it yourself on Nexus Mods, which asks you to verify your age.
 </div>
 </dialog>
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-charactercreator" data-tags="cc body hair tattoos makeup skin">
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-charactercreator" data-tags="cc body hair tattoos makeup skin" data-nexus="39232 21935 27914">
 <span class="pt-mod-card-name">New Character Creator Options</span>
 <span class="pt-mod-card-tagline">More bodies, hair, tattoos and detail than base-game V.</span>
 </button>
@@ -2718,7 +2718,7 @@ gives lighter results in the character creator, which is why it's optional.
 <summary><span class="pt-mod-group-icon">📸</span><span class="pt-mod-group-name">Photomode</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-photomodenpcs" data-tags="photo mode screenshots poses">
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-photomodenpcs" data-tags="photo mode screenshots poses" data-nexus="18837 29799">
 <span class="pt-mod-card-name">New Photomode NPCs</span>
 <span class="pt-mod-card-tagline">A roster of new posable NPCs for scene building.</span>
 </button>
@@ -3047,36 +3047,6 @@ Mode and AMM. MBM isn't supported.
 <details class="pt-mod-group" open markdown="1">
 <summary><span class="pt-mod-group-icon">🏙️</span><span class="pt-mod-group-name">World & NPCs</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
-
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-h10vendors" data-tags="food stall coffee megabuilding energized">
-<span class="pt-mod-card-name">H10 Food Vendors</span>
-<span class="pt-mod-card-tagline">A food stall and free coffee outside H10.</span>
-</button>
-
-<dialog class="pt-feature-modal" id="mod-h10vendors" markdown="1">
-<div class="pt-feature-modal-inner" markdown="1">
-<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">H10 Food Vendors</p>
-<div class="pt-mod-tabs" markdown="1">
-
-<section class="pt-mod-tab" data-label="Overview" markdown="1">
-<div class="pt-feature-modal-entry" markdown="1">
-<div class="pt-feature-modal-media">
-<img class="pt-feature-modal-img" data-src="assets/h10_food_vendors.avif" alt="H10 Food Vendors mod adding street food stalls to Night City">
-</div>
-<div class="pt-feature-modal-text" markdown="1">
-
-Interact more around the H10 apartment, with the H10 Food Vendor mod. Adds a
-food stall outside Megabuilding H10 with a selection of food, drink and
-consumables and a free coffee machine, with Energized buff.
-
-</div>
-</div>
-</section>
-
-</div>
-</div>
-</dialog>
 
 <button type="button" class="pt-mod-card" data-pt-feature-open="mod-immersivevdialogue" data-tags="voice lines talking johnny silverhand banter dialogue mute">
 <span class="pt-mod-card-name">Immersive V Dialogue Expanded</span>
