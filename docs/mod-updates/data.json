@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T09:00:09.202Z",
+ "generatedAt": "2026-12-27T14:00:10.727Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5916,9 +5916,39 @@
       }
      ],
      "foundAt": 1798358407018
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 28555,
+      "domain": "cyberpunk2077",
+      "name": "Tony's Adult Store 2 (Virtual Atelier)"
+     },
+     "ours": {
+      "id": 191376,
+      "name": "Tony Adult Store 2 (Virtual Atelier) V4.8",
+      "version": "4.8",
+      "category": "ARCHIVED",
+      "uploaded": 1797257231,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 195863,
+       "name": "Tony Adult Store 2 (Virtual Atelier) V4.9",
+       "version": "4.9",
+       "category": "MAIN",
+       "uploaded": 1798276970,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798380009326
     }
    ],
-   "pushedAt": "2026-12-27T09:00:09.202Z"
+   "pushedAt": "2026-12-27T14:00:10.727Z"
   }
  ]
 }
