@@ -125,7 +125,7 @@ nav:
       - Quick Commands: troubleshooting/quick_commands.md
       - Known Issues: troubleshooting/known_issues.md
   - Feedback: feedback/index.md
-  - Meet the Team:
+  - The Team:
       - team/index.md
       - StreetCred Leaderboard: team/streetcred.md
 
@@ -220,7 +220,7 @@ extra_javascript:
   - javascripts/nav-tabs-scroll.js?v=1
   - javascripts/community-gallery.js?v=1
   - javascripts/community-preset.js?v=1
-  - javascripts/nav-lettering.js?v=4
+  - javascripts/nav-lettering.js?v=7
   - javascripts/member-submit.js?v=6
   - javascripts/member.js?v=8
   - javascripts/page-glitch.js?v=5

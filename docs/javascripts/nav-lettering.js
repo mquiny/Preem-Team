@@ -1,5 +1,5 @@
 // The logo's lettering on the navigation links: each word starts with a block
-// letter. In the Inversionz font the block letters are the lowercase ones, so
+// letter ("The Team" has one only, at its start). In the Inversionz font the block letters are the lowercase ones, so
 // CSS shows the word in capitals and this marks the first letter to be
 // lowercase. The text itself is unchanged, which other scripts rely on.
 (function () {
@@ -9,8 +9,11 @@
       if (node.nodeType !== 3 || !node.textContent.trim()) return;
       // One wrapper, so a flex link does not swallow the spaces between words.
       var out = document.createElement("span");
+      var once = node.textContent.trim() === "The Team";
+      var marked = false;
       node.textContent.split(/(\s+)/).forEach(function (word) {
-        if (!word.trim()) return out.appendChild(document.createTextNode(word));
+        if (!word.trim() || (once && marked)) return out.appendChild(document.createTextNode(word));
+        marked = true;
         var first = document.createElement("span");
         first.className = "pt-first";
         first.textContent = word.charAt(0);
