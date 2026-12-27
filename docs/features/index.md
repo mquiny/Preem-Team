@@ -2393,30 +2393,6 @@ know more, view it yourself on Nexus Mods, which asks you to verify your age.
 </div>
 </dialog>
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-charactercreator" data-tags="cc body hair tattoos makeup skin" data-nexus="21935 27914">
-<span class="pt-mod-card-name">New Character Creator Options</span>
-<span class="pt-mod-card-tagline">More bodies, hair, tattoos and detail than base-game V.</span>
-</button>
-
-<dialog class="pt-feature-modal" id="mod-charactercreator" markdown="1">
-<div class="pt-feature-modal-inner" markdown="1">
-<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
-<p class="pt-mod-modal-title">New Character Creator Options</p>
-<div class="pt-mod-tabs" markdown="1">
-
-<section class="pt-mod-tab" data-label="Overview" markdown="1">
-
-A huge expansion to character creation, more body options, skin and makeup
-detail, tattoos, hairstyles, and cyberware variants than base-game V ever
-had. The result is a lot more of *your* V and a lot less "everyone in Night
-City looks the same."
-
-</section>
-
-</div>
-</div>
-</dialog>
-
 <button type="button" class="pt-mod-card" data-pt-feature-open="mod-ccxlcyberware" data-tags="character creator head face cyberware two slots ccxl fem v masc v">
 <span class="pt-mod-card-name">CCXL - More Cyberware</span>
 <span class="pt-mod-card-tagline">Wear two head cyberware options at once.</span>
