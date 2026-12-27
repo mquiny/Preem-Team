@@ -394,3 +394,13 @@ html { font-size: 132.8125%; }
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
 }
 .md-typeset details > :is(ol, ul) > li:last-child { border-bottom: 0; }
+
+/* Screenshots in dropdowns use the room available. The pages ask for about
+   500px, which made them unreadable. Never bigger than the real image, and
+   never taller than the screen. Click still opens them full size. */
+.md-typeset details img[width] {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 80vh;
+}
