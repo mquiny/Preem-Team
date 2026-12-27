@@ -554,3 +554,64 @@ html { font-size: 132.8125%; }
   -webkit-text-stroke: 0.3px currentColor;
   overflow-wrap: anywhere;
 }
+
+/* Staff's way into the Admin Panel, in the logo's yellow. */
+.md-header .pt-header-right .pt-header-actions a.pt-header-login.is-staff { border-color: #ffd800; background: #ffd800; color: #0a0a12; }
+.md-header .pt-header-right .pt-header-actions a.pt-header-login.is-staff:hover,
+.md-header .pt-header-right .pt-header-actions a.pt-header-login.is-staff:focus-visible { background: #ffe54d; color: #0a0a12; }
+
+/* Page-to-page relic glitches (page-glitch.js). The mild one is a small cyan
+   shiver under blue streaks. The full malfunction arrives as a red/cyan double
+   image that jitters into place under falling red data. */
+.pt-glitch-mild .md-main__inner { animation: pt-relic-shiver 0.4s steps(1, end) both; }
+@keyframes pt-relic-shiver {
+  0%   { opacity: 0.6; transform: translateX(-3px); filter: drop-shadow(4px 0 rgba(0, 246, 255, 0.55)); }
+  20%  { opacity: 1; transform: translateX(2px); }
+  40%  { transform: none; filter: drop-shadow(-3px 0 rgba(0, 120, 255, 0.45)); }
+  65%, 100% { transform: none; filter: none; }
+}
+.pt-glitch-full .md-main__inner { animation: pt-relic-page 0.7s steps(1, end) both; }
+@keyframes pt-relic-page {
+  0%   { opacity: 0.7; transform: translateX(-4px); filter: drop-shadow(6px 0 rgba(255, 128, 150, 0.5)) drop-shadow(-6px 0 rgba(0, 246, 255, 0.45)); }
+  14%  { opacity: 1; transform: translateX(4px); }
+  28%  { transform: translateX(-2px); filter: drop-shadow(4px 0 rgba(255, 128, 150, 0.45)) drop-shadow(-4px 0 rgba(0, 246, 255, 0.4)); }
+  46%  { transform: translateX(2px); }
+  64%  { transform: none; filter: drop-shadow(2px 0 rgba(255, 128, 150, 0.35)) drop-shadow(-2px 0 rgba(0, 246, 255, 0.3)); }
+  85%, 100% { transform: none; filter: none; }
+}
+/* The overlay: falling streaks over a fine pixel mesh, like the game's screen
+   breaking into its dots. The full one starts teal and amber, then settles
+   into a pale red. Everything eases in and out; nothing flashes. */
+.pt-relic {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  pointer-events: none;
+}
+.pt-relic canvas { display: block; width: 100%; height: 100%; }
+.pt-relic::before,
+.pt-relic::after { content: ""; position: absolute; inset: 0; }
+.pt-relic::before {
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.55) 0 1px, transparent 1px 4px);
+}
+.pt-relic-mild { animation: pt-relic-fade 0.45s ease-out both; }
+.pt-relic-mild::before { opacity: 0.35; }
+.pt-relic-mild::after { display: none; }
+.pt-relic-full {
+  -webkit-backdrop-filter: saturate(1.5) contrast(1.1);
+  backdrop-filter: saturate(1.5) contrast(1.1);
+  background: linear-gradient(180deg, rgba(255, 185, 60, 0.16), rgba(0, 190, 185, 0.2) 45%, rgba(0, 120, 140, 0.24));
+  animation: pt-relic-ease 0.9s ease-in-out both;
+}
+.pt-relic-full::before { animation: pt-relic-mesh 0.9s ease-in-out both; }
+.pt-relic-full::after {
+  background: radial-gradient(ellipse at center, transparent 45%, rgba(255, 110, 135, 0.22) 100%);
+  animation: pt-relic-tail 0.9s ease-in-out both;
+}
+@keyframes pt-relic-fade { 0%, 60% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes pt-relic-ease { 0% { opacity: 0; } 25%, 65% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes pt-relic-mesh { 0%, 45% { opacity: 0.85; } 100% { opacity: 0.2; } }
+@keyframes pt-relic-tail { 0%, 40% { opacity: 0; } 70%, 100% { opacity: 1; } }

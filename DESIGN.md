@@ -44,7 +44,7 @@ site, not page by page.
 
 ## Components
 
-- **Top bar**: no logo (the Home tab is the way back). Every tab must stay visible from `1280px` up. The tabs have the bar to themselves (one strip below it holds an open search box on the left, the figures in the middle, sign-in, Discord and Collection on the right), in the Inversionz font with a block first letter on each word. Page titles (h1) use the same font without the blocks; all other text keeps its own fonts.
+- **Top bar**: no logo (the Home tab is the way back). Every tab must stay visible from `1280px` up. The tabs have the bar to themselves (one strip below it holds an open search box on the left, the figures in the middle, sign-in, Discord and Collection on the right), in the Inversionz font with a block first letter on each word. Page titles (h1) use the same font without the blocks; all other text keeps its own fonts. Staff get a yellow "Admin Panel" button in place of the sign-in. Page changes play a short relic glitch (`page-glitch.js`): usually a mild blue one, every fifth to eighth a fuller one; never strobing, and off for reduced motion.
 
 - **HUD hero** (`.pt-hero`, `docs/index.md`): kicker line, title, one-sentence pitch,
   status badge, buttons. Install is primary (filled pink), Discord is secondary (outline).

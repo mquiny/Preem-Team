@@ -66,6 +66,7 @@
       : me.staff ? "Open the Admin Panel" : "Signed in as " + me.name;
     button.querySelector(".pt-login-label").textContent = words;
     button.setAttribute("aria-label", words);
+    button.classList.toggle("is-staff", Boolean(signedIn && me.staff));
   }
   if (button) {
     button.addEventListener("click", function (e) {
