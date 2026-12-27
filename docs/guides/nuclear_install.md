@@ -53,11 +53,11 @@ browser, so it's still here if you close the tab and come back later.
 </span>
 </summary>
 
-1. Open up Vortex, and under **Mods** select all the mods (`Ctrl+A`).
+1. Open up Vortex, and under **Mods** select all the mods (++ctrl+a++).
 2. At the bottom of Vortex select **Remove**, then check **Remove mod** from
    the popup menu, **don't select "Delete Archive"**.
 
-*If `Ctrl+A` doesn't work: select the top mod, scroll to the bottom, hold
+*If ++ctrl+a++ doesn't work: select the top mod, scroll to the bottom, hold
 `Ctrl` and select the last mod, this will highlight them all.*
 
 You may have to do this multiple times if you still see mods in Vortex.

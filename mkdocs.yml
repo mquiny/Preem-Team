@@ -74,13 +74,13 @@ theme:
 # old script. Bump the number on a specific file whenever you edit it
 # (no need to touch the others) to force browsers to fetch it fresh.
 extra_css:
-  - stylesheets/extra.css?v=2
+  - stylesheets/extra.css?v=7
   - stylesheets/member.css?v=11
   - stylesheets/backgrounds.css?v=21
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
-  - stylesheets/changelog.css?v=7
-  - stylesheets/showcase.css?v=1
+  - stylesheets/changelog.css?v=9
+  - stylesheets/showcase.css?v=2
   - stylesheets/issue-viewer.css?v=1
   - stylesheets/streetcred.css?v=1
   - stylesheets/spawn-commands.css?v=1
@@ -155,6 +155,8 @@ hooks:
   - scripts/pt_mdx_block_html.py
   - scripts/pt_nav_listed_index.py
   - scripts/pt_community.py
+  - scripts/pt_status.py
+  - scripts/pt_wide.py
 
 markdown_extensions:
   - abbr

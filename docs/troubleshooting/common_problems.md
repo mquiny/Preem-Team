@@ -9,7 +9,7 @@ description: Known issues and fixes for the Preem Team collection.
 > `> MATCHES FOUND: SEE BELOW`
 
 Documented fixes for the issues reported most often. Use your browser's
-search (`Ctrl+F` / `Cmd+F`) to jump to your symptom.
+search (++ctrl+f++ / ++cmd+f++) to jump to your symptom.
 
 ## Crashes
 
@@ -116,7 +116,7 @@ GPUs, or shader cache not yet built.
    collection mentioned in the [Changelog](../changelog/index.md).
 3. Selectively disable the heaviest ReShade effects (screen-space
    reflections, ray-traced-style filters) via the ReShade overlay
-   (default hotkey: `Home`).
+   (default hotkey: ++home++).
 
 !!! note "This is a known trade-off"
     The full visual bundle is tuned for mid-to-high-end hardware. Staff are

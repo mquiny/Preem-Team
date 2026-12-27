@@ -54,7 +54,7 @@ reference.
 
     1. Open your **Cyber Engine Tweaks** window with your chosen hotkey
     2. Open the console by clicking the **"Console"** button in the CET window
-    3. Input the following command and press **Enter**:
+    3. Input the following command and press ++enter++:
 
         ```
         Game.GetQuestsSystem():SetFactStr("q005_takemura_call", 1)

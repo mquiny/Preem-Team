@@ -83,7 +83,7 @@ collection (a mod inside the collection).
 If you don't want to clean install, first what you want to do is disable all
 the mods.
 
-1. In Vortex, under **Mods**, select them all (`Ctrl+A`).
+1. In Vortex, under **Mods**, select them all (++ctrl+a++).
 2. At the bottom bar, select **Disable**.
 
 This will start your bisect process with nothing enabled. Now move onto Step 2.

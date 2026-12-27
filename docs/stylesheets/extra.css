@@ -8,6 +8,10 @@
   --pt-neon-cyan: #00f6ff;
   --pt-neon-yellow: #f4ff2e;
   --pt-void: #0a0a12;
+  --pt-ok: #78ffa0;
+  --pt-panel: rgba(14, 14, 26, 0.86);
+  --pt-line: rgba(0, 246, 255, 0.22);
+  --pt-radius: 0.4rem;
 }
 
 [data-md-color-scheme="slate"] {
@@ -169,3 +173,151 @@
 .md-copyright .pt-team-login:focus-visible {
   opacity: 1;
 }
+
+/* ==========================================================================
+   Home: HUD hero and quick-start cards (see DESIGN.md)
+   ========================================================================== */
+
+.md-typeset .pt-hero {
+  position: relative;
+  margin: 0 0 1.2rem;
+  padding: 1.6rem;
+  background: var(--pt-panel);
+  border: 1px solid var(--pt-line);
+  border-radius: var(--pt-radius);
+}
+
+/* HUD corner brackets */
+.md-typeset .pt-hero::before,
+.md-typeset .pt-hero::after {
+  content: "";
+  position: absolute;
+  width: 1.4rem;
+  height: 1.4rem;
+  pointer-events: none;
+}
+.md-typeset .pt-hero::before { top: -1px; left: -1px; border-top: 2px solid var(--pt-neon-cyan); border-left: 2px solid var(--pt-neon-cyan); }
+.md-typeset .pt-hero::after { right: -1px; bottom: -1px; border-right: 2px solid var(--pt-neon-pink); border-bottom: 2px solid var(--pt-neon-pink); }
+
+.md-typeset .pt-hero h1 { margin: 0.2rem 0 0.4rem; font-size: clamp(1.6rem, 6vw, 2.6rem); font-weight: 700; line-height: 1.1; text-wrap: balance; }
+.md-typeset .pt-hero h1 .headerlink { display: none; }
+.md-typeset .pt-hero-kicker { margin: 0; font-family: var(--md-code-font); font-size: 0.6rem; letter-spacing: 0.08em; color: var(--pt-neon-pink); }
+.md-typeset .pt-hero-lead { max-width: 48rem; margin: 0 0 1.2rem; font-size: 0.95rem; line-height: 1.5; }
+
+.md-typeset .pt-status {
+  display: inline-grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  gap: 0.2rem 0.6rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--pt-ok);
+  border-radius: var(--pt-radius);
+  background: rgba(120, 255, 160, 0.08);
+  color: #fff;
+  font-size: 0.75rem;
+}
+.md-typeset .pt-status:hover { color: #fff; background: rgba(120, 255, 160, 0.16); }
+.pt-status-dot { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--pt-ok); box-shadow: 0 0 8px var(--pt-ok); }
+.pt-status-meta { font-family: var(--md-code-font); font-size: 0.6rem; opacity: 0.75; }
+
+.md-typeset .pt-hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.2rem; }
+.md-typeset .pt-hero-actions p { display: contents; }
+.md-typeset .pt-hero-actions .md-button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.4rem; }
+.md-typeset .pt-hero-actions .md-button--primary { background: var(--pt-neon-pink); border-color: var(--pt-neon-pink); color: var(--pt-void); }
+.md-typeset .pt-hero-actions .md-button--primary:hover,
+.md-typeset .pt-hero-actions .md-button--primary:focus-visible { background: var(--pt-neon-cyan); border-color: var(--pt-neon-cyan); color: var(--pt-void); }
+
+.md-typeset .pt-quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.8rem; margin: 0 0 1.6rem; }
+.md-typeset .pt-quick-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.8rem 1rem;
+  background: var(--pt-panel);
+  border: 1px solid var(--pt-line);
+  border-radius: var(--pt-radius);
+  color: var(--md-typeset-color);
+  font-size: 0.72rem;
+  line-height: 1.45;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.md-typeset .pt-quick-card strong { font-size: 0.95rem; color: var(--pt-neon-cyan); }
+.md-typeset .pt-quick-card:hover,
+.md-typeset .pt-quick-card:focus-visible { color: var(--md-typeset-color); border-color: var(--pt-neon-pink); transform: translateY(-2px); }
+.pt-quick-step { font-family: var(--md-code-font); font-size: 0.6rem; color: var(--pt-neon-pink); }
+
+@media screen and (max-width: 30em) {
+  .md-typeset .pt-hero { padding: 1rem; }
+  .md-typeset .pt-status { grid-template-columns: auto 1fr; }
+  .md-typeset .pt-status-meta { grid-column: 2; }
+  .md-typeset .pt-hero-actions .md-button { flex: 1 1 100%; }
+}
+
+/* ==========================================================================
+   Docs readability (see DESIGN.md)
+   ========================================================================== */
+
+/* Every page has the same 52rem text column. The grid is just wide enough for
+   that column plus both sidebars. The long selector outranks Material's own
+   sidebar margins. The header bar keeps its own width (backgrounds.css). */
+.md-grid { max-width: 78rem; }
+@media screen and (min-width: 60em) {
+  body[dir] .md-main .md-main__inner .md-content > .md-content__inner {
+    max-width: min(52rem, 100% - 1.6rem);
+    margin-inline: auto;
+  }
+}
+
+.md-typeset { line-height: 1.65; }
+.md-typeset h2 { margin-top: 2em; }
+
+/* A solid panel keeps text off the backdrop art. */
+.md-typeset .admonition,
+.md-typeset details:is(.note, .abstract, .info, .tip, .success, .question, .warning, .failure, .danger, .bug, .example, .quote) {
+  background-color: var(--pt-panel);
+  font-size: 0.74rem;
+  line-height: 1.6;
+  margin: 1.4em 0;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+  background: var(--pt-panel);
+  border: 1px solid var(--pt-line);
+  border-radius: var(--pt-radius);
+}
+.md-typeset table:not([class]) th { color: var(--pt-neon-cyan); background: rgba(0, 246, 255, 0.08); }
+.md-typeset table:not([class]) td { border-top-color: rgba(0, 246, 255, 0.12); }
+.md-typeset table:not([class]) tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.025); }
+
+/* Inline paths and commands wrap instead of widening a phone screen */
+.md-typeset :not(pre) > code {
+  padding: 0.1em 0.35em;
+  border: 1px solid rgba(0, 246, 255, 0.18);
+  border-radius: 0.2rem;
+  background: rgba(0, 246, 255, 0.07);
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.md-typeset kbd,
+.md-typeset .keys kbd {
+  font-family: var(--md-code-font);
+  font-size: 0.82em;
+  color: #fff;
+  background: #1c1c30;
+  border: 1px solid rgba(0, 246, 255, 0.45);
+  border-radius: 0.2rem;
+  box-shadow: 0 2px 0 rgba(0, 246, 255, 0.3);
+}
+
+.md-typeset :is(a, summary, button):focus-visible { outline: 2px solid var(--pt-neon-cyan); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .pt-quick-card,
+  .md-typeset .grid.cards > ul > li { transition: none; }
+  .md-typeset .pt-quick-card:hover,
+  .md-typeset .grid.cards > ul > li:hover { transform: none; }
+}
+

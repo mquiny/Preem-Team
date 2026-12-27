@@ -93,11 +93,11 @@ Make sure **"Don't prompt when reaching fallback installer"** is **ON**.
 </span>
 </summary>
 
-1. Open up Vortex, and under **Mods** select all the mods (`Ctrl+A`).
+1. Open up Vortex, and under **Mods** select all the mods (++ctrl+a++).
 2. At the bottom of Vortex select **Remove**, then check **Remove mod** from
    the popup menu, **don't select "Delete Archive"**.
 
-*If `Ctrl+A` doesn't work: select the top mod, scroll to the bottom, hold
+*If ++ctrl+a++ doesn't work: select the top mod, scroll to the bottom, hold
 `Ctrl` and select the last mod, this will highlight them all.*
 
 This will remove mods linked to Vortex and leave Vortex clean. You may have

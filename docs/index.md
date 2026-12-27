@@ -1,24 +1,38 @@
 ---
 title: Home
 description: Preem Team, a curated Cyberpunk 2077 mod collection.
+hide:
+  - navigation
+  - toc
 ---
+
+<div class="pt-hero" markdown="1">
+
+<p class="pt-hero-kicker">&gt; CONNECTION ESTABLISHED // WELCOME BACK, CHOOM</p>
 
 # PREEM TEAM // NIGHT CITY
 
-> `> CONNECTION ESTABLISHED...`
-> `> WELCOME BACK, CHOOM.`
-> `> LOADING PREEM TEAM DATABASE...`
+<p class="pt-hero-lead">A curated, staff-maintained Cyberpunk 2077 mod collection built for immersion, creativity and stability.</p>
 
-**Welcome Choom, You've reached the home of the Preem Team, we hope you enjoy your stay**
+<!-- pt-status -->
+
+<div class="pt-hero-actions" markdown="1">
+[Install Preem Edition](installation/index.md){ .md-button .md-button--primary }
+[Join our Discord](https://discord.gg/QvYzYZFmnE){ .md-button .pt-invite-button target="_blank" rel="noopener" }
+</div>
+
+</div>
+
+<nav class="pt-quick" aria-label="Quick start">
+<a class="pt-quick-card" href="installation/"><span class="pt-quick-step">01</span><strong>Install</strong><span>Follow the guide top to bottom. No modding experience needed.</span></a>
+<a class="pt-quick-card" href="installation/post_install/"><span class="pt-quick-step">02</span><strong>Set up</strong><span>Keybinds and in-game settings to do after installing.</span></a>
+<a class="pt-quick-card" href="features/"><span class="pt-quick-step">03</span><strong>Explore</strong><span>See what the collection adds to Night City.</span></a>
+<a class="pt-quick-card" href="troubleshooting/"><span class="pt-quick-step">04</span><strong>Fix a problem</strong><span>Common problems, known issues and how to bisect.</span></a>
+</nav>
 
 <div class="pt-flavor">
 "Every city's got a skeleton. Ours just happens to run on mods." - Preem Team crew
 </div>
-
-!!! tip pt-invite "Come and hang out"
-    Our discord is the heart of our community, want to hang out with some chooms, spare some photomode experiences, or have a chat with the team behind Preem Edition, this is the place to be.
-
-    [Join our Discord](https://discord.gg/QvYzYZFmnE){ .md-button .pt-invite-button target="_blank" rel="noopener" }
 
 ## Who are the Preem Team?
 
@@ -26,7 +40,7 @@ Preem Team are a bunch of experienced Cyberpunk enthusiasts, looking to make the
 
 !!! quote "Our philosophy"
     - **Immersion** - We build the collection around making Night City feel alive. Smarter crowds, more reactive AI, deeper systems for V’s needs, injuries, addictions, and the kind of small details that make the world feel connected to the roots of Night City. Everything we add is optional and adjustable, you can tailor it, tone it down, or turn it off entirely mid‑save. The goal is simple: let players sink into a version of Night City that feels more responsive, more grounded, and more personal.
-	- **Creation Focused** - After immersion, our second pillar is creativity. Photomode is one of Cyberpunk’s strongest features, and we treat it like a studio tool, not an afterthought. The collection expands character creation, clothing options, poses, lighting tools, and NPC interactions so players can shape their V and capture them exactly how they imagine. Every addition is chosen for quality, not quantity, and built to support the artists, storytellers, and screenshot creators who make the community what it is.
+    - **Creation Focused** - After immersion, our second pillar is creativity. Photomode is one of Cyberpunk’s strongest features, and we treat it like a studio tool, not an afterthought. The collection expands character creation, clothing options, poses, lighting tools, and NPC interactions so players can shape their V and capture them exactly how they imagine. Every addition is chosen for quality, not quantity, and built to support the artists, storytellers, and screenshot creators who make the community what it is.
     - **Stability first.** - Fixing bugs, improving performance, and maximizing user experience.
     - **Curated sensibly, not maximally.** - We take pride in the mods we include, they're well tested for quality, and never quantity.
     - **Well Documented.** - Our collection has a bunch of well put together and helpful guides. Even for the most unexperienced chooms out there.
@@ -74,7 +88,7 @@ The Preem Team collection typically bundles together categories like:
 
     ---
 
-    Making Night City looks a good as possible, with the least impact to your framerate. 
+    Making Night City look as good as possible, with the least impact to your framerate. 
 
 </div>
 
@@ -82,10 +96,6 @@ Exact mod lists change as the collection is updated, check the
 [Changelog](changelog/index.md) for the current state of the build.
 
 ---
-
-!!! tip "New here?"
-    Start at [Installation](installation/index.md). It's written to be followed
-    top to bottom, no prior modding experience required.
 
 <div class="pt-flavor">
 "You don't choose the collection. The collection chooses you." - probably not true, but it sounded preem.
