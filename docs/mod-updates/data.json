@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:37:14.719Z",
+ "generatedAt": "2026-12-27T08:00:08.632Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5886,9 +5886,39 @@
       }
      ],
      "foundAt": 1798288273768
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 33551,
+      "domain": "cyberpunk2077",
+      "name": "Preem Edition Character Presets"
+     },
+     "ours": {
+      "id": 184489,
+      "name": "PE Character Presets (ACU)",
+      "version": "2",
+      "category": "MAIN",
+      "uploaded": 1795750235,
+      "description": "This is compatible with the ACU (Character Preset Manger) mod. Only install one file at a time.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 196171,
+       "name": "PE Character Presets (ECC)",
+       "version": "2",
+       "category": "MAIN",
+       "uploaded": 1798328979,
+       "description": "This is compatible with the ECC (Extended Character Creator) mod. Only install one file at a time.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798358407018
     }
    ],
-   "pushedAt": "2026-12-26T12:37:14.719Z"
+   "pushedAt": "2026-12-27T08:00:08.632Z"
   }
  ]
 }
