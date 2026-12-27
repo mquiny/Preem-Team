@@ -2,26 +2,21 @@
    Preem Team — "relic malfunction" transition between pages.
 
    Instant navigation swaps a page's content in place. This plays a short
-   glitch over what arrives, after the relic glitches in the game. Usually it
-   is the mild one, blue streaks of falling data. Now and then, every fifth to
-   eighth page change, it is a full malfunction: red, a double image and a
-   jitter. Neither delays the page or strobes, and both are skipped on first
-   load and for reduced motion.
+   glitch over what arrives, after the relic glitches in the game. Most pages
+   get the mild one, blue streaks of falling data. The guides where a mistake
+   costs the most (install, update, clean and nuclear install) get the full
+   malfunction in red. Neither delays the page or strobes, and both are
+   skipped on first load and for reduced motion.
    ========================================================================== */
 (function () {
   if (typeof document$ === "undefined") return;
   var MILD = { name: "mild", length: 450, gap: 22, strength: 0.5, colours: ["0,246,255", "0,160,255"] };
   var FULL = { name: "full", length: 900, gap: 9, strength: 0.75,
-    colours: ["0,246,255", "0,246,255", "60,255,205", "0,150,255", "255,196,80"] };
+    colours: ["255,128,150", "255,128,150", "255,90,120", "255,170,185", "255,196,80"] };
+  var IMPORTANT = /\/(installation|guides\/(clean_install|nuclear_install))\//;
   var last = null;
   var timer = null;
   var frame = null;
-  var untilFull = count();
-
-  // Page changes left before the next full malfunction.
-  function count() {
-    return 5 + Math.floor(Math.random() * 4);
-  }
 
   // Long soft streaks of light smeared down the screen, sliding as they fade.
   function rain(canvas, kind) {
@@ -80,9 +75,7 @@
 
     stop();
     void document.documentElement.offsetWidth; // restarts it on quick page changes
-    untilFull -= 1;
-    var kind = untilFull > 0 ? MILD : FULL;
-    if (untilFull <= 0) untilFull = count();
+    var kind = IMPORTANT.test(here) ? FULL : MILD;
     document.documentElement.classList.add("pt-glitch-" + kind.name);
 
     var overlay = document.createElement("div");

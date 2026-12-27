@@ -1,7 +1,6 @@
-// The logo's lettering on the navigation links: each word starts with a block
-// letter ("The Team" has one only, at its start). In the Inversionz font the block letters are the lowercase ones, so
-// CSS shows the word in capitals and this marks the first letter to be
-// lowercase. The text itself is unchanged, which other scripts rely on.
+// The logo's lettering on the navigation links: each word starts with a
+// slightly larger capital, except that "The Team" has one only. This only marks the first letters for CSS; the text
+// itself is unchanged, which other scripts rely on.
 (function () {
   function mark(link) {
     if (link.querySelector(".pt-first")) return;
