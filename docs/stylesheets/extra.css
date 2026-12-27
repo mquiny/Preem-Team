@@ -333,25 +333,13 @@ html { font-size: 132.8125%; }
 
 
 /* ==========================================================================
-   Top bar with the bigger logo (see DESIGN.md). Desktop only: phones have no
-   room for it. The selectors outrank backgrounds.css, which loads later.
+   Top bar (see DESIGN.md), desktop only. The selectors outrank backgrounds.css, which loads later.
    ========================================================================== */
 @media screen and (min-width: 76.25em) {
-  .md-header .pt-header-brand-img { width: 13rem; height: auto; max-width: none; }
   header.md-header { padding-inline: 0.5rem; }
   .md-header .md-header__inner { max-width: none; padding-inline: 0.7rem; }
-  .md-header .pt-header-brand { margin-right: 0.3rem; }
   .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0.28rem; }
   .md-header .pt-header-actions { gap: 0.4rem; padding-left: 0.4rem; }
-}
-
-@media screen and (min-width: 76.25em) and (max-width: 89.99em) {
-  .md-header .pt-header-brand-img { width: 11.5rem; }
-}
-
-/* Phones and tablets */
-@media screen and (max-width: 76.24em) {
-  .md-header .pt-header-brand-img { width: 5.4rem; height: auto; }
 }
 
 /* Short of room, the two sides stop matching each other, so the tabs get the
@@ -367,21 +355,10 @@ html { font-size: 132.8125%; }
   .md-header .pt-header-actions .pt-cta-label { display: none; }
 }
 
-/* The logo sits in the middle of the space left of the tabs */
-@media screen and (min-width: 76.25em) {
-  .md-header .pt-header-left { justify-content: center; }
-  .md-header .pt-header-brand { margin-right: 0; }
-}
-
-/* Narrowest desktops: a slightly smaller logo, so the sign-in button and every
+/* Narrowest desktops: tighter tabs, so the sign-in button and every
    tab still fit */
 @media screen and (min-width: 76.25em) and (max-width: 84.99em) {
-  .md-header .pt-header-brand-img { width: 10rem; }
   .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0.2rem; }
-}
-
-@media screen and (min-width: 76.25em) and (max-width: 78.74em) {
-  .md-header .pt-header-brand-img { width: 8.4rem; }
 }
 
 /* ==========================================================================
@@ -403,4 +380,156 @@ html { font-size: 132.8125%; }
   height: auto;
   max-width: 100%;
   max-height: 80vh;
+}
+
+/* Navigation links: each one is a pill, so there is more to click and the
+   current page stands out. Sizes grow with the room available. */
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-tabs-slot .md-tabs__item,
+  .md-header .pt-header-tabs-slot .md-tabs__item:is(:first-child, :last-child) {
+    display: flex;
+    align-items: center;
+    padding-inline: 0.05rem;
+  }
+  .md-header .pt-header-tabs-slot .md-tabs__link {
+    margin: 0;
+    padding: 0.55rem 0.34rem;
+    border-radius: 999px;
+    color: #f4f4fc;
+    opacity: 1;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .md-header .pt-header-tabs-slot .md-tabs__link:is(:hover, :focus-visible) {
+    background: rgba(0, 246, 255, 0.12);
+    color: var(--pt-neon-cyan);
+  }
+  .md-header .pt-header-tabs-slot .md-tabs__item--active .md-tabs__link {
+    background: rgba(0, 246, 255, 0.18);
+    box-shadow: inset 0 0 0 1px rgba(0, 246, 255, 0.55);
+    color: var(--pt-neon-cyan);
+  }
+}
+@media screen and (min-width: 76.25em) and (max-width: 84.99em) {
+  .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0; }
+  .md-header .pt-header-tabs-slot .md-tabs__link { padding-inline: 0.22rem; }
+}
+@media screen and (min-width: 105em) {
+  .md-header .pt-header-tabs-slot .md-tabs__link { padding: 0.6rem 0.5rem; font-size: 0.8rem; }
+}
+
+.pt-header-start { display: contents; }
+
+/* The logo's lettering on the navigation links: Inversionz Unboxed by Darrell
+   Flood (dadiomouse), donationware. See javascripts/nav-lettering.js. */
+@font-face {
+  font-family: "Inversionz";
+  src: url("../assets/fonts/inversionz.ttf") format("truetype");
+  font-display: swap;
+}
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-tabs-slot .md-tabs__link {
+    font-family: "Inversionz", var(--md-text-font-family, sans-serif);
+    font-weight: 400;
+    font-size: 0.74rem;
+    letter-spacing: -0.09em;
+    text-transform: uppercase;
+  }
+}
+@media screen and (min-width: 105em) {
+  .md-header .pt-header-tabs-slot .md-tabs__link { font-size: 0.9rem; }
+}
+/* Desktop: the links have the bar to themselves. Search and sign-in hang below
+   it on the left, Discord and Collection on the right, like the figures tab. */
+@media screen and (min-width: 76.25em) {
+  .md-header .md-header__inner { position: relative; z-index: 2; }
+  .md-header .md-header__inner .pt-header-left { display: none; }
+  .md-header .md-header__inner .pt-header-tabs-slot { flex: 1 1 auto; margin: 0; }
+  .md-header .pt-header-tabs-slot .md-tabs__list { justify-content: center; height: auto; }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__item { height: auto; padding-inline: 0; }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link {
+    font-size: min(1.4vw, 1.75rem);
+    padding: 0.4em 0.45em;
+    -webkit-text-stroke: 0.2px currentColor;
+  }
+
+  /* One strip under the whole bar: the figures in the middle, and the buttons
+     laid over its two ends at the same height. */
+  .md-header .pt-header-stats {
+    box-sizing: border-box;
+    width: calc(100% - 2.4rem);
+    height: 2.5rem;
+    margin: 0 auto;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 2.5rem;
+  }
+  .md-header .md-header__inner .pt-header-right {
+    position: absolute;
+    top: 100%;
+    left: 1.2rem;
+    right: 1.2rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 0;
+    pointer-events: none;
+  }
+  .md-header .md-header__inner .pt-header-start,
+  .md-header .md-header__inner .pt-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0 0.4rem;
+    pointer-events: auto;
+  }
+  .md-header .pt-header-right :is(.pt-header-login, .pt-header-discord, .pt-header-cta),
+  .md-header .md-header__inner .pt-header-right .md-search,
+  .md-header .md-header__inner .pt-header-right .md-search__form { height: 1.9rem; }
+  .md-header .md-header__inner .pt-header-right .md-search { width: 1.9rem; }
+  /* Now on the left, search has to open rightwards. */
+  .md-header .md-header__inner .md-search__inner { left: 0; right: auto; }
+  /* The box is always open, stretching to just short of the figures in the
+     middle of the strip. Results keep a readable width below it. */
+  .md-header .md-header__inner .pt-header-right .md-search,
+  [data-md-toggle="search"] ~ .md-header .md-header__inner .pt-header-right .md-search__inner {
+    width: max(10rem, calc(50vw - 19rem));
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-header__inner .pt-header-right .md-search__input {
+    cursor: text;
+    padding: 0 0.5rem 0 2.2rem;
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-header__inner .pt-header-right .md-search__input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-header__inner .pt-header-right .md-search__form { cursor: text; }
+  /* The figures, a little larger and brighter. */
+  .md-header .pt-header-stats { font-size: 0.8rem; }
+  .md-header .pt-header-stats span { color: rgba(255, 255, 255, 0.8); }
+  .md-header .pt-header-stats b { font-size: 1.12em; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-header__inner .md-search__output { width: 34.4rem; }
+}
+.md-header .pt-header-tabs-slot .md-tabs__link .pt-first { text-transform: lowercase; font-size: 1.2em; }
+/* The logo's colours: yellow lettering, whose block capitals are yellow boxes
+   with the letter cut out, on the same dark as the page's boxes. */
+@media screen and (min-width: 76.25em) {
+  .md-header .md-header__inner { background: rgba(14, 14, 26, 0.96); border-color: rgba(255, 216, 0, 0.28); }
+  .md-header .pt-header-stats,
+  .md-header .md-header__inner .pt-header-right { border-color: rgba(255, 216, 0, 0.22); }
+  .md-header .pt-header-stats { background: rgba(14, 14, 26, 0.94); }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link,
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link:is(:hover, :focus-visible) { color: #ffd800; }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link:is(:hover, :focus-visible) { background: rgba(255, 216, 0, 0.12); }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__item--active .md-tabs__link {
+    color: #ffd800;
+    background: rgba(255, 216, 0, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(255, 216, 0, 0.6);
+  }
+  /* No outline on the boxes, which would close up the cut-out letter. */
+  .md-header .pt-header-tabs-slot .md-tabs__link .pt-first { -webkit-text-stroke: 0; }
 }

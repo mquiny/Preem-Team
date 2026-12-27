@@ -43,11 +43,8 @@
       header never reaches since the whole thing hides on scroll instead
       of that title animating in). This is just always there.
     #}
-    <div class="pt-header-left">
-    <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" class="pt-header-brand" aria-label="{{ config.site_name }}">
-      <img src="{{ 'assets/preem_logo.svg' | url }}" alt="{{ config.site_name }}" class="pt-header-brand-img">
-    </a>
-    </div>
+    {#- No logo here by choice; the empty box keeps the tabs centred. -#}
+    <div class="pt-header-left"></div>
     <label class="md-header__button md-icon" for="__drawer">
       {% set icon = config.theme.icon.menu or "material/menu" %}
       {% include ".icons/" ~ icon ~ ".svg" %}
@@ -88,6 +85,8 @@
     {% endif %}
     {# Search and the buttons, grouped to balance the brand on the left. #}
     <div class="pt-header-right">
+    {# Search: at the left of the strip under the bar on a desktop. #}
+    <div class="pt-header-start">
     {% if "material/search" in config.plugins %}
       {% set search = config.plugins["material/search"] | attr("config") %}
       {% if search.enabled %}
@@ -98,6 +97,7 @@
         {% include "partials/search.html" %}
       {% endif %}
     {% endif %}
+    </div>
     {% if config.repo_url %}
       <div class="md-header__source">
         {% include "partials/source.html" %}
