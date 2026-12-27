@@ -427,6 +427,8 @@ html { font-size: 132.8125%; }
   font-family: "Inversionz";
   src: url("../assets/fonts/inversionz.ttf") format("truetype");
   font-display: swap;
+  /* Letters only: the font draws digits and punctuation as solid blocks. */
+  unicode-range: U+0020, U+0041-005A, U+0061-007A;
 }
 @media screen and (min-width: 76.25em) {
   .md-header .pt-header-tabs-slot .md-tabs__link {
@@ -532,4 +534,23 @@ html { font-size: 132.8125%; }
   }
   /* No outline on the boxes, which would close up the cut-out letter. */
   .md-header .pt-header-tabs-slot .md-tabs__link .pt-first { -webkit-text-stroke: 0; }
+}
+/* Sign-in says what it is. */
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-right .pt-header-actions .pt-header-login { width: auto; padding: 0 0.6rem; }
+  .md-header .pt-header-right .pt-header-actions .pt-login-label { display: inline; }
+}
+/* Page titles only, in the logo's plain letters (its capitals). Section
+   headings, box titles and body text keep their own fonts. */
+.md-content .md-typeset h1 {
+  font-family: "Inversionz", var(--md-text-font-family, sans-serif);
+  font-size: clamp(1.35rem, 6vw, 2rem);
+  font-weight: 400;
+  letter-spacing: -0.13em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #ffd800;
+  text-shadow: none;
+  -webkit-text-stroke: 0.3px currentColor;
+  overflow-wrap: anywhere;
 }

@@ -60,7 +60,7 @@
   function drawButton() {
     if (!button) return;
     var signedIn = Boolean(me && me.signedIn);
-    var words = !signedIn ? "Login" : me.staff ? "Admin" : "Sign out";
+    var words = !signedIn ? "Site login" : me.staff ? "Admin Panel" : "Sign out";
     button.href = signedIn && me.staff ? panel + "/auth/login" : service + "/auth/login";
     button.title = !signedIn ? "Sign in with Discord"
       : me.staff ? "Open the Admin Panel" : "Signed in as " + me.name;
