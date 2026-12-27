@@ -246,6 +246,29 @@
 .md-typeset .pt-quick-card:focus-visible { color: var(--md-typeset-color); border-color: var(--pt-neon-pink); transform: translateY(-2px); }
 .pt-quick-step { font-family: var(--md-code-font); font-size: 0.6rem; color: var(--pt-neon-pink); }
 
+/* The hero's corner marks on the home page's other boxes. */
+.md-content__inner:has(.pt-hero) .pt-quick-card,
+.md-content__inner:has(.pt-hero) .admonition.quote,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li { position: relative; }
+.md-content__inner:has(.pt-hero) .pt-quick-card::before,
+.md-content__inner:has(.pt-hero) .admonition.quote::before,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::before,
+.md-content__inner:has(.pt-hero) .pt-quick-card::after,
+.md-content__inner:has(.pt-hero) .admonition.quote::after,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::after {
+  content: "";
+  position: absolute;
+  width: 1.1rem;
+  height: 1.1rem;
+  pointer-events: none;
+}
+.md-content__inner:has(.pt-hero) .pt-quick-card::before,
+.md-content__inner:has(.pt-hero) .admonition.quote::before,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::before { top: -1px; left: -1px; border-top: 2px solid var(--pt-neon-cyan); border-left: 2px solid var(--pt-neon-cyan); }
+.md-content__inner:has(.pt-hero) .pt-quick-card::after,
+.md-content__inner:has(.pt-hero) .admonition.quote::after,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::after { right: -1px; bottom: -1px; border-right: 2px solid var(--pt-neon-pink); border-bottom: 2px solid var(--pt-neon-pink); }
+
 @media screen and (max-width: 30em) {
   .md-typeset .pt-hero { padding: 1rem; }
   .md-typeset .pt-status { grid-template-columns: auto 1fr; }

@@ -53,7 +53,7 @@ site, not page by page.
   Never type a version into a page by hand.
 - **Quick-start cards** (`.pt-quick`): four at most, numbered, whole card is the link.
 - **Cards** (`.grid.cards`): panel background, line border, pink edge on hover.
-- **Showcase grid** (`.pt-showcase-month`): 16:9 images, `object-fit: cover`, click opens
+- **Showcase grid** (`.pt-showcase-month`): 4:5 frames showing the whole picture (`object-fit: contain`, never cropped), click opens
   the full picture. Styling only, so `scripts/apply-showcase.js` keeps working.
 - **Changelog**: solid panels, one divided row per change with the name in cyan.
   Styling only, so `scripts/apply-changelog.js` keeps working.

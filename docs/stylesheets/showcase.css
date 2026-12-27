@@ -63,9 +63,9 @@
 .md-typeset .pt-showcase-month .grid.cards li img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: 50% 20%;
+  aspect-ratio: 4 / 5; /* most screenshots are upright */
+  object-fit: contain; /* the whole screenshot, never cropped */
+  background: #000;
   margin: 0 0 0.6rem;
 }
 .md-typeset .pt-showcase-month .grid.cards li .glightbox { display: block; width: 100%; }
