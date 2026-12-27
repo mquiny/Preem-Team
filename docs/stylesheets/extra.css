@@ -383,3 +383,14 @@ html { font-size: 132.8125%; }
 @media screen and (min-width: 76.25em) and (max-width: 78.74em) {
   .md-header .pt-header-brand-img { width: 8.4rem; }
 }
+
+/* ==========================================================================
+   Dividers between steps inside dropdowns, matching the changelog. Only the
+   top-level list items, so sub-points stay grouped with their step.
+   ========================================================================== */
+.md-typeset details > :is(ol, ul) > li {
+  margin-bottom: 0;
+  padding: 0.6em 0.2em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+.md-typeset details > :is(ol, ul) > li:last-child { border-bottom: 0; }
