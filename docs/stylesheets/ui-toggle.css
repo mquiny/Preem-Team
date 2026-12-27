@@ -1,0 +1,35 @@
+/* The "try the new look" switch, bottom left. See javascripts/ui-toggle.js. */
+.pt-ui-toggle {
+  position: fixed;
+  left: 0.8rem;
+  bottom: 0.8rem;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  max-width: calc(100% - 1.6rem);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.pt-ui-toggle a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.2rem;
+  padding: 0 0.9rem;
+  border: 1px solid #00f6ff;
+  border-radius: 2rem;
+  background: #0a0a12;
+  color: #00f6ff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+
+.pt-ui-toggle a:hover,
+.pt-ui-toggle a:focus-visible {
+  border-color: #ff2e97;
+  color: #fff;
+}
+
+@media print {
+  .pt-ui-toggle { display: none; }
+}
