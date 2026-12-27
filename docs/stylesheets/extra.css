@@ -560,6 +560,10 @@ html { font-size: 132.8125%; }
   .md-header .pt-header-right .pt-header-actions .pt-header-login { width: auto; padding: 0 0.6rem; }
   .md-header .pt-header-right .pt-header-actions .pt-login-label { display: inline; }
 }
+/* The font's "I" has about twice the side space of other letters (see
+   javascripts/narrow-i.js). */
+.md-header .pt-header-tabs-slot .md-tabs__link .pt-i,
+.md-content .md-typeset h1 .pt-i { margin-left: -0.11em; margin-right: -0.12em; }
 /* Page titles only, in the logo's plain letters (its capitals). Section
    headings, box titles and body text keep their own fonts. */
 .md-content .md-typeset h1 {
