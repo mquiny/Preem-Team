@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:00:11.288Z",
+ "generatedAt": "2026-12-27T16:00:11.555Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5954,9 +5954,39 @@
       }
      ],
      "foundAt": 1798380009326
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 27394,
+      "domain": "cyberpunk2077",
+      "name": "Victor - Ex Street Kid Preset"
+     },
+     "ours": {
+      "id": 135333,
+      "name": "Victor - Male V Preset (ACU)",
+      "version": "1.0",
+      "category": "MAIN",
+      "uploaded": 1770470163,
+      "description": "ACU version of Victor, install one version only",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 196174,
+       "name": "Victor - Male V Preset (ECC)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1798329871,
+       "description": "ECC version of Victor, install one version only",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798387210416
     }
    ],
-   "pushedAt": "2026-12-27T15:00:11.288Z"
+   "pushedAt": "2026-12-27T16:00:11.555Z"
   }
  ]
 }
