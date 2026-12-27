@@ -48,7 +48,7 @@ Here's who's behind the curtain.
 
 </div>
 
-## Community Support
+## Preem Helper
 
 <div class="grid cards" markdown>
 
@@ -56,17 +56,17 @@ Here's who's behind the curtain.
 
     ---
 
-    **Role:** Community Support
+    **Role:** Preem Helper
 
     *can’t get through phantom liberty, even after almost a year*
 
     *“I’m not reading just fresh install”*
 
--   :material-account-plus:{ .lg .middle } **To Be Filled**
+-   :material-account-plus:{ .lg .middle } **Numb**
 
     ---
 
-    **Role:** Community Support
+    **Role:** Preem Helper
 
     *(add a short description here.)*
 
