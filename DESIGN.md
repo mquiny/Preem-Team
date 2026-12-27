@@ -44,6 +44,8 @@ site, not page by page.
 
 ## Components
 
+- **Top bar**: logo `docs/assets/preem_logo.svg`, `13rem` wide on large screens and smaller below `1440px`, never stretched, centred in the space left of the tabs. Every tab must stay visible from `1280px` up.
+
 - **HUD hero** (`.pt-hero`, `docs/index.md`): kicker line, title, one-sentence pitch,
   status badge, buttons. Install is primary (filled pink), Discord is secondary (outline).
 - **Status badge** (`.pt-status`): game version and collection revision. It is filled in at

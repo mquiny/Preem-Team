@@ -331,3 +331,55 @@ html { font-size: 132.8125%; }
   .md-typeset .grid.cards > ul > li:hover { transform: none; }
 }
 
+
+/* ==========================================================================
+   Top bar with the bigger logo (see DESIGN.md). Desktop only: phones have no
+   room for it. The selectors outrank backgrounds.css, which loads later.
+   ========================================================================== */
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-brand-img { width: 13rem; height: auto; max-width: none; }
+  header.md-header { padding-inline: 0.5rem; }
+  .md-header .md-header__inner { max-width: none; padding-inline: 0.7rem; }
+  .md-header .pt-header-brand { margin-right: 0.3rem; }
+  .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0.28rem; }
+  .md-header .pt-header-actions { gap: 0.4rem; padding-left: 0.4rem; }
+}
+
+@media screen and (min-width: 76.25em) and (max-width: 89.99em) {
+  .md-header .pt-header-brand-img { width: 11.5rem; }
+}
+
+/* Phones and tablets */
+@media screen and (max-width: 76.24em) {
+  .md-header .pt-header-brand-img { width: 5.4rem; height: auto; }
+}
+
+/* Short of room, the two sides stop matching each other, so the tabs get the
+   spare width. */
+@media screen and (min-width: 76.25em) and (max-width: 119.99em) {
+  .md-header .pt-header-left,
+  .md-header .pt-header-right { flex: 1 0 auto; }
+}
+
+/* Shorter still, Discord and Collection show as icons, as they do on phones. */
+@media screen and (min-width: 76.25em) and (max-width: 104.99em) {
+  .md-header .pt-header-actions .pt-discord-label,
+  .md-header .pt-header-actions .pt-cta-label { display: none; }
+}
+
+/* The logo sits in the middle of the space left of the tabs */
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-left { justify-content: center; }
+  .md-header .pt-header-brand { margin-right: 0; }
+}
+
+/* Narrowest desktops: a slightly smaller logo, so the sign-in button and every
+   tab still fit */
+@media screen and (min-width: 76.25em) and (max-width: 84.99em) {
+  .md-header .pt-header-brand-img { width: 10rem; }
+  .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0.2rem; }
+}
+
+@media screen and (min-width: 76.25em) and (max-width: 78.74em) {
+  .md-header .pt-header-brand-img { width: 8.4rem; }
+}
