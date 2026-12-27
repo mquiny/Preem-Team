@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T08:00:08.632Z",
+ "generatedAt": "2026-12-27T09:00:09.202Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -899,10 +899,10 @@
     },
     {
      "kind": "retired",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
-      "by": "mquiny",
-      "at": 1798288613555
+      "by": "excel",
+      "at": 1798358509606
      },
      "mod": {
       "id": 33326,
@@ -5447,10 +5447,10 @@
     },
     {
      "kind": "new",
-     "status": "swap",
+     "status": "dismissed",
      "marked": {
-      "by": "mquiny",
-      "at": 1798288613555
+      "by": "excel",
+      "at": 1798358509606
      },
      "mod": {
       "id": 33326,
@@ -5918,7 +5918,7 @@
      "foundAt": 1798358407018
     }
    ],
-   "pushedAt": "2026-12-27T08:00:08.632Z"
+   "pushedAt": "2026-12-27T09:00:09.202Z"
   }
  ]
 }
