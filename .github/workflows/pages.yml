@@ -54,10 +54,10 @@ jobs:
       - name: Build the design preview
         continue-on-error: true
         run: |
-          git fetch origin ui-upgrade
+          git fetch origin +ui-upgrade:refs/remotes/origin/ui-upgrade
           git worktree add ../preview HEAD
           cd ../preview
-          git -c user.name=preview -c user.email=preview@localhost merge --no-commit --no-ff FETCH_HEAD
+          git -c user.name=preview -c user.email=preview@localhost merge --no-commit --no-ff origin/ui-upgrade
           printf 'INHERIT: mkdocs.yml\nsite_url: https://preem.team/preview/\nextra:\n  preview: true\n' > preview.yml
           mkdocs build -f preview.yml -d "$GITHUB_WORKSPACE/site/preview"
 
