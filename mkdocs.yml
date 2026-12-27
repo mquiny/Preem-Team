@@ -74,7 +74,7 @@ theme:
 # old script. Bump the number on a specific file whenever you edit it
 # (no need to touch the others) to force browsers to fetch it fresh.
 extra_css:
-  - stylesheets/extra.css?v=56
+  - stylesheets/extra.css?v=62
   - stylesheets/member.css?v=13
   - stylesheets/backgrounds.css?v=21
   - stylesheets/steps.css?v=1
@@ -220,7 +220,6 @@ extra_javascript:
   - javascripts/nav-tabs-scroll.js?v=1
   - javascripts/community-gallery.js?v=1
   - javascripts/community-preset.js?v=1
-  - javascripts/nav-lettering.js?v=10
   - javascripts/member-submit.js?v=6
   - javascripts/member.js?v=8
   - javascripts/page-glitch.js?v=6

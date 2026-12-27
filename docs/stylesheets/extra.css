@@ -422,7 +422,7 @@ html { font-size: 132.8125%; }
 .pt-header-start { display: contents; }
 
 /* The logo's lettering on the navigation links: Inversionz Unboxed by Darrell
-   Flood (dadiomouse), donationware. See javascripts/nav-lettering.js. */
+   Flood (dadiomouse), donationware. */
 @font-face {
   font-family: "Inversionz";
   src: url("../assets/fonts/inversionz.ttf") format("truetype");
@@ -451,8 +451,9 @@ html { font-size: 132.8125%; }
   .md-header .pt-header-tabs-slot .md-tabs__list { justify-content: center; height: auto; }
   .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__item { height: auto; padding-inline: 0; }
   .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link {
-    font-size: min(1.4vw, 1.75rem);
-    padding: 0.4em 0.45em;
+    font-size: min(1.6vw, 2rem);
+    letter-spacing: -0.13em;
+    padding: 0.4em 0.3em;
     -webkit-text-stroke: 0.2px currentColor;
   }
 
@@ -516,11 +517,7 @@ html { font-size: 132.8125%; }
   .md-header .pt-header-stats b { font-size: 1.12em; }
   [data-md-toggle="search"]:checked ~ .md-header .md-header__inner .md-search__output { width: 34.4rem; }
 }
-/* The first letter of each link: the plain capital, the size of the letter
-   inside one of the logo's blocks. */
-.md-header .pt-header-tabs-slot .md-tabs__link .pt-first { font-size: 1.2em; }
-/* The logo's colours: yellow lettering
-   on the same dark as the page's boxes. */
+/* The logo's colours: yellow lettering on the same dark as the page's boxes. */
 @media screen and (min-width: 76.25em) {
   .md-header .md-header__inner { background: rgba(14, 14, 26, 0.96); border-color: rgba(255, 216, 0, 0.28); }
   .md-header .pt-header-stats,
@@ -534,7 +531,6 @@ html { font-size: 132.8125%; }
     background: rgba(255, 216, 0, 0.16);
     box-shadow: inset 0 0 0 1px rgba(255, 216, 0, 0.6);
   }
-  /* No outline on the boxes, which would close up the cut-out letter. */
 }
 /* Sign-in says what it is. */
 @media screen and (min-width: 76.25em) {
@@ -617,3 +613,7 @@ html { font-size: 132.8125%; }
 @keyframes pt-relic-ease { 0% { opacity: 0; } 25%, 65% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes pt-relic-mesh { 0%, 45% { opacity: 0.85; } 100% { opacity: 0.2; } }
 @keyframes pt-relic-tail { 0%, 40% { opacity: 0; } 70%, 100% { opacity: 1; } }
+
+/* Sharp corners everywhere: bars, boxes, cards, buttons, pictures and dots.
+   !important, so it also outranks the other stylesheets and inline styles. */
+*, *::before, *::after { border-radius: 0 !important; }
