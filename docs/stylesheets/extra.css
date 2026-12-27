@@ -268,6 +268,16 @@
   }
 }
 
+/* One size up: body text goes from 16px to 17px. Raising the root size, at
+   each of Material's three steps, keeps every heading, card and label in
+   proportion. */
+html { font-size: 132.8125%; }
+@media screen and (min-width: 100em) { html { font-size: 146.09375%; } }
+@media screen and (min-width: 125em) { html { font-size: 159.375%; } }
+
+/* The header keeps its old size (16/17), or its last tab is pushed off */
+.md-header { zoom: 0.9412; }
+
 .md-typeset { line-height: 1.65; }
 .md-typeset h2 { margin-top: 2em; }
 

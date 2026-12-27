@@ -34,6 +34,7 @@ Defined in `docs/stylesheets/extra.css` under `:root`. Use the variable, not the
 
 Type: Rajdhani for text, JetBrains Mono for code, labels and HUD chrome.
 Spacing steps: 0.4, 0.8, 1.2, 1.6, 2.4 rem.
+Body text is 17px: the root size is raised in `extra.css`, so size things in `rem` or `em`.
 
 ## Layout
 
