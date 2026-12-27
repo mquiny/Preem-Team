@@ -1,33 +1,96 @@
 {
- "generatedAt": "2026-12-26T13:00:00.981Z",
+ "generatedAt": "2026-12-27T21:00:00.782Z",
  "collections": [
   {
    "slug": "buqwx3",
    "display": "Preem Edition",
-   "completedAt": "2026-12-26T13:00:00.747Z",
+   "completedAt": "2026-12-27T21:00:00.581Z",
    "checked": 1161,
-   "upToDate": 1150,
+   "upToDate": 1139,
    "outdated": [
     {
      "id": 41810,
      "domain": "cyberpunk2077",
      "name": "Actually Fast Travel",
      "ours": "1.0.0",
-     "latest": "1.0.1"
+     "latest": "1.0.2"
+    },
+    {
+     "id": 40718,
+     "domain": "cyberpunk2077",
+     "name": "Aerial Slide - Start Your Slide While in Mid Air to Maintain Your Momentum",
+     "ours": "1.0.3",
+     "latest": "1.0.4"
+    },
+    {
+     "id": 4198,
+     "domain": "cyberpunk2077",
+     "name": "ArchiveXL",
+     "ours": "1.29.3",
+     "latest": "1.29.4"
+    },
+    {
+     "id": 7780,
+     "domain": "cyberpunk2077",
+     "name": "Codeware",
+     "ours": "1.22.4",
+     "latest": "1.23.0"
     },
     {
      "id": 32744,
      "domain": "cyberpunk2077",
-     "name": "De Tomaso Pantera GTS - ArchiveXL",
+     "name": "De Tomaso Pantera GTS - ArchiveXL and Garage",
      "ours": "1.1",
      "latest": "1.2"
     },
     {
+     "id": 42145,
+     "domain": "cyberpunk2077",
+     "name": "Immersive Crouch Indicator",
+     "ours": "1.0.1",
+     "latest": "1.0.2"
+    },
+    {
      "id": 41856,
      "domain": "cyberpunk2077",
-     "name": "Immersive Distant Vehicles",
+     "name": "Immersive Distant Vehicles - Seamless LOD Traffic and Busy Distant Roads",
      "ours": "1.4.1",
      "latest": "1.5.0"
+    },
+    {
+     "id": 40440,
+     "domain": "cyberpunk2077",
+     "name": "Immersive Door Opening",
+     "ours": "1.2.2",
+     "latest": "1.2.3"
+    },
+    {
+     "id": 27040,
+     "domain": "cyberpunk2077",
+     "name": "Immersive Night City Fixes - CORE",
+     "ours": "1.6",
+     "latest": "1.7"
+    },
+    {
+     "id": 17477,
+     "domain": "cyberpunk2077",
+     "name": "Minimap Widgets",
+     "ours": "3.3.0.1",
+     "latest": "3.3.1.0"
+    },
+    {
+     "id": 4805,
+     "domain": "cyberpunk2077",
+     "name": "NC Fashion Virtual Atelier",
+     "ours": "10.1.p",
+     "latest": "10.1.q"
+    },
+    {
+     "id": 33680,
+     "domain": "cyberpunk2077",
+     "name": "Preem Edition Config",
+     "ours": "1.31",
+     "latest": "1.32"
     },
     {
      "id": 37064,
@@ -44,16 +107,23 @@
      "latest": "1.18.3"
     },
     {
+     "id": 34193,
+     "domain": "cyberpunk2077",
+     "name": "SIG M7 Spear (WWCM)",
+     "ours": "1.1.4",
+     "latest": "1.1.5"
+    },
+    {
      "id": 33489,
      "domain": "cyberpunk2077",
-     "name": "Toyota Celica Supra A60 - ArchiveXL",
+     "name": "Toyota Celica Supra A60 - ArchiveXL and Garage",
      "ours": "1.0.3",
      "latest": "1.1.1"
     },
     {
      "id": 33489,
      "domain": "cyberpunk2077",
-     "name": "Toyota Celica Supra A60 - ArchiveXL",
+     "name": "Toyota Celica Supra A60 - ArchiveXL and Garage",
      "ours": "1.0.2",
      "latest": "1.1"
     },
@@ -72,6 +142,13 @@
      "latest": "3.7.0"
     },
     {
+     "id": 34195,
+     "domain": "cyberpunk2077",
+     "name": "Weapon Core Mod (WWCM)",
+     "ours": "1.2.0-hotfix",
+     "latest": "1.2.1"
+    },
+    {
      "id": 41959,
      "domain": "cyberpunk2077",
      "name": "WZ.55 - akimbo support (WWCM)",
@@ -88,7 +165,7 @@
     {
      "id": 16356,
      "domain": "cyberpunk2077",
-     "name": "Zenitex Core Dependency (5.0)",
+     "name": "Zenitex Core Dependency",
      "ours": "6.0.1",
      "latest": "6.0.2"
     }
