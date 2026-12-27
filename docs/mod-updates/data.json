@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:00:10.727Z",
+ "generatedAt": "2026-12-27T15:00:11.288Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5889,7 +5889,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798380553611
+     },
      "mod": {
       "id": 33551,
       "domain": "cyberpunk2077",
@@ -5919,7 +5923,11 @@
     },
     {
      "kind": "new",
-     "status": "open",
+     "status": "swap",
+     "marked": {
+      "by": "mquiny",
+      "at": 1798380582441
+     },
      "mod": {
       "id": 28555,
       "domain": "cyberpunk2077",
@@ -5948,7 +5956,7 @@
      "foundAt": 1798380009326
     }
    ],
-   "pushedAt": "2026-12-27T14:00:10.727Z"
+   "pushedAt": "2026-12-27T15:00:11.288Z"
   }
  ]
 }
