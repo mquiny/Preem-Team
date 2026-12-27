@@ -811,6 +811,136 @@ Game.HangoutsRomancesDebug()
 </div>
 </dialog>
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41194" data-tags="equipment-ex outfit wardrobe clothes mirror trunk towel helmet" data-nexus="41194">
+<span class="pt-mod-card-name">ThreadSwap</span>
+<span class="pt-mod-card-tagline">Change outfits where it makes sense.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41194" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">ThreadSwap</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41194.webp" alt="ThreadSwap">
+</div>
+
+Change V's clothes at an apartment wardrobe, beside a mirror or from the open trunk of V's car, without opening the wardrobe editor. It works with your saved Equipment-EX outfits.
+
+- **Activity outfits:** name outfits with keywords (shower, bed, mission, night out and more) and ThreadSwap rotates through the matching ones.
+- **Extras:** towels at mirrors, temporary motorcycle helmets, an optional fade to black and clothing sounds.
+
+- **Mod page:** [ThreadSwap on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41194), by [djoole](https://www.nexusmods.com/cyberpunk2077/users/186548016)
+
+<span class="pt-feature-caption">Image by [djoole](https://www.nexusmods.com/cyberpunk2077/users/186548016), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx40440" data-tags="door kick knock hand animation" data-nexus="40440">
+<span class="pt-mod-card-name">Immersive Door Opening</span>
+<span class="pt-mod-card-tagline">V opens doors herself.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx40440" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Immersive Door Opening</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_40440.webp" alt="Immersive Door Opening">
+</div>
+
+Press or hold **F** at a door and V opens it herself, instead of the door just obeying.
+
+- **Kick** hinged doors open, or put a hand on sliding doors.
+- **Tech doors:** with enough Technical Ability, sparks run over V's hand and the door takes an EMP glitch.
+- **Pick your moves** and the effects that go with them.
+
+- **Mod page:** [Immersive Door Opening on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40440), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41122" data-tags="vending machines ads food drinks" data-nexus="41122">
+<span class="pt-mod-card-name">Immersive Vending Machines</span>
+<span class="pt-mod-card-tagline">Animated ads, and food that matches them.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41122" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Immersive Vending Machines</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41122.webp" alt="Immersive Vending Machines">
+</div>
+
+Night City's vending machines get animated ads, and many of them sell food and drinks that match what they advertise.
+
+- **Moving ads** for 13 brands across more than 7,000 machines.
+- **Own menus:** NiCola, Leelou Beans, Moonchies, Mr. Whitey and others sell their own picks.
+- A few immersion-breaking vending issues are fixed too.
+
+- **Mod page:** [Immersive Vending Machines on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41122), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx11077" data-tags="braindance bd lizzies bar romance companion relax" data-nexus="11077">
+<span class="pt-mod-card-name">Lizzie's Braindances</span>
+<span class="pt-mod-card-tagline">A braindance catalogue at Lizzie's Bar.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx11077" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Lizzie's Braindances</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_11077.webp" alt="Lizzie&#x27;s Braindances">
+</div>
+
+Adds a braindance catalogue to Lizzie's Bar. Pick a braindance with your favourite characters to romance or hang out with them, or unwind in a relaxing one.
+
+- **Locations** include Konpeki Plaza, Arasaka Estate and private braindances at V's apartments.
+- **Mature content:** the mod page is marked adult. The mod is safe for work by default, and explicit content is only enabled after it asks you.
+
+- **Mod page:** [Lizzie's Braindances on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/11077), by [sfasvafvadevrtar](https://www.nexusmods.com/cyberpunk2077/users/137133258)
+
+<span class="pt-feature-caption">Image by [sfasvafvadevrtar](https://www.nexusmods.com/cyberpunk2077/users/137133258), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
 </div>
 </details>
 
@@ -886,6 +1016,101 @@ Switches back to first person instantly whenever you want it in the CET Menu.
 
 </div>
 </div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41322" data-tags="skydive glide landing fall damage parkour ghost in the shell" data-nexus="41322">
+<span class="pt-mod-card-name">Skyfall Dive</span>
+<span class="pt-mod-card-tagline">Dive, glide and land from great heights.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41322" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Skyfall Dive</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+Fall from 20 metres or more and V goes into a skydive inspired by Ghost in the Shell, then flips into a heavy landing.
+
+- **Glide, dash and ground pound** with fluid animations. A custom key can start the dive instead.
+- **No fall damage** by default. You can turn that back on in the CET window.
+- **Needs** Immersive Third Person or Complete Third-Person Overhaul. It also works in first person.
+
+The mod page is marked adult, so we don't show its image here.
+
+- **Mod page:** [Skyfall Dive on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41322), by [MilkshakeRoom](https://www.nexusmods.com/cyberpunk2077/users/4151350)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx40718" data-tags="slide air dash jump movement parkour momentum" data-nexus="40718">
+<span class="pt-mod-card-name">Aerial Slide</span>
+<span class="pt-mod-card-tagline">Start a slide in mid-air and keep your speed.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx40718" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Aerial Slide</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_40718.webp" alt="Aerial Slide">
+</div>
+
+Press **Crouch** in the air and V slides before touching the ground, then lands in the slide at full speed.
+
+- Works after a jump, double jump or air dash.
+- Air dash out of the slide, and get the dash back when the slide touches the ground.
+- Weapons stay ready while you slide.
+
+- **Mod page:** [Aerial Slide on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40718), by [kaporli](https://www.nexusmods.com/cyberpunk2077/users/37646835)
+
+<span class="pt-feature-caption">Image by [kaporli](https://www.nexusmods.com/cyberpunk2077/users/37646835), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41902" data-tags="pacifica ferris wheel ride johnny" data-nexus="41902">
+<span class="pt-mod-card-name">Ferris Wheel Enhanced</span>
+<span class="pt-mod-card-tagline">Ride the Pacifica Ferris Wheel.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41902" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Ferris Wheel Enhanced</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41902.webp" alt="Ferris Wheel Enhanced">
+</div>
+
+Once the NCPD activity around the Pacifica Ferris Wheel is dealt with, V can ride it.
+
+- One full rotation takes about 200 seconds. Sit, or walk around the cabin.
+- **Johnny rides along** and has something to say at the start and at the top.
+- V's pocket radio works for the whole ride.
+
+- **Mod page:** [Ferris Wheel Enhanced on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41902), by [deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601)
+
+<span class="pt-feature-caption">Image by [deceptious](https://www.nexusmods.com/cyberpunk2077/users/4035601), from the mod page.</span>
+
 </section>
 
 </div>
@@ -1117,6 +1342,39 @@ Radius, intensity, type of reaction and how likely it is can all be set in the
 </div>
 </dialog>
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41034" data-tags="twintone paint crystalcoat vehicle colours" data-nexus="41034">
+<span class="pt-mod-card-name">TwinTone Expanded</span>
+<span class="pt-mod-card-tagline">Far more room for your paint schemes.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41034" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">TwinTone Expanded</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41034.webp" style="width: auto; max-width: min(100%, 360px); display: block; margin-inline: auto;" alt="TwinTone Expanded">
+</div>
+
+Vanilla TwinTone fills up fast. This expands the collection while keeping the original scanning, buying and customising.
+
+- **64 generic** paint schemes, up from 8.
+- **32 unique** schemes per vehicle model, up from 4.
+- Scroll through them with the mouse wheel inside CrystalCoat.
+
+- **Mod page:** [TwinTone Expanded on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41034), by [thisisvanda](https://www.nexusmods.com/cyberpunk2077/users/37671540)
+
+<span class="pt-feature-caption">Image by [thisisvanda](https://www.nexusmods.com/cyberpunk2077/users/37671540), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
 </div>
 </details>
 
@@ -1215,6 +1473,105 @@ combat to stealth. Save each set as a loadout and swap in one click.
 
 </div>
 </div>
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx8326" data-tags="night vision optics kiroshi nvg cyberware" data-nexus="8326">
+<span class="pt-mod-card-name">Kiroshi Night Vision</span>
+<span class="pt-mod-card-tagline">A night vision mode for your optics.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx8326" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Kiroshi Night Vision</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_8326.webp" alt="Kiroshi Night Vision">
+</div>
+
+Adds a toggleable night vision mode to Kiroshi optics from tier 3 and up.
+
+- Buy a tier 3 or higher implant from any Ripperdoc, or upgrade the one you have.
+- Set your own keyboard or controller bind under **Night Vision CW** in the Mods menu.
+
+- **Mod page:** [Kiroshi Night Vision on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/8326), by [NexusGuy999](https://www.nexusmods.com/cyberpunk2077/users/77476393)
+
+<span class="pt-feature-caption">Image by [NexusGuy999](https://www.nexusmods.com/cyberpunk2077/users/77476393), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41653" data-tags="quickhack netrunner devices hacks stealth vending screens" data-nexus="41653">
+<span class="pt-mod-card-name">Device Quickhack Unlocked</span>
+<span class="pt-mod-card-tagline">Turn the devices around you into weapons.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41653" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Device Quickhack Unlocked</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41653.webp" alt="Device Quickhack Unlocked">
+</div>
+
+Makes almost every device in Night City worth hacking: 21 kinds of devices and 8 tactical hacks.
+
+- **Lure** enemies to a screen, then blind them, jam their weapon or worse.
+- Stun a room with a speaker, or blind a street with a traffic light.
+- **A better cyberdeck** gives you more of the hacks.
+
+- **Mod page:** [Device Quickhack Unlocked on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41653), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41576" data-tags="quickhack netrunner preview blast radius contagion" data-nexus="41576">
+<span class="pt-mod-card-name">Quickhack Target Preview</span>
+<span class="pt-mod-card-tagline">See who your quickhack hits before you spend the RAM.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41576" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Quickhack Target Preview</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41576.webp" alt="Quickhack Target Preview">
+</div>
+
+Hover a hack in the quickhack menu to see what it will do.
+
+- **Blasts** show a ring at the real size, and light up everyone inside.
+- **Spreading hacks** mark the enemy they jump to next.
+- **Lures and backup calls** show who will come.
+- Pick the colour of the ring, outline and line, or hide them.
+
+- **Mod page:** [Quickhack Target Preview on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41576), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
 </section>
 
 </div>
@@ -1449,6 +1806,39 @@ the new **Examine** prompt next to Take or Equip.
 
 </div>
 </div>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx31789" data-tags="shards reader text font conversation" data-nexus="31789">
+<span class="pt-mod-card-name">Readable Shards</span>
+<span class="pt-mod-card-tagline">Shards that are easier to read.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx31789" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Readable Shards</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_31789.webp" alt="Readable Shards">
+</div>
+
+Restyles the shard reader while respecting the format.
+
+- **Conversations read like dialogue,** with a column and colour for each speaker.
+- Adjust font size, line height, text width and paragraph spacing.
+- Adjust the background opacity and resize the reader.
+
+- **Mod page:** [Readable Shards on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/31789), by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609)
+
+<span class="pt-feature-caption">Image by [MisterChedda](https://www.nexusmods.com/cyberpunk2077/users/185259609), from the mod page.</span>
 
 </section>
 
@@ -2154,6 +2544,165 @@ seem to have been meant to have.
 - **444 enemy types,** almost 90% of Night City's melee enemies.
 
 - **Mod page:** [Enemy Melee Moves Unlocked on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34153), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx40275" data-tags="recoil gunplay shooting tactical spray" data-nexus="40275">
+<span class="pt-mod-card-name">Hardcore Recoil</span>
+<span class="pt-mod-card-tagline">A tactical, controllable spray pattern.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx40275" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Hardcore Recoil</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_40275.webp" alt="Hardcore Recoil">
+</div>
+
+Overhauls gunplay so firefights feel tense and rewarding, with a punishing but controllable recoil pattern.
+
+- The first shot of a burst is the softest and steadiest.
+- A good pick if you want your aim to matter.
+
+- **Mod page:** [Hardcore Recoil on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40275), by [OGunblade](https://www.nexusmods.com/cyberpunk2077/users/2496325)
+
+<span class="pt-feature-caption">Image by [OGunblade](https://www.nexusmods.com/cyberpunk2077/users/2496325), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx34164" data-tags="iconic weapons valentinos fogosa quasar senkoh testera" data-nexus="34164">
+<span class="pt-mod-card-name">Valentinos Cache</span>
+<span class="pt-mod-card-tagline">New iconic weapons with a Valentinos story.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx34164" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Valentinos Cache</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_34164.webp" alt="Valentinos Cache">
+</div>
+
+New Valentinos-themed iconic weapons, each with its own look, effects and place in the world.
+
+- **Fogosa** (Quasar): rapid hits can set weakened targets alight.
+- **Fogosita** (Senkoh LX) and **Tiro Loco** (Testera).
+- Start with Padre's gig **Bring Me the Head of Gustavo Orta** in Vista del Rey.
+
+- **Mod page:** [Valentinos Cache on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34164), by [ogMisoru](https://www.nexusmods.com/cyberpunk2077/users/2047584)
+
+<span class="pt-feature-caption">Image by [ogMisoru](https://www.nexusmods.com/cyberpunk2077/users/2047584), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx34192" data-tags="aug steyr bullpup assault rifle wwcm weapon gun" data-nexus="34192">
+<span class="pt-mod-card-name">Steyr AUG</span>
+<span class="pt-mod-card-tagline">A bullpup rifle with its own sound and animations.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx34192" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Steyr AUG</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_34192.webp" alt="Steyr AUG">
+</div>
+
+A Steyr AUG A3-inspired assault rifle with its own model, sounds, reloads and inspect animation.
+
+- Switch between full-auto and semi-auto.
+- Part of the WWCM weapons, sold through the WWCM Virtual Atelier store among other ways.
+
+- **Mod page:** [Steyr AUG on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34192), by [whatmynickname](https://www.nexusmods.com/cyberpunk2077/users/111790628)
+
+<span class="pt-feature-caption">Image by [whatmynickname](https://www.nexusmods.com/cyberpunk2077/users/111790628), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx34194" data-tags="deagle pistol handgun wwcm weapon gun" data-nexus="34194">
+<span class="pt-mod-card-name">Desert Eagle</span>
+<span class="pt-mod-card-tagline">A hand cannon with its own sound and animations.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx34194" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Desert Eagle</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_34194.webp" alt="Desert Eagle">
+</div>
+
+A Desert Eagle Mark XIX-inspired pistol with its own model, sounds, reloads and inspect animation.
+
+- **Buy it** at 2nd Amendment in Megabuilding H10, or from the WWCM Virtual Atelier store.
+
+- **Mod page:** [Desert Eagle on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34194), by [whatmynickname](https://www.nexusmods.com/cyberpunk2077/users/111790628)
+
+<span class="pt-feature-caption">Image by [whatmynickname](https://www.nexusmods.com/cyberpunk2077/users/111790628), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41959" data-tags="wz55 machine pistol akimbo dual wield wwcm weapon gun" data-nexus="41959">
+<span class="pt-mod-card-name">WZ.55</span>
+<span class="pt-mod-card-tagline">A compact machine pistol you can run akimbo.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41959" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">WZ.55</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41959.webp" alt="WZ.55">
+</div>
+
+A full-auto 9mm machine pistol with a 25-round magazine, its own model, sounds and animations.
+
+- **Akimbo:** equip one in each hand for the WZ.55's own two-gun animations.
+
+- **Mod page:** [WZ.55 on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41959), by [whatmynickname](https://www.nexusmods.com/cyberpunk2077/users/111790628)
+
+<span class="pt-feature-caption">Image by [whatmynickname](https://www.nexusmods.com/cyberpunk2077/users/111790628), from the mod page.</span>
 
 </section>
 
@@ -3796,6 +4345,133 @@ Fixes and expands the **Orbital Air shuttle traffic** at the spaceport.
 </div>
 </dialog>
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41105" data-tags="zenitex shop vendor interior corpo plaza location armor" data-nexus="41105">
+<span class="pt-mod-card-name">Zenitex Corpo Plaza Defense Center</span>
+<span class="pt-mod-card-tagline">A Zenitex store inside Corpo Plaza.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41105" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Zenitex Corpo Plaza Defense Center</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="../assets/zenitex_defense_center.avif" alt="A look around the Zenitex Defense Center in Corpo Plaza">
+</div>
+
+A detailed Zenitex interior in Corpo Plaza, with its own map marker, NPCs, scannable objects and shards.
+
+- **Vendors** at the reception desk sell Zenitex equipment, modules and some weapons.
+- Items from your installed Zenitex mods are added to the vendors automatically.
+- **Vendor prompts need** VendorsXL and DQC. Visit the H10 apartment first to activate DQC.
+
+- **Mod page:** [Zenitex Corpo Plaza Defense Center on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41105), by [ScorpionTank](https://www.nexusmods.com/cyberpunk2077/users/59377041)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx39414" data-tags="av sky traffic density flying" data-nexus="39414">
+<span class="pt-mod-card-name">Immersive Air Traffic</span>
+<span class="pt-mod-card-tagline">More AVs in the sky over Night City.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx39414" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Immersive Air Traffic</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_39414.webp" alt="Immersive Air Traffic">
+</div>
+
+Fills the sky with more AVs, with a density you can change on the fly, up to 10.
+
+- Stacked lanes, varied speeds and flight patterns, and mixed looks.
+- Set the time of day and a maximum for each district.
+
+- **Mod page:** [Immersive Air Traffic on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39414), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx25999" data-tags="location badlands safehouse quest militech nomad" data-nexus="25999">
+<span class="pt-mod-card-name">APEX - Sonora Canyon and Safehouse</span>
+<span class="pt-mod-card-tagline">A new Badlands area and safehouse.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx25999" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">APEX - Sonora Canyon and Safehouse</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_25999.webp" alt="APEX - Sonora Canyon and Safehouse">
+</div>
+
+Adds a new area to explore in the Badlands, built around an old Militech site, and a safehouse you unlock through a new quest.
+
+- A garage where you can summon your active vehicle.
+- Custom interactions, new shards and a new weather event.
+- **Phantom Liberty is required.**
+
+- **Mod page:** [APEX - Sonora Canyon and Safehouse on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/25999), by [Nox2182](https://www.nexusmods.com/cyberpunk2077/users/143034813)
+
+<span class="pt-feature-caption">Image by [Nox2182](https://www.nexusmods.com/cyberpunk2077/users/143034813), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx39577" data-tags="panam body outfit npc rework" data-nexus="39577">
+<span class="pt-mod-card-name">Panam Palmer - Reimagined</span>
+<span class="pt-mod-card-tagline">A reworked body and outfits for Panam.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx39577" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Panam Palmer - Reimagined</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_39577.webp" alt="Panam Palmer - Reimagined">
+</div>
+
+Reworks Panam's body, with her outfits, textures and physics adjusted to match, so the look holds up close and at a distance.
+
+- The mod page is marked adult.
+
+- **Mod page:** [Panam Palmer - Reimagined on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39577), by [GetTenSO](https://www.nexusmods.com/cyberpunk2077/users/234646541)
+
+<span class="pt-feature-caption">Image by [GetTenSO](https://www.nexusmods.com/cyberpunk2077/users/234646541), from the mod page.</span>
+
+</section>
+
+</div>
+</div>
+</dialog>
+
 </div>
 </details>
 
@@ -4587,6 +5263,35 @@ health but almost never does, so bad luck can cost you several hits.
   the other removes it completely.
 
 - **Mod page:** [Finisher Grace Fix on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/34456), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+</section>
+
+</div>
+</div>
+</dialog>
+
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-nx41802" data-tags="weapon gun position hip fire knockdown fix" data-nexus="41802">
+<span class="pt-mod-card-name">Weapon Misalignment Fix</span>
+<span class="pt-mod-card-tagline">Your gun stays put after a knockdown.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-nx41802" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Weapon Misalignment Fix</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Overview" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/mod_41802.webp" alt="Weapon Misalignment Fix">
+</div>
+
+In the base game a knockdown can leave your gun sitting too low and too close in hip fire until you reload a save. This keeps it where it belongs.
+
+- **Mod page:** [Weapon Misalignment Fix on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41802), by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158)
+
+<span class="pt-feature-caption">Image by [dnbnhlp](https://www.nexusmods.com/cyberpunk2077/users/92073158), from the mod page.</span>
 
 </section>
 
