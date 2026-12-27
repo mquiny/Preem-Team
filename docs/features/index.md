@@ -2169,6 +2169,194 @@ seem to have been meant to have.
 <summary><span class="pt-mod-group-icon">🧑</span><span class="pt-mod-group-name">Character Creator</span><span class="pt-mod-group-count" data-pt-group-count></span></summary>
 <div class="pt-mod-grid" markdown="1">
 
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-ecc" data-tags="ecc extended character creation creator looks presets body face sliders shape npc editor" data-nexus="39232">
+<span class="pt-mod-card-name">Extended Character Creation (ECC)</span>
+<span class="pt-mod-card-tagline">A new character creator: shape V past the presets.</span>
+</button>
+
+<dialog class="pt-feature-modal" id="mod-ecc" markdown="1">
+<div class="pt-feature-modal-inner" markdown="1">
+<button type="button" class="pt-feature-modal-close" data-pt-feature-close aria-label="Close">×</button>
+<p class="pt-mod-modal-title">Extended Character Creation (ECC)</p>
+<div class="pt-mod-tabs" markdown="1">
+
+<section class="pt-mod-tab" data-label="Description" markdown="1">
+
+**Every body has a story, tell yours.** Extended Character Creation (ECC) takes
+the game's character creation past its presets: broader shoulders, a slimmer
+waist, a sharper jaw, fuller lips, stronger hands, all shaped by you on a
+creator screen built for it.
+
+- **Mod page:** [Extended Character Creation on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39232)
+
+<span class="pt-feature-caption">A condensed summary by the Preem Team. See the mod page for full details.</span>
+
+</section>
+
+<section class="pt-mod-tab" data-label="What it does" markdown="1">
+
+ECC is the whole character creator now, not a tab inside the game's menu. V
+stands in the middle, the parts are on the left, and the options for the part
+you open sit on a shelf at the bottom. Everything the game offers is still
+there (skin, hair, eyes, tattoos, makeup, cyberware), with shaping on top.
+
+### Picture tiles
+
+Every option shows a picture of your own V wearing it, so you pick by looking
+instead of clicking through numbers. Modded options get pictures too.
+
+### Shape
+
+- **Rings on V** mark what you can edit. Drag a ring or use the sliders to move, size and turn a part.
+- **Face, body, hands, breasts and genitals,** sorted by body part, with separate left and right controls and a symmetry switch.
+- **Detail level:** Simple for whole parts, Medium for their pieces, Advanced for single bones.
+- **Lock, multi-select, smoothing** and a reset on every part.
+
+### Freeze and T-pose
+
+One click stops V's idle animation, breathing and blinking included, for fine
+work. T-pose puts V in a neutral stance for body edits.
+
+### Camera and stage
+
+- Scroll to zoom, hold the middle button to pan, and drag on V to turn the character and tilt the view.
+- The Camera menu has Front, Left, Right, and Focus on body or face.
+- Stage changes the background, brightness and light, and can hide the interface.
+
+### Clothing fit
+
+- Shape clothes separately from the body in 11 areas, from head to calves.
+- **Follow body** sets how much of your body edits the clothes take, so thin arms can keep normal sleeves. **Looser** adds width to the clothes only.
+- **Preview clothes** shows an outfit while you edit. With Equipment-EX installed, your outfits show on V in the creator.
+
+### NPC editor
+
+- The same screen edits named characters: Panam, Judy, Misty, Johnny and more.
+- Pick a character and one of their looks, then shape body and face with V's tools.
+- Change their hair style and colour, including modded hairs. A hair the character can't wear is greyed out and says so.
+- Each of a character's looks follows the main edits or keeps its own. NPCs keep their own clothes.
+- The edits show in the world and in photo mode.
+
+### Settings, languages and other mods
+
+- **Soft limits** keep every slider where the skin still looks right. Switch them off and a multiplier stretches every range, but past the limits the mesh tears and folds.
+- The interface is translated into the game's languages. The translations are machine made, and corrections from native speakers are welcome.
+- Other mods can ask ECC to shape their own characters with an ECC code, without either mod requiring the other.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Looks (Presets)" markdown="1">
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="../assets/ecc_character_looks_preset.avif" alt="Using the Looks button in the ECC character creator to load a premade V">
+</div>
+
+The **Looks** button in the creator lets you enable premade Vs: pick one and
+it's applied to your character.
+
+- **Save your own:** the whole character goes under a name, both the ECC shape and every game option, from skin and hair to tattoos and makeup.
+- **Apply** all of a look, only the face or only the body.
+- **Share** a look as a file, or as a code you copy and paste. Look packs install with Vortex.
+- **Randomize** rolls a new character for you.
+- **Export as mod** turns a look into a pack other players can install.
+
+Your saved looks live in `red4ext/plugins/ECCNative/presets`.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Customization" markdown="1">
+
+Open any box in the creator and pick from the options on the shelf, with a
+picture of your own V wearing each one.
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="../assets/ecc_hairstyles.avif" alt="Changing V's hairstyle in the ECC character creator">
+</div>
+
+<span class="pt-feature-caption">Hairstyles, including modded ones, picked from the shelf.</span>
+
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="../assets/ecc_eye_changes.avif" alt="Changing V's eyes in the ECC character creator">
+</div>
+
+<span class="pt-feature-caption">Eye types and colours.</span>
+
+### Face and features
+
+- **Voice**
+- **Hair:** style and colour
+- **Brows:** style and colour
+- **Eyes:** type and colour
+- **Ears, nose, cheeks, mouth and jaw**
+
+### Skin and style
+
+- **Skin:** type and colour
+- **Makeup:** style and colour
+- **Piercings:** style and colour
+- **Cyberware**
+- **Face ink**
+
+### Added by mods
+
+Options from mods are marked **MOD** in the creator. With the matching mods
+installed, these include **Heterochromia**, **Cyberware 2**, **Berry Head
+Cyberware** and its colour, and **PSI Chestware**.
+
+There are more under the **More** box at the bottom of the list.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Saves" markdown="1">
+
+- Your shape is stored in each save, so every playthrough keeps its own V.
+- Old saves load fine. Remove the mod and V goes back to vanilla; reinstall it and your shape comes back.
+- Saves and presets from older versions of ECC keep their shape in this one.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Compatibility" markdown="1">
+
+### Compatible
+
+- Immersive First Person
+- New Game Plus
+- Appearance Menu Mod (a spawned V keeps the edits)
+- NPC Full Body Physics
+- Unique V Body Shape (and the body shapes made for it)
+- Appearance Change Unlocker
+- Photo Mode UI Improvements
+- Cyber Sight
+- Boneware
+- Equipment-EX
+- Any body and skin replacers
+- Modded hairs, eyes, tattoos and other creator options added with ArchiveXL
+
+### Not compatible
+
+Mods that replace the character creation screen. ECC is the character creator
+now and doesn't run beside another one.
+
+A V saved as an NPC with Appearance Creator or AMM comes out without the ECC
+shape.
+
+</section>
+
+<section class="pt-mod-tab" data-label="Known Limits" markdown="1">
+
+- **Hair:** a hairstyle's scalp cap follows the head only, so strong forehead, cheek, jaw or ear changes can make it clip. Pick another hairstyle or ease the edit off a little.
+- **Blinking:** after big eye or eyelid changes, the lids may not close all the way.
+- **Male genitals:** the sliders shape the **Penis 2** option. Penis 1 isn't built on the bones they move.
+- **Modded hairs on NPCs:** a hair that needs bones the character doesn't have stays greyed out. On a slow or busy PC, a hair that takes too long to load can be greyed out until the next game start.
+- **NPC lists:** the NPC hair and look lists show names, without pictures.
+- **Editing** happens in character creation, at mirrors and at ripperdocs.
+
+</section>
+
+</div>
+</div>
+</dialog>
+
 <button type="button" class="pt-mod-card" data-pt-feature-open="mod-evb" data-tags="body mod evb enhanced vanilla fem v character creator">
 <span class="pt-mod-card-name">Enhanced Vanilla Body (EVB)</span>
 <span class="pt-mod-card-tagline">Preem Edition's body mod of choice.</span>
@@ -2205,7 +2393,7 @@ know more, view it yourself on Nexus Mods, which asks you to verify your age.
 </div>
 </dialog>
 
-<button type="button" class="pt-mod-card" data-pt-feature-open="mod-charactercreator" data-tags="cc body hair tattoos makeup skin" data-nexus="39232 21935 27914">
+<button type="button" class="pt-mod-card" data-pt-feature-open="mod-charactercreator" data-tags="cc body hair tattoos makeup skin" data-nexus="21935 27914">
 <span class="pt-mod-card-name">New Character Creator Options</span>
 <span class="pt-mod-card-tagline">More bodies, hair, tattoos and detail than base-game V.</span>
 </button>
