@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T17:00:11.656Z",
+ "generatedAt": "2026-12-28T04:00:10.752Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -5988,9 +5988,39 @@
       }
      ],
      "foundAt": 1798387210416
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 33688,
+      "domain": "cyberpunk2077",
+      "name": "Cara's Presets for Preem Edition"
+     },
+     "ours": {
+      "id": 174788,
+      "name": "Collection Of Presets V2 (ACU)",
+      "version": "2",
+      "category": "MAIN",
+      "uploaded": 1794034329,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 196382,
+       "name": "Collection Of Presets V2 (ECC)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1798363652,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798430409120
     }
    ],
-   "pushedAt": "2026-12-27T17:00:11.656Z"
+   "pushedAt": "2026-12-28T04:00:10.752Z"
   }
  ]
 }
