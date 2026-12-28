@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T18:00:15.444Z",
+ "generatedAt": "2026-12-28T19:00:16.501Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -6048,9 +6048,39 @@
       }
      ],
      "foundAt": 1798480812416
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 39760,
+      "domain": "cyberpunk2077",
+      "name": "Loot Icon Fix"
+     },
+     "ours": {
+      "id": 184269,
+      "name": "Loot Icon Fix - Corpses",
+      "version": "1.0.0",
+      "category": "MAIN",
+      "uploaded": 1795712487,
+      "description": "The body hide their loots from HUD issue.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 196343,
+       "name": "Loot Icon Fix - Minimap",
+       "version": "1.1.0",
+       "category": "MAIN",
+       "uploaded": 1798354146,
+       "description": "The loot not showing on the minimap issue.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798484415724
     }
    ],
-   "pushedAt": "2026-12-28T18:00:15.444Z"
+   "pushedAt": "2026-12-28T19:00:16.501Z"
   }
  ]
 }
