@@ -20,6 +20,13 @@ gets featured here automatically once it either picks up reactions from
 
 <div class="grid cards" markdown="1">
 
+<!-- SHOWCASE:ENTRY:1586932141567250492:START -->
+-   ![Screenshot posted by emilykaldwin in #🌄┃preem-gallery](assets/1586932141567250492.png)
+    **post-Heist mission new look using PE photomode, no post processing**
+    *Posted by `emilykaldwin` in #🌄┃preem-gallery*
+    [View original post](https://discord.com/channels/1543366600525217802/1543381631073525850/1586932141567250492)
+<!-- SHOWCASE:ENTRY:1586932141567250492:END -->
+
 <!-- SHOWCASE:ENTRY:1586077651469082806:START -->
 -   ![Screenshot posted by deku202 in #🌄┃preem-gallery](assets/1586077651469082806.png)
     **Showcase submission**
