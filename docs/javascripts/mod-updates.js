@@ -140,14 +140,21 @@
     host.appendChild(el("h2", null, block.display || block.slug));
 
     var progress = el("div", "pt-mu-progress");
-    var label = scan.complete
-      ? "First scan complete: " + scan.checked + " mods checked. New files are now added as they're found."
-      : "First scan in progress: " + scan.checked + (scan.total ? " of " + scan.total : "") + " mods checked so far. This page updates as it goes.";
+    // After the first scan the collection is gone through over and over. Only the
+    // admin copy is up to date enough to show how far the current pass has got.
+    var round = scan.complete && window.ptModUpdatesAdmin ? scan.round : null;
+    var checked = round ? round.checked : scan.checked;
+    var of = checked + (scan.total ? " of " + scan.total : "") + " mods checked";
+    var label = round
+      ? "Scan in progress: " + of + "." + (round.lastFinishedAt ? " Last full scan finished " + new Date(round.lastFinishedAt).toLocaleString("en-GB") + "." : "") + " New files are added as they're found."
+      : scan.complete
+        ? "First scan complete: " + scan.checked + " mods checked. New files are now added as they're found."
+        : "First scan in progress: " + of + " so far. This page updates as it goes.";
     progress.appendChild(el("span", null, label));
-    if (!scan.complete && scan.total) {
+    if ((round || !scan.complete) && scan.total) {
       var bar = el("div", "pt-mu-bar");
       var fill = el("div");
-      fill.style.width = Math.min(100, Math.round((scan.checked / scan.total) * 100)) + "%";
+      fill.style.width = Math.min(100, Math.round((checked / scan.total) * 100)) + "%";
       bar.appendChild(fill);
       progress.appendChild(bar);
     }
