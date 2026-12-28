@@ -41,7 +41,6 @@ hide:
 - Caras presets have also been ported to work with ECC
 - Mquinys Victor preset has been ported to work with ECC
 - All 3 competition winners, HughJass, Deku, Mortys presets are now in PE (ECC)
-- Judy and Panan now have ECC presets to select - Thanks excel <3, These presets need to be manually selected in the character creator (Vs apartment mirror)
 - Feedback has been given to ECC author to make "Looks" (Presets) to only show that specific gender, so only male V presets will be shown on male V characters. And vice versa, this should be coming in a future update.
 
 #### Night City Liveries
