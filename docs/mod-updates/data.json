@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T04:00:10.752Z",
+ "generatedAt": "2026-12-28T18:00:15.444Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -8,7 +8,7 @@
    "scan": {
     "complete": true,
     "checked": 1066,
-    "total": 1161,
+    "total": 1165,
     "startedAt": 1797943976286
    },
    "items": [
@@ -6018,9 +6018,39 @@
       }
      ],
      "foundAt": 1798430409120
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 25613,
+      "domain": "cyberpunk2077",
+      "name": "Vectors of Joi"
+     },
+     "ours": {
+      "id": 185997,
+      "name": "Joi_girlmask_no_logo",
+      "version": "3.2",
+      "category": "MAIN",
+      "uploaded": 1796050987,
+      "description": "Joi in blue, no logo",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 196867,
+       "name": "BR_cyberhub_2049 (video vector board) (cyan)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1798419143,
+       "description": "video version of the BR_cyberhub_2049 texture, native board color (cyan)",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798480812416
     }
    ],
-   "pushedAt": "2026-12-28T04:00:10.752Z"
+   "pushedAt": "2026-12-28T18:00:15.444Z"
   }
  ]
 }
