@@ -21,7 +21,152 @@ hide:
 
 ## Preem Edition
 
-<p class="pt-changelog-card-date">2026-12-25 · CP2077 2.51</p>
+<p class="pt-changelog-card-date">2026-12-28 · CP2077 2.51</p>
+
+<span class="pt-chip pt-chip--added">Added</span>
+<span class="pt-chip pt-chip--updated">Updated</span>
+<span class="pt-chip pt-chip--removed">Removed</span>
+
+<p class="pt-changelog-meta">Game Version <b class="pt-meta-game">2.51</b> · Revision <b class="pt-meta-rev">39</b> · Mods <b class="pt-meta-mods">1,250</b> · Released: <b class="pt-meta-date">2026-12-28</b></p>
+
+<div class="pt-changelog-outline" markdown="1">
+
+### 🔥 Preem Edition: Revision 39 🔥
+
+## 🆕 What's new
+
+#### ECC (Extended Character Creator)
+
+- All presets that were provided by the PreemTeam have been ported to ECC
+- Caras presets have also been ported to work with ECC
+- Mquinys Victor preset has been ported to work with ECC
+- All 3 competition winners, HughJass, Deku, Mortys presets are now in PE (ECC)
+- Judy and Panan now have ECC presets to select - Thanks excel <3, These presets need to be manually selected in the character creator (Vs apartment mirror)
+- Feedback has been given to ECC author to make "Looks" (Presets) to only show that specific gender, so only male V presets will be shown on male V characters. And vice versa, this should be coming in a future update.
+
+#### Night City Liveries
+
+- Adds 543 new paint looks to 31 traffic cars and 6 bus liveries: new, used and old, with dirt, rust and dirty windows.
+
+## ⚙️ Preem Config 1.32
+
+**Updating overwrites your config settings, so note down any you've changed and reapply them afterwards.**
+
+#### Ammo
+
+- You can carry more: pistol 180 → 200, SMG and assault rifle 240 → 300, machine gun 360 → 450, precision rifle and revolver 75 → 100, shotgun 50 → 75, sniper 25 → 50.
+- Combat drops are up from 12.5% to 15% for pistols, SMGs, assault rifles and machine guns, and to about 20% for the rest.
+- Ammo caches are down from 25% to 20%.
+
+#### HUD and minimap
+
+- A cleaner minimap: compasses, kill counter and gang widget are off, and map pins are on.
+- Smaller minimap text, with the time, weather and gang widgets moved.
+- The health bar no longer shows FPS or the vanilla RAM text, and debuff icons are now full colour.
+
+#### Driving, gameplay and controls
+
+- Immersive camera is now on.
+- Live dismemberment chance is down from 100 to 70.
+- The water landing variant of Climbable Tower is now on.
+- Night vision toggle has moved from N to **P**.
+
+## 🛠️ Other changes
+
+#### Removed Obsolete mods
+
+- Some more mods have been removed that have been identifed as fixed by CDPR, namely [Weapon Sway Fix](https://www.nexusmods.com/cyberpunk2077/mods/38155)
+
+#### ❌ Preventing Game Updates
+
+- Don't forget after updating to follow the steps in [our downgrading guide](../guides/downgrading.md) on how to prevent Steam/GOG/Epic (especially Epic) from updating your game if a future update comes out, this will help ensure your game and collection still runs if we get another surprise update.
+
+</div>
+
+<details class="pt-changelog-full-list" markdown="1">
+<summary>Full mod changes</summary>
+
+### Added {: .pt-changelog-h-added }
+
+- [Breathing FX](https://www.nexusmods.com/cyberpunk2077/mods/34468) (v1.4.2)
+- [Claire Romanced](https://www.nexusmods.com/cyberpunk2077/mods/42421) (v1.2)
+- [Night City Liveries - Traffic Car Paint Variety](https://www.nexusmods.com/cyberpunk2077/mods/42372) (v1.1.0)
+- [Rita Wheeler Romanced](https://www.nexusmods.com/cyberpunk2077/mods/9191) (v4.0.1)
+- [Scanner Fixed And Expanded](https://www.nexusmods.com/cyberpunk2077/mods/42505) (v1.0.0)
+- [VEREX Face Expressions Plus](https://www.nexusmods.com/cyberpunk2077/mods/40033) (vv0.9.6)
+- [Where Is This From](https://www.nexusmods.com/cyberpunk2077/mods/42387) (v1.0.1)
+
+### Updated
+
+- [Actually Fast Travel](https://www.nexusmods.com/cyberpunk2077/mods/41810) (v1.0.0 → v1.0.2)
+- [Aerial Slide - Start Your Slide While in Mid Air to Maintain Your Momentum](https://www.nexusmods.com/cyberpunk2077/mods/40718) (v1.0.3 → v1.0.4)
+- [ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/4198) (v1.29.3 → v1.29.5)
+- [Ariadne Crate Fix](https://www.nexusmods.com/cyberpunk2077/mods/41020) (v1.0.0 → v1.0.1)
+- [Cara's Presets for Preem Edition](https://www.nexusmods.com/cyberpunk2077/mods/33688) (v2 → v1)
+- [Character Creator UI Improvements](https://www.nexusmods.com/cyberpunk2077/mods/34310) (v1.1.1 → v1.2.0)
+- [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780) (v1.22.4 → v1.23.1)
+- [DX - The Sitting Collection Part 4 - Couples Poses](https://www.nexusmods.com/cyberpunk2077/mods/19697) (v1.1 → v1.2)
+- [DX Poses - The Sitting Collection Part 7](https://www.nexusmods.com/cyberpunk2077/mods/25167) (v1.0 → v1.1)
+- [Hidden Gems Enemies](https://www.nexusmods.com/cyberpunk2077/mods/26803) (v1.0.1 → v1.0.2)
+- [Immersive Crouch Indicator](https://www.nexusmods.com/cyberpunk2077/mods/42145) (v1.0.1 → v1.0.2)
+- [Immersive Distant Vehicles - Seamless LOD Traffic and Busy Distant Roads](https://www.nexusmods.com/cyberpunk2077/mods/41856) (v1.4.1 → v1.5.0)
+- [Immersive Door Opening](https://www.nexusmods.com/cyberpunk2077/mods/40440) (v1.2.2 → v1.2.3)
+- [Immersive Night City Fixes - CORE](https://www.nexusmods.com/cyberpunk2077/mods/27040) (v1.6 → v1.7)
+- [Lizzie's Braindances](https://www.nexusmods.com/cyberpunk2077/mods/11077) (v3.28 → v3.28.2)
+- [Minimap Widgets](https://www.nexusmods.com/cyberpunk2077/mods/17477) (v3.3.0.1 → v3.3.1.0)
+- [Moonrise - Natural Lunar Phases](https://www.nexusmods.com/cyberpunk2077/mods/30935) (v1.0.6 → v1.0.7)
+- [NC Fashion Virtual Atelier](https://www.nexusmods.com/cyberpunk2077/mods/4805) (v10.1.p → v10.1.q)
+- [Photomode UI Improvements](https://www.nexusmods.com/cyberpunk2077/mods/34353) (v1.5.4 → v1.5.5)
+- [Preem Edition Config](https://www.nexusmods.com/cyberpunk2077/mods/33680) (v1.31 → v1.32)
+- [Radio Hosts DJs Fix](https://www.nexusmods.com/cyberpunk2077/mods/16643) (v3.5 → v3.5.1)
+- [Reset Attributes always available - Redscript](https://www.nexusmods.com/cyberpunk2077/mods/9240) (v1.0.0.8 → v1.0.0.9)
+- [Say Something Damn It](https://www.nexusmods.com/cyberpunk2077/mods/22228) (v1.18.2 → v1.18.3)
+- [SIG M7 Spear WWCM](https://www.nexusmods.com/cyberpunk2077/mods/34193) (v1.1.4 → v1.1.5)
+- [Tony's Adult Store 2 Virtual Atelier](https://www.nexusmods.com/cyberpunk2077/mods/28555) (v4.8 → v4.9)
+- [TweakXL](https://www.nexusmods.com/cyberpunk2077/mods/4197) (v1.13.1 → v1.13.2)
+- [Untrack Quest Ultimate - No Main Quest re-tracking - No leftovers](https://www.nexusmods.com/cyberpunk2077/mods/6328) (v3.6.2 → v3.7.0)
+- [Vectors of Joi](https://www.nexusmods.com/cyberpunk2077/mods/25613) (v3.2 → v1.1)
+- [Victor - Ex Street Kid Preset](https://www.nexusmods.com/cyberpunk2077/mods/27394) (v1.0 → v1)
+- [Weapon Core Mod WWCM](https://www.nexusmods.com/cyberpunk2077/mods/34195) (v1.2.0-hotfix → v1.2.1)
+- [WZ.55 - akimbo support WWCM](https://www.nexusmods.com/cyberpunk2077/mods/41959) (v1.0.1 → v1.0.2)
+- [Zenitex Combat Vest - ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/41104) (v1.0 → v1.1)
+- [Zenitex Core Dependency](https://www.nexusmods.com/cyberpunk2077/mods/16356) (v6.0.1 → v6.0.2)
+
+### Removed {: .pt-changelog-h-removed }
+
+- [Black Lace Load Fix](https://www.nexusmods.com/cyberpunk2077/mods/37404) (v1)
+- [Savage Stun](https://www.nexusmods.com/cyberpunk2077/mods/10937) (v1.0.1)
+- [Weapon Sway Fix for 2.5](https://www.nexusmods.com/cyberpunk2077/mods/38155) (v1.1)
+
+</details>
+
+</div>
+<!-- CHANGELOG:CURRENT:ENTRY:buqwx3:END -->
+<!-- CHANGELOG:CURRENT:END -->
+
+<details class="pt-changelog-collection" markdown="1" data-collection-slug="buqwx3">
+<summary>Previous versions</summary>
+<div class="pt-changelog-cards" markdown="1">
+
+<!-- CHANGELOG:ARCHIVE:buqwx3:PREPEND_HERE -->
+
+<button type="button" class="pt-changelog-card" data-pt-changelog-open="changelog-preem-edition-36">
+<img class="pt-changelog-card-thumb" src="assets/preem_edition.webp" alt="">
+<span class="pt-changelog-card-body">
+<span class="pt-changelog-card-version">Preem Edition-36</span>
+<span class="pt-changelog-card-date">2026-12-25 · CP2077 2.51</span>
+<span class="pt-changelog-card-chips"><span class="pt-chip pt-chip--added">Added</span>
+<span class="pt-chip pt-chip--updated">Updated</span>
+<span class="pt-chip pt-chip--removed">Removed</span></span>
+</span>
+</button>
+
+<dialog class="pt-changelog-modal" id="changelog-preem-edition-36" markdown="1">
+<div class="pt-changelog-modal-inner" markdown="1">
+
+<button type="button" class="pt-changelog-modal-close" data-pt-changelog-close aria-label="Close changelog">×</button>
+
+## Preem Edition
 
 <span class="pt-chip pt-chip--added">Added</span>
 <span class="pt-chip pt-chip--updated">Updated</span>
@@ -362,14 +507,7 @@ Don't forget after updating to follow the steps in [our downgrading guide](../gu
 </details>
 
 </div>
-<!-- CHANGELOG:CURRENT:ENTRY:buqwx3:END -->
-<!-- CHANGELOG:CURRENT:END -->
-
-<details class="pt-changelog-collection" markdown="1" data-collection-slug="buqwx3">
-<summary>Previous versions</summary>
-<div class="pt-changelog-cards" markdown="1">
-
-<!-- CHANGELOG:ARCHIVE:buqwx3:PREPEND_HERE -->
+</dialog>
 
 <button type="button" class="pt-changelog-card" data-pt-changelog-open="changelog-preem-edition-38">
 <img class="pt-changelog-card-thumb" src="assets/preem_edition.webp" alt="">
