@@ -22,6 +22,8 @@ const COLLECTION = "buqwx3"; // Preem Edition
 const THUMBNAIL = "preem_edition.webp";
 // An outline written in the Admin Panel, waiting for the next release.
 const HIGHLIGHTS_PATH = path.join(__dirname, "changelog-highlights.json");
+// A write-up marked ready in the Admin Panel for a particular revision.
+const NEXT_PATH = path.join(__dirname, "changelog-next.json");
 
 const START = `<!-- CHANGELOG:CURRENT:ENTRY:${COLLECTION}:START -->`;
 const END = `<!-- CHANGELOG:CURRENT:ENTRY:${COLLECTION}:END -->`;
@@ -135,6 +137,18 @@ function dueOutline(payload) {
   return { id: waiting.noticeId, markdown: [heading ? `### ${heading}` : "", body].filter(Boolean).join("\n\n") };
 }
 
+// The ready write-up, if this release has reached the revision it is for.
+function dueNext(payload) {
+  let waiting;
+  try {
+    waiting = JSON.parse(fs.readFileSync(NEXT_PATH, "utf8"));
+  } catch {
+    return null;
+  }
+  if (!waiting?.markdown || !(Number(revisionOf(payload.version)) >= waiting.revision)) return null;
+  return { id: waiting.id, markdown: waiting.markdown };
+}
+
 // Stands in until the release is written up from the Admin Panel.
 function placeholder(payload) {
   const revision = revisionOf(payload.version);
@@ -241,13 +255,18 @@ async function main() {
   }
 
   const old = toCard(content.slice(start + START.length, end).trim(), content);
+  // The ready write-up wins over an outline from a Discord notice.
+  const next = dueNext(payload);
   const outline = dueOutline(payload);
   const mods = await modCount(revisionOf(payload.version));
-  content = content.slice(0, start) + `${START}\n${buildCurrent(payload, mods, outline || placeholder(payload))}\n` + content.slice(end);
+  content = content.slice(0, start) + `${START}\n${buildCurrent(payload, mods, next || outline || placeholder(payload))}\n` + content.slice(end);
   content = content.replace(PREVIOUS, () => `${PREVIOUS}\n\n${old}`);
 
   fs.writeFileSync(INDEX_PATH, content, "utf8");
-  // Marked used so the same outline can't go on a second release.
+  // Marked used so the same text can't go on a second release. An outline
+  // that lost to the ready write-up is used up too, or it would turn up on
+  // the release after.
+  if (next) fs.writeFileSync(NEXT_PATH, `${JSON.stringify({ used: next.id })}\n`);
   if (outline) fs.writeFileSync(HIGHLIGHTS_PATH, `${JSON.stringify({ used: outline.id })}\n`);
   console.log(`Changelog updated: "${payload.version}" is now live, and the one before is in Previous versions.`);
 }
