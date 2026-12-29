@@ -11,17 +11,6 @@
       "until": null,
       "icon": "alert",
       "confirmText": "I've read this"
-    },
-    {
-      "id": "n-ce8a88adbf",
-      "rev": 1,
-      "title": "Preem Edition is now 2.51 Compatible",
-      "message": "**Preem Edition is now 2.51 Compatible:** \n\n**For update instructions:** Click this [link](https://preem.team/installation/updating_cpe_collection/) to be taken to our update guide",
-      "style": "success",
-      "collapsible": false,
-      "dismiss": "yes",
-      "until": "2027-01-01T05:31:12.719Z",
-      "icon": "tick"
     }
   ]
 }
