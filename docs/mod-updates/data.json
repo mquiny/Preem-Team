@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T00:00:15.872Z",
+ "generatedAt": "2026-12-29T04:00:10.157Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,16 +7,16 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 157,
+    "checked": 306,
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 157,
+     "checked": 306,
      "lastFinishedAt": null
     }
    },
    "items": [],
-   "pushedAt": "2026-12-29T00:00:15.872Z"
+   "pushedAt": "2026-12-29T04:00:10.157Z"
   }
  ]
 }
