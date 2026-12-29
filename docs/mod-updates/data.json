@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:00:13.734Z",
+ "generatedAt": "2026-12-29T23:00:09.561Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,11 +7,11 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 913,
+    "checked": 989,
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 344,
+     "checked": 423,
      "lastFinishedAt": 1798545601793
     }
    },
@@ -105,9 +105,39 @@
       }
      ],
      "foundAt": 1798578005745
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 38736,
+      "domain": "cyberpunk2077",
+      "name": "MUSE - Expression Studio"
+     },
+     "ours": {
+      "id": 192744,
+      "name": "Exceltrate Edition - Bare Bones",
+      "version": "2.2.0",
+      "category": "MISCELLANEOUS",
+      "uploaded": 1797594223,
+      "description": "Bare bones, no CET Menu UI. Just the faces in Photo Mode, 153 fem and 114 masc. Works on game versions 2.51, 2.5, 2.31 and 2.21.",
+      "mentionsNewVersion": true
+     },
+     "files": [
+      {
+       "id": 197851,
+       "name": "Muse",
+       "version": "2.3.0",
+       "category": "MAIN",
+       "uploaded": 1798583627,
+       "description": "32 new faces, 51 masc faces fixed, mantis blades out in Photo Mode, pair poses, and no more double tongue on V and NPVs. Install over your old Muse.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798585202471
     }
    ],
-   "pushedAt": "2026-12-29T21:00:13.734Z"
+   "pushedAt": "2026-12-29T23:00:09.561Z"
   }
  ]
 }
