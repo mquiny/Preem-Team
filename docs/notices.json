@@ -1,6 +1,18 @@
 {
   "notices": [
     {
+      "id": "n-a2b0e17c91",
+      "rev": 1,
+      "title": "Mod.io not supported",
+      "message": "-\nPreem Edition does not support any content from mod.io, installing mod.io content along side Preem Edtion will cause crashes/incompatibility issues. \n\nThe fix for this is currently being worked on and we will update when the two can be installed together.",
+      "style": "alert",
+      "collapsible": true,
+      "dismiss": "confirm",
+      "until": null,
+      "icon": "alert",
+      "confirmText": "I've read this"
+    },
+    {
       "id": "n-ce8a88adbf",
       "rev": 1,
       "title": "Preem Edition is now 2.51 Compatible",
