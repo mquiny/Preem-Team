@@ -14,6 +14,12 @@ This page walks you through installing the full Preem Team collection, start
 to finish. Follow it top to bottom, don't skip steps, make sure to read all info boxes, don't improvise, and
 you'll have a stable, modded Night City by the end of it.
 
+!!! danger "Collection does NOT support Mod.io"
+    Please refrain from installing any Mod.io content along side nexus mods. The two do not mix, and you cannot run mods from both Nexus Mods, and Mod.io. Doing so will cause game crashes and incompatibility issues.
+
+!!! danger "We do not support Pirated copies"
+    We do not support, endorse or recommend you mod Cyberpunk with a pirated copy of the game, Please make sure you have a legitimate copy of the game aquired through Steam/GOG/Epic Games, we will not offer support to those who are running non-legit copies of the game.
+
 !!! danger "Read this before you touch anything"
     Modding Cyberpunk 2077 touches your game files directly, but do so safely
     through Vortex. If you skip an installation step and something goes
@@ -27,13 +33,10 @@ you'll have a stable, modded Night City by the end of it.
     **turn it back on as soon as the install has finished**. If it still removes
     files afterwards, add exclusions for your Cyberpunk 2077 folder and your
     Vortex downloads and staging folders.
-
-!!! danger "We do not support Pirated copies"
-    We do not support, endorse or recommend you mod Cyberpunk with a pirated copy of the game, Please make sure you have a legitimate copy of the game aquired through Steam/GOG/Epic Games, we will not offer support to those who are running non-legit copies of the game.
-
+	
 !!! tip "Credit"
     This guide was written by **mquiny**, thank you for putting it together!
-	
+
 ## Overview checklist
 
 Use this as your master checklist. Each item is explained in detail below.
