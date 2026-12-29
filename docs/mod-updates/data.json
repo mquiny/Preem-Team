@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:00:10.157Z",
+ "generatedAt": "2026-12-29T08:00:12.430Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,16 +7,47 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 306,
+    "checked": 461,
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 306,
+     "checked": 461,
      "lastFinishedAt": null
     }
    },
-   "items": [],
-   "pushedAt": "2026-12-29T04:00:10.157Z"
+   "items": [
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 34195,
+      "domain": "cyberpunk2077",
+      "name": "Weapon Core Mod (WWCM)"
+     },
+     "ours": {
+      "id": 195866,
+      "name": "WWCM 1.2.1 Redscript",
+      "version": "1.2.1",
+      "category": "OLD_VERSION",
+      "uploaded": 1798277149,
+      "description": "1.2.1 changelogs added hit sounds to quick melee for all WWCM guns (different on bodies, metal, wood, soft ground and stone)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 197335,
+       "name": "WeaponCoreMod 2.0.1",
+       "version": "2.0.1",
+       "category": "MAIN",
+       "uploaded": 1798499113,
+       "description": "2.0.0 changelogs added shared keys and settings for tactical stance and underbarrel weapons (Mod Settings > Weapon Core Mod) needed by the gunsmith weapons (SIG MCX Spear Gunsmith, HK433 Gunsmith)",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798531210437
+    }
+   ],
+   "pushedAt": "2026-12-29T08:00:12.430Z"
   }
  ]
 }
