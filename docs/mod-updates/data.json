@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:00:12.430Z",
+ "generatedAt": "2026-12-29T11:00:09.696Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,11 +7,11 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 461,
+    "checked": 572,
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 461,
+     "checked": 572,
      "lastFinishedAt": null
     }
    },
@@ -45,9 +45,39 @@
       }
      ],
      "foundAt": 1798531210437
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 25613,
+      "domain": "cyberpunk2077",
+      "name": "Vectors of Joi"
+     },
+     "ours": {
+      "id": 196851,
+      "name": "Joi_girlmask (video vector board) (blue)",
+      "version": "1.1",
+      "category": "MAIN",
+      "uploaded": 1798417254,
+      "description": "short clip of Joi posing hand to chin, native board color (blue)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 196867,
+       "name": "BR_cyberhub_2049 (video vector board) (cyan)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1798419143,
+       "description": "video version of the BR_cyberhub_2049 texture, native board color (cyan)",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798542009015
     }
    ],
-   "pushedAt": "2026-12-29T08:00:12.430Z"
+   "pushedAt": "2026-12-29T11:00:09.696Z"
   }
  ]
 }
