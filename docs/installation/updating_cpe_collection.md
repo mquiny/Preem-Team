@@ -19,6 +19,9 @@ the guide for you, no need to reinstall from scratch every time.
 
 <div class="pt-clear"></div>
 
+!!! danger "Collection does NOT support Mod.io"
+    Please refrain from installing any Mod.io content along side nexus mods. The two do not mix, and you cannot run mods from both Nexus Mods, and Mod.io. Doing so will cause game crashes and incompatibility issues.
+
 !!! danger "Read this before you touch anything"
     If you've changed any mod settings yourself, make a note of what you
     changed so you can reapply them after the update, the Preem Config
@@ -40,10 +43,10 @@ the guide for you, no need to reinstall from scratch every time.
 !!! info "Do I need to start a new save file after updating?"
     - No, if you are updating Preem Edition, and your save file worked on a previous revision, then no new save file is needed.
     - If however you manually installed a mod such as "New Game Plus - Native", certain weather mods, or mods such as "New Lifepath - Fresh Start", this might cause errors when trying to load your save if the mod in question isn't enabled. So either enable that mod on top of the collection again. Otherwise yes a new save file will be required.
-
+    
 !!! tip "Credit"
     This guide was written by **mquiny**, thank you for putting it together!
-    
+
 ## Step-by-step
 
 Tick a step off once you've finished it, your progress is saved in this
