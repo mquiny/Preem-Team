@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T19:00:12.736Z",
+ "generatedAt": "2026-12-29T21:00:13.734Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -7,11 +7,11 @@
    "display": "Preem Edition",
    "scan": {
     "complete": false,
-    "checked": 836,
+    "checked": 913,
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 267,
+     "checked": 344,
      "lastFinishedAt": 1798545601793
     }
    },
@@ -75,9 +75,39 @@
       }
      ],
      "foundAt": 1798542009015
+    },
+    {
+     "kind": "scan",
+     "status": "listed",
+     "mod": {
+      "id": 11077,
+      "domain": "cyberpunk2077",
+      "name": "Lizzie's Braindances"
+     },
+     "ours": {
+      "id": 169704,
+      "name": "Dark Future mod features",
+      "version": "3.20.2",
+      "category": "OPTIONAL",
+      "uploaded": 1793144447,
+      "description": "Adds features for Dark Future mod. After watching a BD it restores random amount of energy (20 - 40) and nerve (20 - 80). Will be expanded in future updates.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 196850,
+       "name": "Lizzie's Braindances - Customer's Guide",
+       "version": "3.28.2",
+       "category": "MAIN",
+       "uploaded": 1798416819,
+       "description": "Contains detailed description of every feature of this mod. It's more up to date than description on this page.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798578005745
     }
    ],
-   "pushedAt": "2026-12-29T19:00:12.736Z"
+   "pushedAt": "2026-12-29T21:00:13.734Z"
   }
  ]
 }
