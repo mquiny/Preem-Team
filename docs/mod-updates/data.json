@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:00:10.962Z",
+ "generatedAt": "2026-12-30T13:00:09.596Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -11,7 +11,7 @@
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 784,
+     "checked": 932,
      "lastFinishedAt": 1798545601793
     }
    },
@@ -135,9 +135,39 @@
       }
      ],
      "foundAt": 1798585202471
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 41322,
+      "domain": "cyberpunk2077",
+      "name": "Skyfall Dive"
+     },
+     "ours": {
+      "id": 192989,
+      "name": "Skyfall Dive - Immersive Requirements",
+      "version": "2",
+      "category": "OLD_VERSION",
+      "uploaded": 1797639999,
+      "description": "Fall damage immunity requires leg cyberware tier 5 or higher. Diving requires leg cyberware tier 5 or higher. Gliding requires Aerial Acrobat perk. Dashing requires Air Dash perk. Load after the main Skyfall Dive mod.",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 197914,
+       "name": "Complete Third Person Overhaul 2.51",
+       "version": "1.4",
+       "category": "MAIN",
+       "uploaded": 1798597078,
+       "description": "Requires CTPO for game version 2.51 Final landing animation will differ in this version. Only install one main file.",
+       "mentionsNewVersion": true
+      }
+     ],
+     "foundAt": 1798635608374
     }
    ],
-   "pushedAt": "2026-12-30T09:00:10.962Z"
+   "pushedAt": "2026-12-30T13:00:09.596Z"
   }
  ]
 }
