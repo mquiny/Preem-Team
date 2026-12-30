@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-30T16:00:11.612Z",
+ "generatedAt": "2026-12-30T20:00:04.044Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
    "slug": "buqwx3",
    "display": "Preem Edition",
    "scan": {
-    "complete": false,
+    "complete": true,
     "checked": 1162,
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 1044,
-     "lastFinishedAt": 1798545601793
+     "checked": 0,
+     "lastFinishedAt": 1798660803010
     }
    },
    "items": [
@@ -167,7 +167,7 @@
      "foundAt": 1798635608374
     }
    ],
-   "pushedAt": "2026-12-30T16:00:11.612Z"
+   "pushedAt": "2026-12-30T20:00:04.044Z"
   }
  ]
 }
