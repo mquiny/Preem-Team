@@ -38,10 +38,11 @@
     return node;
   }
 
-  // **bold**, *italic*, __underline__, `code` and [words](link). Everything
+  // **bold**, *italic*, __underline__, `code` and [words](link), and
+  // {small}, {large} or {huge} round words that end {/small} etc. Everything
   // else is shown as typed.
   function inline(into, text) {
-    var pattern = /`([^`]+)`|\*\*([\s\S]+?)\*\*|__([\s\S]+?)__|\*([^*\n]+)\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
+    var pattern = /`([^`]+)`|\*\*([\s\S]+?)\*\*|__([\s\S]+?)__|\*([^*\n]+)\*|\[([^\]]+)\]\(([^)\s]+)\)|\{(small|large|huge)\}([\s\S]+?)\{\/\7\}/g;
     var last = 0;
     var m;
     while ((m = pattern.exec(text))) {
@@ -55,6 +56,10 @@
         // A fresh pass, so a link can sit inside bold.
         inline(mark, m[2] || m[3] || m[4]);
         into.append(mark);
+      } else if (m[7]) {
+        var sized = make("span", "pt-notice-size-" + m[7]);
+        inline(sized, m[8]);
+        into.append(sized);
       } else {
         var url = null;
         try { url = new URL(m[6], ROOT); } catch (e) {}

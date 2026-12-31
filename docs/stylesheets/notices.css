@@ -137,3 +137,8 @@
 .md-typeset .pt-notice-body :is(ul, ol).pt-notice-right { margin-inline: auto 0; }
 .md-typeset .pt-notice-ack { justify-content: center; }
 .md-typeset .pt-notice-dismiss { margin-inline: auto; }
+
+/* Text sizes picked in the Admin Panel. */
+.md-typeset .pt-notice .pt-notice-size-small { font-size: 0.85em; }
+.md-typeset .pt-notice .pt-notice-size-large { font-size: 1.3em; line-height: 1.4; }
+.md-typeset .pt-notice .pt-notice-size-huge { font-size: 1.7em; line-height: 1.35; }
