@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:00:04.044Z",
+ "generatedAt": "2026-12-31T07:00:10.330Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -11,7 +11,7 @@
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 0,
+     "checked": 423,
      "lastFinishedAt": 1798660803010
     }
    },
@@ -165,9 +165,39 @@
       }
      ],
      "foundAt": 1798635608374
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 38736,
+      "domain": "cyberpunk2077",
+      "name": "MUSE - Expression Studio (Faces - Scenes - Mantis Blades and Poses)"
+     },
+     "ours": {
+      "id": 192744,
+      "name": "Exceltrate Edition - Bare Bones",
+      "version": "2.2.0",
+      "category": "MISCELLANEOUS",
+      "uploaded": 1797594223,
+      "description": "Bare bones, no CET Menu UI. Just the faces in Photo Mode, 153 fem and 114 masc. Works on game versions 2.51, 2.5, 2.31 and 2.21.",
+      "mentionsNewVersion": true
+     },
+     "files": [
+      {
+       "id": 198243,
+       "name": "Muse",
+       "version": "2.4.1",
+       "category": "MAIN",
+       "uploaded": 1798663592,
+       "description": "The full mod, the one to download: faces, Scenes, the Muse window and mantis blades in Photo Mode. New: each character can have their own blade colour and number of blades, and one bat reads everyone's skin and tattoos. Install over your old Muse.",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798700409508
     }
    ],
-   "pushedAt": "2026-12-30T20:00:04.044Z"
+   "pushedAt": "2026-12-31T07:00:10.330Z"
   }
  ]
 }
