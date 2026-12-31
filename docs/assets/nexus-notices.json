@@ -1,6 +1,18 @@
 {
   "images": [
     {
+      "id": "nx-ee7380edbe",
+      "file": "docs/assets/nexus/nx-ee7380edbe.png",
+      "name": "Mod.io not supported",
+      "link": "",
+      "v": 1798751560485,
+      "source": {
+        "message": "Preem Edition does not support any content from mod.io\n\n installing mod.io content along side Preem Edtion will cause crashes/incompatibility issues",
+        "style": "alert",
+        "icon": "cross"
+      }
+    },
+    {
       "id": "nx-951e680a12",
       "file": "docs/assets/nexus/nx-951e680a12.png",
       "name": "Mod.io not supported",
