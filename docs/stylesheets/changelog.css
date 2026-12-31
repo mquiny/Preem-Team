@@ -295,3 +295,30 @@
   content: "Click to hide ▲";
   transform: none;
 }
+
+/* ---- readability (see DESIGN.md) ---- */
+
+
+.md-typeset .pt-changelog-current,
+.md-typeset .pt-changelog-collection { background: var(--pt-panel); }
+
+.md-typeset .pt-changelog-outline { font-size: 0.78rem; }
+
+/* One divided row per change, so a long list can be scanned */
+.md-typeset :is(.pt-changelog-outline, .pt-changelog-full-list, .pt-changelog-modal-inner) ul {
+  margin-left: 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset :is(.pt-changelog-outline, .pt-changelog-full-list, .pt-changelog-modal-inner) ul > li {
+  margin: 0;
+  padding: 0.55em 0.2em 0.55em 0.8em;
+  border-left: 2px solid var(--pt-line);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.md-typeset .pt-changelog-outline li > strong:first-child { color: var(--pt-neon-cyan); }
+
+@media screen and (max-width: 30em) {
+  .md-typeset .pt-changelog-current,
+  .md-typeset .pt-changelog-outline { padding-inline: 0.7em; }
+}

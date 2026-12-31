@@ -1,6 +1,8 @@
 ---
 title: Showcase Archive
 description: Past months of community screenshots from the Preem Team collection.
+hide:
+  - toc
 ---
 
 # SHOWCASE ARCHIVE // COLD STORAGE

@@ -74,13 +74,13 @@ theme:
 # old script. Bump the number on a specific file whenever you edit it
 # (no need to touch the others) to force browsers to fetch it fresh.
 extra_css:
-  - stylesheets/extra.css?v=2
-  - stylesheets/member.css?v=11
+  - stylesheets/extra.css?v=64
+  - stylesheets/member.css?v=13
   - stylesheets/backgrounds.css?v=21
   - stylesheets/steps.css?v=1
   - stylesheets/features.css?v=7
-  - stylesheets/changelog.css?v=7
-  - stylesheets/showcase.css?v=1
+  - stylesheets/changelog.css?v=9
+  - stylesheets/showcase.css?v=3
   - stylesheets/issue-viewer.css?v=1
   - stylesheets/streetcred.css?v=1
   - stylesheets/spawn-commands.css?v=1
@@ -92,7 +92,6 @@ extra_css:
   - stylesheets/mod-updates.css?v=4
   - stylesheets/health-check.css?v=1
   - stylesheets/header-stats.css?v=2
-  - stylesheets/ui-toggle.css?v=1
 
 nav:
   - Home: index.md
@@ -126,7 +125,7 @@ nav:
       - Quick Commands: troubleshooting/quick_commands.md
       - Known Issues: troubleshooting/known_issues.md
   - Feedback: feedback/index.md
-  - Meet the Team:
+  - The Team:
       - team/index.md
       - StreetCred Leaderboard: team/streetcred.md
 
@@ -156,6 +155,8 @@ hooks:
   - scripts/pt_mdx_block_html.py
   - scripts/pt_nav_listed_index.py
   - scripts/pt_community.py
+  - scripts/pt_status.py
+  - scripts/pt_wide.py
 
 markdown_extensions:
   - abbr
@@ -220,10 +221,11 @@ extra_javascript:
   - javascripts/community-gallery.js?v=1
   - javascripts/community-preset.js?v=1
   - javascripts/member-submit.js?v=6
-  - javascripts/member.js?v=6
+  - javascripts/member.js?v=8
+  - javascripts/page-glitch.js?v=6
+  - javascripts/narrow-i.js?v=1
   - javascripts/notices.js?v=2
   - javascripts/mod-updates.js?v=5
   - javascripts/health-check.js?v=1
   - javascripts/giveaway-check.js?v=2
   - javascripts/header-stats.js?v=2
-  - javascripts/ui-toggle.js?v=1

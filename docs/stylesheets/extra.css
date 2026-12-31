@@ -8,6 +8,10 @@
   --pt-neon-cyan: #00f6ff;
   --pt-neon-yellow: #f4ff2e;
   --pt-void: #0a0a12;
+  --pt-ok: #78ffa0;
+  --pt-panel: rgba(14, 14, 26, 0.86);
+  --pt-line: rgba(0, 246, 255, 0.22);
+  --pt-radius: 0.4rem;
 }
 
 [data-md-color-scheme="slate"] {
@@ -169,3 +173,474 @@
 .md-copyright .pt-team-login:focus-visible {
   opacity: 1;
 }
+
+/* ==========================================================================
+   Home: HUD hero and quick-start cards (see DESIGN.md)
+   ========================================================================== */
+
+.md-typeset .pt-hero {
+  position: relative;
+  margin: 0 0 1.2rem;
+  padding: 1.6rem;
+  background: var(--pt-panel);
+  border: 1px solid var(--pt-line);
+  border-radius: var(--pt-radius);
+}
+
+/* HUD corner brackets */
+.md-typeset .pt-hero::before,
+.md-typeset .pt-hero::after {
+  content: "";
+  position: absolute;
+  width: 1.4rem;
+  height: 1.4rem;
+  pointer-events: none;
+}
+.md-typeset .pt-hero::before { top: -1px; left: -1px; border-top: 2px solid var(--pt-neon-cyan); border-left: 2px solid var(--pt-neon-cyan); }
+.md-typeset .pt-hero::after { right: -1px; bottom: -1px; border-right: 2px solid var(--pt-neon-pink); border-bottom: 2px solid var(--pt-neon-pink); }
+
+.md-typeset .pt-hero h1 { margin: 0.2rem 0 0.4rem; font-size: clamp(1.6rem, 6vw, 2.6rem); font-weight: 700; line-height: 1.1; text-wrap: balance; }
+.md-typeset .pt-hero h1 .headerlink { display: none; }
+.md-typeset .pt-hero-kicker { margin: 0; font-family: var(--md-code-font); font-size: 0.6rem; letter-spacing: 0.08em; color: var(--pt-neon-pink); }
+.md-typeset .pt-hero-lead { max-width: 48rem; margin: 0 0 1.2rem; font-size: 0.95rem; line-height: 1.5; }
+
+.md-typeset .pt-status {
+  display: inline-grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  gap: 0.2rem 0.6rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--pt-ok);
+  border-radius: var(--pt-radius);
+  background: rgba(120, 255, 160, 0.08);
+  color: #fff;
+  font-size: 0.75rem;
+}
+.md-typeset .pt-status:hover { color: #fff; background: rgba(120, 255, 160, 0.16); }
+.pt-status-dot { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--pt-ok); box-shadow: 0 0 8px var(--pt-ok); }
+.pt-status-meta { font-family: var(--md-code-font); font-size: 0.6rem; opacity: 0.75; }
+
+.md-typeset .pt-hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.2rem; }
+.md-typeset .pt-hero-actions p { display: contents; }
+.md-typeset .pt-hero-actions .md-button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.4rem; }
+.md-typeset .pt-hero-actions .md-button--primary { background: var(--pt-neon-pink); border-color: var(--pt-neon-pink); color: var(--pt-void); }
+.md-typeset .pt-hero-actions .md-button--primary:hover,
+.md-typeset .pt-hero-actions .md-button--primary:focus-visible { background: var(--pt-neon-cyan); border-color: var(--pt-neon-cyan); color: var(--pt-void); }
+
+.md-typeset .pt-quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.8rem; margin: 0 0 1.6rem; }
+.md-typeset .pt-quick-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.8rem 1rem;
+  background: var(--pt-panel);
+  border: 1px solid var(--pt-line);
+  border-radius: var(--pt-radius);
+  color: var(--md-typeset-color);
+  font-size: 0.72rem;
+  line-height: 1.45;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.md-typeset .pt-quick-card strong { font-size: 0.95rem; color: var(--pt-neon-cyan); }
+.md-typeset .pt-quick-card:hover,
+.md-typeset .pt-quick-card:focus-visible { color: var(--md-typeset-color); border-color: var(--pt-neon-pink); transform: translateY(-2px); }
+.pt-quick-step { font-family: var(--md-code-font); font-size: 0.6rem; color: var(--pt-neon-pink); }
+
+/* The hero's corner marks on the home page's other boxes. */
+.md-content__inner:has(.pt-hero) .pt-quick-card,
+.md-content__inner:has(.pt-hero) .admonition.quote,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li { position: relative; }
+.md-content__inner:has(.pt-hero) .pt-quick-card::before,
+.md-content__inner:has(.pt-hero) .admonition.quote::before,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::before,
+.md-content__inner:has(.pt-hero) .pt-quick-card::after,
+.md-content__inner:has(.pt-hero) .admonition.quote::after,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::after {
+  content: "";
+  position: absolute;
+  width: 1.1rem;
+  height: 1.1rem;
+  pointer-events: none;
+}
+.md-content__inner:has(.pt-hero) .pt-quick-card::before,
+.md-content__inner:has(.pt-hero) .admonition.quote::before,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::before { top: -1px; left: -1px; border-top: 2px solid var(--pt-neon-cyan); border-left: 2px solid var(--pt-neon-cyan); }
+.md-content__inner:has(.pt-hero) .pt-quick-card::after,
+.md-content__inner:has(.pt-hero) .admonition.quote::after,
+.md-content__inner:has(.pt-hero) .grid.cards > ul > li::after { right: -1px; bottom: -1px; border-right: 2px solid var(--pt-neon-pink); border-bottom: 2px solid var(--pt-neon-pink); }
+
+@media screen and (max-width: 30em) {
+  .md-typeset .pt-hero { padding: 1rem; }
+  .md-typeset .pt-status { grid-template-columns: auto 1fr; }
+  .md-typeset .pt-status-meta { grid-column: 2; }
+  .md-typeset .pt-hero-actions .md-button { flex: 1 1 100%; }
+}
+
+/* ==========================================================================
+   Docs readability (see DESIGN.md)
+   ========================================================================== */
+
+/* Every page has the same 52rem text column. The grid is just wide enough for
+   that column plus both sidebars. The long selector outranks Material's own
+   sidebar margins. The header bar keeps its own width (backgrounds.css). */
+.md-grid { max-width: 78rem; }
+@media screen and (min-width: 60em) {
+  body[dir] .md-main .md-main__inner .md-content > .md-content__inner {
+    max-width: min(52rem, 100% - 1.6rem);
+    margin-inline: auto;
+  }
+}
+
+/* One size up: body text goes from 16px to 17px. Raising the root size, at
+   each of Material's three steps, keeps every heading, card and label in
+   proportion. */
+html { font-size: 132.8125%; }
+@media screen and (min-width: 100em) { html { font-size: 146.09375%; } }
+@media screen and (min-width: 125em) { html { font-size: 159.375%; } }
+
+/* The header keeps its old size (16/17), or its last tab is pushed off */
+.md-header { zoom: 0.9412; }
+
+.md-typeset { line-height: 1.65; }
+.md-typeset h2 { margin-top: 2em; }
+
+/* A solid panel keeps text off the backdrop art. */
+.md-typeset .admonition,
+.md-typeset details:is(.note, .abstract, .info, .tip, .success, .question, .warning, .failure, .danger, .bug, .example, .quote) {
+  background-color: var(--pt-panel);
+  font-size: 0.74rem;
+  line-height: 1.6;
+  margin: 1.4em 0;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+  background: var(--pt-panel);
+  border: 1px solid var(--pt-line);
+  border-radius: var(--pt-radius);
+}
+.md-typeset table:not([class]) th { color: var(--pt-neon-cyan); background: rgba(0, 246, 255, 0.08); }
+.md-typeset table:not([class]) td { border-top-color: rgba(0, 246, 255, 0.12); }
+.md-typeset table:not([class]) tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.025); }
+
+/* Inline paths and commands wrap instead of widening a phone screen */
+.md-typeset :not(pre) > code {
+  padding: 0.1em 0.35em;
+  border: 1px solid rgba(0, 246, 255, 0.18);
+  border-radius: 0.2rem;
+  background: rgba(0, 246, 255, 0.07);
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.md-typeset kbd,
+.md-typeset .keys kbd {
+  font-family: var(--md-code-font);
+  font-size: 0.82em;
+  color: #fff;
+  background: #1c1c30;
+  border: 1px solid rgba(0, 246, 255, 0.45);
+  border-radius: 0.2rem;
+  box-shadow: 0 2px 0 rgba(0, 246, 255, 0.3);
+}
+
+.md-typeset :is(a, summary, button):focus-visible { outline: 2px solid var(--pt-neon-cyan); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .pt-quick-card,
+  .md-typeset .grid.cards > ul > li { transition: none; }
+  .md-typeset .pt-quick-card:hover,
+  .md-typeset .grid.cards > ul > li:hover { transform: none; }
+}
+
+
+/* ==========================================================================
+   Top bar (see DESIGN.md), desktop only. The selectors outrank backgrounds.css, which loads later.
+   ========================================================================== */
+@media screen and (min-width: 76.25em) {
+  header.md-header { padding-inline: 0.5rem; }
+  .md-header .md-header__inner { max-width: none; padding-inline: 0.7rem; }
+  .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0.28rem; }
+  .md-header .pt-header-actions { gap: 0.4rem; padding-left: 0.4rem; }
+}
+
+/* Short of room, the two sides stop matching each other, so the tabs get the
+   spare width. */
+@media screen and (min-width: 76.25em) and (max-width: 119.99em) {
+  .md-header .pt-header-left,
+  .md-header .pt-header-right { flex: 1 0 auto; }
+}
+
+/* Shorter still, Discord and Collection show as icons, as they do on phones. */
+@media screen and (min-width: 76.25em) and (max-width: 104.99em) {
+  .md-header .pt-header-actions .pt-discord-label,
+  .md-header .pt-header-actions .pt-cta-label { display: none; }
+}
+
+/* Narrowest desktops: tighter tabs, so the sign-in button and every
+   tab still fit */
+@media screen and (min-width: 76.25em) and (max-width: 84.99em) {
+  .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0.2rem; }
+}
+
+/* ==========================================================================
+   Dividers between steps inside dropdowns, matching the changelog. Only the
+   top-level list items, so sub-points stay grouped with their step.
+   ========================================================================== */
+.md-typeset details > :is(ol, ul) > li {
+  margin-bottom: 0;
+  padding: 0.6em 0.2em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+.md-typeset details > :is(ol, ul) > li:last-child { border-bottom: 0; }
+
+/* Screenshots in dropdowns use the room available. The pages ask for about
+   500px, which made them unreadable. Never bigger than the real image, and
+   never taller than the screen. Click still opens them full size. */
+.md-typeset details img[width] {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 80vh;
+}
+
+/* Navigation links: each one is a pill, so there is more to click and the
+   current page stands out. Sizes grow with the room available. */
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-tabs-slot .md-tabs__item,
+  .md-header .pt-header-tabs-slot .md-tabs__item:is(:first-child, :last-child) {
+    display: flex;
+    align-items: center;
+    padding-inline: 0.05rem;
+  }
+  .md-header .pt-header-tabs-slot .md-tabs__link {
+    margin: 0;
+    padding: 0.55rem 0.34rem;
+    border-radius: 999px;
+    color: #f4f4fc;
+    opacity: 1;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .md-header .pt-header-tabs-slot .md-tabs__link:is(:hover, :focus-visible) {
+    background: rgba(0, 246, 255, 0.12);
+    color: var(--pt-neon-cyan);
+  }
+  .md-header .pt-header-tabs-slot .md-tabs__item--active .md-tabs__link {
+    background: rgba(0, 246, 255, 0.18);
+    box-shadow: inset 0 0 0 1px rgba(0, 246, 255, 0.55);
+    color: var(--pt-neon-cyan);
+  }
+}
+@media screen and (min-width: 76.25em) and (max-width: 84.99em) {
+  .md-header .pt-header-tabs-slot .md-tabs__item { padding-inline: 0; }
+  .md-header .pt-header-tabs-slot .md-tabs__link { padding-inline: 0.22rem; }
+}
+@media screen and (min-width: 105em) {
+  .md-header .pt-header-tabs-slot .md-tabs__link { padding: 0.6rem 0.5rem; font-size: 0.8rem; }
+}
+
+.pt-header-start { display: contents; }
+
+/* The logo's lettering on the navigation links: Inversionz Unboxed by Darrell
+   Flood (dadiomouse), donationware. */
+@font-face {
+  font-family: "Inversionz";
+  src: url("../assets/fonts/inversionz.ttf") format("truetype");
+  font-display: swap;
+  /* Letters only: the font draws digits and punctuation as solid blocks. */
+  unicode-range: U+0020, U+0041-005A, U+0061-007A;
+}
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-tabs-slot .md-tabs__link {
+    font-family: "Inversionz", var(--md-text-font-family, sans-serif);
+    font-weight: 400;
+    font-size: 0.74rem;
+    letter-spacing: -0.09em;
+    text-transform: uppercase;
+  }
+}
+@media screen and (min-width: 105em) {
+  .md-header .pt-header-tabs-slot .md-tabs__link { font-size: 0.9rem; }
+}
+/* Desktop: the links have the bar to themselves. Search and sign-in hang below
+   it on the left, Discord and Collection on the right, like the figures tab. */
+@media screen and (min-width: 76.25em) {
+  .md-header .md-header__inner { position: relative; z-index: 2; }
+  .md-header .md-header__inner .pt-header-left { display: none; }
+  .md-header .md-header__inner .pt-header-tabs-slot { flex: 1 1 auto; margin: 0; }
+  .md-header .pt-header-tabs-slot .md-tabs__list { justify-content: center; height: auto; }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__item { height: auto; padding-inline: 0; }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link {
+    font-size: min(1.6vw, 2rem);
+    letter-spacing: -0.13em;
+    padding: 0.4em 0.3em;
+    -webkit-text-stroke: 0.2px currentColor;
+  }
+
+  /* One strip under the whole bar: the figures in the middle, and the buttons
+     laid over its two ends at the same height. */
+  .md-header .pt-header-stats {
+    box-sizing: border-box;
+    width: calc(100% - 2.4rem);
+    height: 2.5rem;
+    margin: 0 auto;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 2.5rem;
+  }
+  .md-header .md-header__inner .pt-header-right {
+    position: absolute;
+    top: 100%;
+    left: 1.2rem;
+    right: 1.2rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 0;
+    pointer-events: none;
+  }
+  .md-header .md-header__inner .pt-header-start,
+  .md-header .md-header__inner .pt-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0 0.4rem;
+    pointer-events: auto;
+  }
+  .md-header .pt-header-right :is(.pt-header-login, .pt-header-discord, .pt-header-cta),
+  .md-header .md-header__inner .pt-header-right .md-search,
+  .md-header .md-header__inner .pt-header-right .md-search__form { height: 1.9rem; }
+  .md-header .md-header__inner .pt-header-right .md-search { width: 1.9rem; }
+  /* Now on the left, search has to open rightwards. */
+  .md-header .md-header__inner .md-search__inner { left: 0; right: auto; }
+  /* The box is always open, stretching to just short of the figures in the
+     middle of the strip. Results keep a readable width below it. */
+  .md-header .md-header__inner .pt-header-right .md-search,
+  [data-md-toggle="search"] ~ .md-header .md-header__inner .pt-header-right .md-search__inner {
+    width: max(10rem, calc(50vw - 19rem));
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-header__inner .pt-header-right .md-search__input {
+    cursor: text;
+    padding: 0 0.5rem 0 2.2rem;
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-header__inner .pt-header-right .md-search__input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-header__inner .pt-header-right .md-search__form { cursor: text; }
+  /* The figures, a little larger and brighter. */
+  .md-header .pt-header-stats { font-size: 0.8rem; }
+  .md-header .pt-header-stats span { color: rgba(255, 255, 255, 0.8); }
+  .md-header .pt-header-stats b { font-size: 1.12em; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-header__inner .md-search__output { width: 34.4rem; }
+}
+/* The logo's colours: yellow lettering on the same dark as the page's boxes. */
+@media screen and (min-width: 76.25em) {
+  .md-header .md-header__inner { background: rgba(14, 14, 26, 0.96); border-color: rgba(255, 216, 0, 0.28); }
+  .md-header .pt-header-stats,
+  .md-header .md-header__inner .pt-header-right { border-color: rgba(255, 216, 0, 0.22); }
+  .md-header .pt-header-stats { background: rgba(14, 14, 26, 0.94); }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link,
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link:is(:hover, :focus-visible) { color: #ffd800; }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__link:is(:hover, :focus-visible) { background: rgba(255, 216, 0, 0.12); }
+  .md-header .md-header__inner .pt-header-tabs-slot .md-tabs__item--active .md-tabs__link {
+    color: #ffd800;
+    background: rgba(255, 216, 0, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(255, 216, 0, 0.6);
+  }
+}
+/* Sign-in says what it is. */
+@media screen and (min-width: 76.25em) {
+  .md-header .pt-header-right .pt-header-actions .pt-header-login { width: auto; padding: 0 0.6rem; }
+  .md-header .pt-header-right .pt-header-actions .pt-login-label { display: inline; }
+}
+/* The font's "I" has about twice the side space of other letters (see
+   javascripts/narrow-i.js). */
+.md-header .pt-header-tabs-slot .md-tabs__link .pt-i,
+.md-content .md-typeset h1 .pt-i { margin-left: -0.11em; margin-right: -0.12em; }
+/* Page titles only, in the logo's plain letters (its capitals). Section
+   headings, box titles and body text keep their own fonts. */
+.md-content .md-typeset h1 {
+  font-family: "Inversionz", var(--md-text-font-family, sans-serif);
+  font-size: clamp(1.35rem, 6vw, 2rem);
+  font-weight: 400;
+  letter-spacing: -0.13em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #ffd800;
+  text-shadow: none;
+  -webkit-text-stroke: 0.3px currentColor;
+  overflow-wrap: anywhere;
+}
+
+/* Staff's way into the Admin Panel, in the logo's yellow. */
+.md-header .pt-header-right .pt-header-actions a.pt-header-login.is-staff { border-color: #ffd800; background: #ffd800; color: #0a0a12; }
+.md-header .pt-header-right .pt-header-actions a.pt-header-login.is-staff:hover,
+.md-header .pt-header-right .pt-header-actions a.pt-header-login.is-staff:focus-visible { background: #ffe54d; color: #0a0a12; }
+
+/* Page-to-page relic glitches (page-glitch.js). The mild one is a small cyan
+   shiver under blue streaks. The full malfunction, kept for the important
+   guides, arrives as a red/cyan double image that jitters into place under
+   falling red data. */
+.pt-glitch-mild .md-main__inner { animation: pt-relic-shiver 0.4s steps(1, end) both; }
+@keyframes pt-relic-shiver {
+  0%   { opacity: 0.6; transform: translateX(-3px); filter: drop-shadow(4px 0 rgba(0, 246, 255, 0.55)); }
+  20%  { opacity: 1; transform: translateX(2px); }
+  40%  { transform: none; filter: drop-shadow(-3px 0 rgba(0, 120, 255, 0.45)); }
+  65%, 100% { transform: none; filter: none; }
+}
+.pt-glitch-full .md-main__inner { animation: pt-relic-page 0.7s steps(1, end) both; }
+@keyframes pt-relic-page {
+  0%   { opacity: 0.7; transform: translateX(-4px); filter: drop-shadow(6px 0 rgba(255, 128, 150, 0.5)) drop-shadow(-6px 0 rgba(0, 246, 255, 0.45)); }
+  14%  { opacity: 1; transform: translateX(4px); }
+  28%  { transform: translateX(-2px); filter: drop-shadow(4px 0 rgba(255, 128, 150, 0.45)) drop-shadow(-4px 0 rgba(0, 246, 255, 0.4)); }
+  46%  { transform: translateX(2px); }
+  64%  { transform: none; filter: drop-shadow(2px 0 rgba(255, 128, 150, 0.35)) drop-shadow(-2px 0 rgba(0, 246, 255, 0.3)); }
+  85%, 100% { transform: none; filter: none; }
+}
+/* The overlay: falling streaks over a fine pixel mesh, like the game's screen
+   breaking into its dots. The full one is washed in a pale red. Everything
+   eases in and out; nothing flashes. */
+.pt-relic {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  pointer-events: none;
+}
+.pt-relic canvas { display: block; width: 100%; height: 100%; }
+.pt-relic::before,
+.pt-relic::after { content: ""; position: absolute; inset: 0; }
+.pt-relic::before {
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.55) 0 1px, transparent 1px 4px);
+}
+.pt-relic-mild { animation: pt-relic-fade 0.45s ease-out both; }
+.pt-relic-mild::before { opacity: 0.35; }
+.pt-relic-mild::after { display: none; }
+.pt-relic-full {
+  -webkit-backdrop-filter: saturate(1.5) contrast(1.1);
+  backdrop-filter: saturate(1.5) contrast(1.1);
+  background: linear-gradient(180deg, rgba(255, 185, 60, 0.1), rgba(255, 110, 135, 0.14) 45%, rgba(150, 40, 70, 0.2));
+  animation: pt-relic-ease 0.9s ease-in-out both;
+}
+.pt-relic-full::before { animation: pt-relic-mesh 0.9s ease-in-out both; }
+.pt-relic-full::after {
+  background: radial-gradient(ellipse at center, transparent 45%, rgba(255, 110, 135, 0.22) 100%);
+  animation: pt-relic-tail 0.9s ease-in-out both;
+}
+@keyframes pt-relic-fade { 0%, 60% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes pt-relic-ease { 0% { opacity: 0; } 25%, 65% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes pt-relic-mesh { 0%, 45% { opacity: 0.85; } 100% { opacity: 0.2; } }
+@keyframes pt-relic-tail { 0%, 40% { opacity: 0; } 70%, 100% { opacity: 1; } }
+
+/* Sharp corners everywhere: bars, boxes, cards, buttons, pictures and dots.
+   !important, so it also outranks the other stylesheets and inline styles. */
+*, *::before, *::after { border-radius: 0 !important; }

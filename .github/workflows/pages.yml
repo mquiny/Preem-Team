@@ -48,18 +48,8 @@ jobs:
       - name: Build site
         run: mkdocs build
 
-      # A second copy at /preview/ for people to try the new design: today's
-      # content with the ui-upgrade branch merged over it, so it never goes
-      # stale. If that fails, the normal site still deploys, without the switch.
-      - name: Build the design preview
-        continue-on-error: true
-        run: |
-          git fetch origin +ui-upgrade:refs/remotes/origin/ui-upgrade
-          git worktree add ../preview HEAD
-          cd ../preview
-          git -c user.name=preview -c user.email=preview@localhost merge --no-commit --no-ff origin/ui-upgrade
-          printf 'INHERIT: mkdocs.yml\nsite_url: https://preem.team/preview/\nextra:\n  preview: true\n' > preview.yml
-          mkdocs build -f preview.yml -d "$GITHUB_WORKSPACE/site/preview"
+      - name: Redirect the old /preview/ addresses
+        run: python scripts/preview_redirects.py site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

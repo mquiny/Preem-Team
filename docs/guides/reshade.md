@@ -234,7 +234,7 @@ and the shader packages installed.
 </span>
 </summary>
 
-Launch Cyberpunk 2077 normally. Once you're in-game, press **HOME / POS1** to
+Launch Cyberpunk 2077 normally. Once you're in-game, press ++home++ (POS1) to
 open the ReShade overlay.
 
 The first time you open ReShade, you may be presented with its tutorial. You
@@ -250,11 +250,11 @@ can follow the tutorial or skip it.
 </span>
 </summary>
 
-1. Open the ReShade overlay with **HOME / POS1**.
+1. Open the ReShade overlay with ++home++ (POS1).
 2. At the top of the ReShade interface, find the preset selection menu.
 3. Select your desired `.ini` preset. ReShade will load the effects defined by
    that preset.
-4. Close the overlay by pressing **HOME / POS1**.
+4. Close the overlay by pressing ++home++ (POS1).
 
 Your preset should now be active.
 
@@ -284,7 +284,7 @@ you're unsure whether the preset is actually being applied.
 ## Troubleshooting
 
 ??? failure "ReShade doesn't appear"
-    If pressing **HOME / POS1** does nothing, first check that ReShade was
+    If pressing ++home++ (POS1) does nothing, first check that ReShade was
     installed to the correct executable:
     `Cyberpunk 2077\bin\x64\Cyberpunk2077.exe`. Also make sure you selected
     **DirectX 10/11/12** during installation.
@@ -346,6 +346,6 @@ If you already know what you're doing, the entire process is essentially:
 5. Finish installation
 6. Place/select your `.ini` preset
 7. Launch Cyberpunk 2077
-8. Press **HOME / POS1**
+8. Press ++home++ (POS1)
 9. Select your preset
 10. Happy gaming!

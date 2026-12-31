@@ -1,6 +1,8 @@
 ---
 title: Showcase
 description: Community screenshots from the Preem Team collection.
+hide:
+  - toc
 ---
 
 # SHOWCASE // NIGHT CITY, THROUGH YOUR EYES
