@@ -64,6 +64,9 @@ Use this as your master checklist. Each item is explained in detail below.
 	- If you are experiencing issues with your previous save when moving to Preem Edition, it could be because of a mod you've had previously. So you will have to go back and enable mods you've had previously to see if your save file loads.
 	
 	
+!!! info "Don't own the Phantom Liberty DLC?"
+    If you don't own the Phantom Liberty DLC you will experience crashing when trying to boot the game, if this is happening disable [this mod](https://www.nexusmods.com/cyberpunk2077/mods/22696).
+
 ## Prerequisites
 
 Sort these out **before** you start the install. It only needs doing once, and
