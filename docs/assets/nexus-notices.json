@@ -1,6 +1,18 @@
 {
   "images": [
     {
+      "id": "nx-dd76eeb731",
+      "file": "docs/assets/nexus/nx-dd76eeb731.png",
+      "name": "Visit our website",
+      "link": "https://preem.team",
+      "v": 1798832172494,
+      "source": {
+        "message": "To help you install Preem Edition, and for any guides or troubleshooting, visit our website\n\n*Simply click this notice to be taken straight to our site - Stay Preem Chooms*",
+        "style": "success",
+        "icon": "heart"
+      }
+    },
+    {
       "id": "nx-33ce3a1fd4",
       "file": "docs/assets/nexus/nx-33ce3a1fd4.png",
       "name": "Don't own the Phantom Libery DLC?",
