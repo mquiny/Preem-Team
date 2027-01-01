@@ -23,6 +23,13 @@ reference.
 
 <!-- KNOWN-ISSUES:OPEN:START -->
 
+<!-- KNOWN-ISSUE:p-a1efc1d00a:START -->
+??? warning "Don't own the Phantom Liberty DLC?"
+    If you don't own the Phantom Liberty DLC you will experience crashing when trying to boot the game, if this is happening disable [this mod](https://www.nexusmods.com/cyberpunk2077/mods/22696).
+
+    *Posted January 1, 2027*
+<!-- KNOWN-ISSUE:p-a1efc1d00a:END -->
+
 <!-- KNOWN-ISSUE:p-ef304d01fc:START -->
 ??? warning "Glamdoc menus not working (game version 2.5)"
     The Glamdoc menus aren't working for some players.
