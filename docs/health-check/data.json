@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-30T20:00:05.591Z",
+ "generatedAt": "2027-01-01T04:00:02.250Z",
  "collections": [
   {
    "slug": "buqwx3",
    "display": "Preem Edition",
-   "completedAt": "2026-12-30T20:00:05.365Z",
+   "completedAt": "2027-01-01T04:00:02.035Z",
    "checked": 1165,
-   "upToDate": 1145,
+   "upToDate": 1138,
    "outdated": [
     {
      "id": 4198,
@@ -18,7 +18,7 @@
     {
      "id": 42421,
      "domain": "cyberpunk2077",
-     "name": "Claire Romanced",
+     "name": "Claire Romanced (Quest)",
      "ours": "1.2",
      "latest": "1.4"
     },
@@ -44,6 +44,13 @@
      "latest": "1.0.3"
     },
     {
+     "id": 36527,
+     "domain": "cyberpunk2077",
+     "name": "Crowd Voice Unlocked",
+     "ours": "1.3.0",
+     "latest": "1.3.1"
+    },
+    {
      "id": 107,
      "domain": "cyberpunk2077",
      "name": "Cyber Engine Tweaks",
@@ -63,6 +70,20 @@
      "name": "DEADLINK_Layered Shirts AXL",
      "ours": "1",
      "latest": "2"
+    },
+    {
+     "id": 18318,
+     "domain": "cyberpunk2077",
+     "name": "Deceptious Bug Fixes",
+     "ours": "1.4.3",
+     "latest": "1.5.0"
+    },
+    {
+     "id": 41425,
+     "domain": "cyberpunk2077",
+     "name": "Expression Rework",
+     "ours": "1.2",
+     "latest": "1.4"
     },
     {
      "id": 39232,
@@ -86,11 +107,32 @@
      "latest": "1.2"
     },
     {
+     "id": 13821,
+     "domain": "cyberpunk2077",
+     "name": "Improved Aldecaldos Camp",
+     "ours": "1.6.1",
+     "latest": "1.7.0"
+    },
+    {
      "id": 29721,
      "domain": "cyberpunk2077",
      "name": "Locking Down Watson",
      "ours": "1.0.0",
      "latest": "1.0.1"
+    },
+    {
+     "id": 31402,
+     "domain": "cyberpunk2077",
+     "name": "Much Better AI",
+     "ours": "3.4.1",
+     "latest": "3.4.2"
+    },
+    {
+     "id": 27625,
+     "domain": "cyberpunk2077",
+     "name": "Night City Allies - Immersive Companion System",
+     "ours": "1.6.12",
+     "latest": "1.6.13"
     },
     {
      "id": 37064,
@@ -105,6 +147,13 @@
      "name": "Scanner Fixed And Expanded",
      "ours": "1.0.0",
      "latest": "1.0.1"
+    },
+    {
+     "id": 41322,
+     "domain": "cyberpunk2077",
+     "name": "Skyfall Dive",
+     "ours": "3.3",
+     "latest": "3.4"
     },
     {
      "id": 41322,
@@ -140,6 +189,13 @@
      "name": "Toyota Celica Supra A60 - ArchiveXL and Garage",
      "ours": "1.0.2",
      "latest": "1.1"
+    },
+    {
+     "id": 13831,
+     "domain": "cyberpunk2077",
+     "name": "Valentino Cyber Knees Legs for Masc and Fem V with support for UV and VTK body mods",
+     "ours": "3.0.1",
+     "latest": "3.0.2"
     },
     {
      "id": 34195,
