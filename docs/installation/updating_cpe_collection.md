@@ -304,8 +304,7 @@ crashes, see below.
     *("Have you tried turning it off and on again?", yes, really.)*
 
 !!! info "Still having issues?"
-    Reach out on the [Preem Team Discord](https://discord.gg/QvYzYZFmnE),
-    or [create a GitHub Issue](https://github.com/mquiny/Preem-Team/issues/new/choose)
+    Reach out on the [Preem Team Discord](https://discord.gg/QvYzYZFmnE)
     so we can take a look.
 
 - [ ] Confirmed the game boots correctly on the updated revision

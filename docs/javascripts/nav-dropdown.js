@@ -20,7 +20,7 @@
    ========================================================================== */
 (function () {
   // Tabs whose dropdown leaves out the page the tab itself goes to.
-  var NO_SELF_LINK = ["Guides", "Troubleshooting"];
+  var NO_SELF_LINK = ["Guides"];
 
   var HIDE_DELAY_MS = 150; // small grace period so moving the mouse from the tab down into the dropdown doesn't close it first
 

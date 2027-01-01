@@ -23,6 +23,13 @@ beyond the basic [Installation](../installation/index.md) steps.
     How to strip the collection back out and restore a vanilla Cyberpunk 2077
     install.
 
+-   :material-magnify-scan:{ .lg .middle } **[How to Bisect](how_to_bisect.md)**
+
+    ---
+
+    Step-by-step guide to isolating exactly which mod is causing your crash
+    or issue.
+
 -   :material-history:{ .lg .middle } **[How to Downgrade](downgrading.md)**
 
     ---

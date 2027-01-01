@@ -42,8 +42,7 @@ docs/
     index.md
   troubleshooting/
     index.md
-    common_problems.md
-    issue_viewer.md
+    known_issues.md
   team/
     index.md
   systems/

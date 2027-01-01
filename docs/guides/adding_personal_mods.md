@@ -125,7 +125,7 @@ that it's detected and working, with no crashes.
     If you start experiencing issues, you've got a couple of options:
 
     - Remove the mod you just installed
-    - Check out [How to Bisect](../troubleshooting/how_to_bisect.md) to
+    - Check out [How to Bisect](how_to_bisect.md) to
       identify which mod it could be conflicting with
 
 - [ ] Game boots and the new mod is working correctly

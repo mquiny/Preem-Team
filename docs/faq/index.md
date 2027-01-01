@@ -9,8 +9,7 @@ description: Frequently asked questions about the Preem Team collection.
 > `> RETURNING TOP RESULTS...`
 
 Answers to the questions the Discord gets asked most. Click a question to
-expand it. If yours isn't here, ask in the support channel before opening a
-[GitHub Issue](https://github.com/mquiny/Preem-Team/issues),
+expand it. If yours isn't here, ask in the support channel,
 someone's probably already answered it.
 
 ## General
@@ -81,9 +80,9 @@ someone's probably already answered it.
 ## Troubleshooting
 
 ??? question "The game crashes on launch after installing. What do I do?"
-    Check [Common Problems](../troubleshooting/common_problems.md) first,
-    most launch crashes are covered there. If yours isn't, follow the steps
-    on the [Troubleshooting](../troubleshooting/index.md) see if your issue has been covered already.
+    Follow the steps on the [Troubleshooting](../troubleshooting/index.md)
+    page, and check [Known Issues](../troubleshooting/known_issues.md) to see
+    if it has been covered already.
 	
 	If you are crashing to desktop after doing a [Clean Install](../guides/clean_install.md) (Flatline Error), simply restart your PC.
 

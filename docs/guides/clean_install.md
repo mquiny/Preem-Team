@@ -46,7 +46,7 @@ We don't need no shoddy virtu enviros spoiling your fun now do we.
 
 !!! tip
     If you only want to remove *one* mod rather than the whole collection,
-    check [Common Problems](../troubleshooting/common_problems.md) first,
+    check [How to Bisect](how_to_bisect.md) first,
     a full clean install is the last resort, not the first troubleshooting
     step.
 

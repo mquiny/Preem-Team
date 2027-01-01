@@ -106,9 +106,8 @@ If something's crashing, the CET log is usually the first place to look.
     ```text
     [error] Failed to load module: <modname>.lua
     ```
-    This almost always means a mod version mismatch. Check
-    [Common Problems](../troubleshooting/common_problems.md#mod-fails-to-load-in-cet)
-    for the fix.
+    This almost always means a mod version mismatch. See
+    [Troubleshooting](../troubleshooting/index.md) for help.
 
 <div class="pt-flavor">
 "The console doesn't lie. It just doesn't always tell you the whole truth either." - CET maintainers

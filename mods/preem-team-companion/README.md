@@ -36,7 +36,7 @@ knownIssues = {
 
 Pull the real current values from
 [`docs/changelog/index.md`](../../docs/changelog/index.md) and
-[`docs/troubleshooting/issue_viewer.md`](../../docs/troubleshooting/issue_viewer.md)
+[`docs/troubleshooting/known_issues.md`](../../docs/troubleshooting/known_issues.md)
 before packaging a release.
 
 ## Roadmap ideas (not implemented yet)

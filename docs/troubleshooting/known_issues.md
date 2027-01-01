@@ -15,9 +15,8 @@ reference.
 
 !!! info "Not seeing your issue here?"
     This list only covers *known, confirmed* issues. For troubleshooting
-    steps or to report something new, see
-    [Common Problems](common_problems.md) or
-    [create a GitHub Issue](https://github.com/mquiny/Preem-Team/issues/new/choose).
+    steps see [Troubleshooting](index.md), and to report something new, ask in
+    the [Preem Team Discord](https://discord.gg/QvYzYZFmnE).
 
 ## Open Issues
 

@@ -210,9 +210,8 @@ keep bisecting to find the rest.
 
 !!! failure "Still crashing after bisecting?"
     Something more unusual is going on. Head to
-    [Troubleshooting](index.md) or
-    [Common Problems](common_problems.md), or file a proper
-    [bug report](index.md#still-stuck-file-an-issue).
+    [Troubleshooting](../troubleshooting/index.md), or ask in the
+    [Preem Team Discord](https://discord.gg/QvYzYZFmnE).
 
 </details>
 

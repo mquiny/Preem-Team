@@ -345,8 +345,6 @@ Now it's time to select the collection to be downloaded/installed
 
 !!! failure "Something's wrong?"
     Don't panic. Head straight to [Troubleshooting](../troubleshooting/index.md).
-    Most first-install issues are covered in
-    [Common Problems](../troubleshooting/common_problems.md).
 
 !!! warning "Don't manually update mods"
     We strongly recommend you do not manually update any mods inside of Preem Edition, unless you know what you are doing, or have been told to. By updating ahead of a revision update, you are running the risk of compatibility issues and crashing. So please leave mods inside of the collection itself for us to update.

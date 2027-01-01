@@ -27,7 +27,7 @@ hide:
 <a class="pt-quick-card" href="installation/"><span class="pt-quick-step">01</span><strong>Install</strong><span>Follow the guide top to bottom. No modding experience needed.</span></a>
 <a class="pt-quick-card" href="installation/post_install/"><span class="pt-quick-step">02</span><strong>Set up</strong><span>Keybinds and in-game settings to do after installing.</span></a>
 <a class="pt-quick-card" href="features/"><span class="pt-quick-step">03</span><strong>Explore</strong><span>See what the collection adds to Night City.</span></a>
-<a class="pt-quick-card" href="troubleshooting/"><span class="pt-quick-step">04</span><strong>Fix a problem</strong><span>Common problems, known issues and how to bisect.</span></a>
+<a class="pt-quick-card" href="troubleshooting/"><span class="pt-quick-step">04</span><strong>Fix a problem</strong><span>Work out what's wrong and how to fix it.</span></a>
 </nav>
 
 <div class="pt-flavor">
