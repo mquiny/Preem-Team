@@ -147,6 +147,8 @@ through your game launcher:
     Double check you're inside your **Cyberpunk 2077 install folder** before
     deleting anything.
 
+<div class="pt-substep">4A // Game install folder</div>
+
 In the game's root folder, delete **every folder except `archive`, `engine`
 and `licenses`** (some of these folders you may or may not have). This
 includes any leftover mod folders such as `AMM` (there can be multiple
@@ -165,7 +167,7 @@ by mods, so there's no need to redownload them. Everything else, including
 - [ ] Every folder in the root deleted except `archive`, `engine` and `licenses`
 - [ ] Everything in `archive/pc` deleted except `content` and `ep1`
 
-??? example "📷 Show me"
+??? example "📷 Show me: game folder"
     The game's root folder, delete every folder except `archive`, `engine`
     and `licenses` (keep `engine`, even though it's highlighted here):
 
@@ -174,6 +176,33 @@ by mods, so there's no need to redownload them. Everything else, including
     Inside `archive/pc`, delete everything except `content` and `ep1`:
 
     ![Folders to delete inside archive/pc](../installation/assets/nuclear_clear_archive.png){ width="500" }
+
+<div class="pt-substep">4B // Local AppData folders</div>
+
+You'll rarely need to do this, but for a full nuclear install it's best
+practice so you start completely fresh. Press ++win+r++, type
+`%localappdata%`, press ++enter++, then delete these two folders:
+
+- `CD Projekt Red`
+- `REDEngine`
+
+This resets your in-game settings and keybinds, so note down any you want to
+set up again. Your save files aren't stored here.
+
+- [ ] `CD Projekt Red` and `REDEngine` deleted from local AppData
+
+??? example "📷 Show me: AppData folders"
+    Press ++win+r++, type `%localappdata%` and select **OK**:
+
+    ![Run box with %localappdata% typed in](../installation/assets/nuclear_appdata_run.png){ width="400" }
+
+    Right-click `CD Projekt Red` and delete it:
+
+    ![Deleting the CD Projekt Red folder](../installation/assets/nuclear_appdata_cdpr.png){ width="500" }
+
+    Then do the same for `REDEngine`:
+
+    ![Deleting the REDEngine folder](../installation/assets/nuclear_appdata_redengine.png){ width="500" }
 
 </details>
 

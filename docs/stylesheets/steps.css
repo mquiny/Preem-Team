@@ -109,6 +109,17 @@
   border-left-color: var(--pt-neon-cyan);
 }
 
+/* labelled halves inside one step, e.g. 4A / 4B in the nuclear guide */
+.md-typeset .pt-step > .pt-substep {
+  margin: 1.2em 1em 1em;
+  padding: 0.5em 0.8em;
+  border-left: 3px solid var(--pt-neon-cyan);
+  background: rgba(0, 246, 255, 0.1);
+  font-family: var(--md-code-font);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
 /* completed state */
 .pt-step.is-complete {
   border-color: rgba(120, 255, 160, 0.4);
