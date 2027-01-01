@@ -1,6 +1,18 @@
 {
   "images": [
     {
+      "id": "nx-33ce3a1fd4",
+      "file": "docs/assets/nexus/nx-33ce3a1fd4.png",
+      "name": "Don't own the Phantom Libery DLC?",
+      "link": "https://www.nexusmods.com/cyberpunk2077/mods/22696",
+      "v": 1798813634059,
+      "source": {
+        "message": "If you don't own the Phantom Liberty DLC you will experience crashing when trying to boot the game, if this is happening disable Mr. Blue Eyes and Akira Bodyguard. (Click this notice for the mod link)",
+        "style": "info",
+        "icon": "info"
+      }
+    },
+    {
       "id": "nx-ee7380edbe",
       "file": "docs/assets/nexus/nx-ee7380edbe.png",
       "name": "Mod.io not supported",
