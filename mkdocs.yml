@@ -77,7 +77,7 @@ extra_css:
   - stylesheets/extra.css?v=64
   - stylesheets/member.css?v=13
   - stylesheets/backgrounds.css?v=21
-  - stylesheets/steps.css?v=1
+  - stylesheets/steps.css?v=2
   - stylesheets/features.css?v=7
   - stylesheets/changelog.css?v=9
   - stylesheets/showcase.css?v=3

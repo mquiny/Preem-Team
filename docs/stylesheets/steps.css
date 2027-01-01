@@ -120,6 +120,82 @@
   text-transform: uppercase;
 }
 
+/* Instructions first: the step text is the biggest, brightest thing in a
+   step, and screenshots and callouts sit back from it. */
+.md-typeset .pt-step > :is(p, ol, ul, .tabbed-set) {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: #f4f6fa;
+}
+
+.md-typeset .pt-step > :is(p, ol, ul, .tabbed-set) :is(p, ol, ul, li) {
+  color: inherit;
+}
+
+/* numbered badges on the main actions */
+.md-typeset .pt-step > ol {
+  list-style: none;
+  counter-reset: pt-action;
+  margin-left: 0;
+}
+
+.md-typeset .pt-step > ol > li {
+  counter-increment: pt-action;
+  position: relative;
+  margin-left: 0;
+  padding-left: 2.4em;
+}
+
+/* keeps the badge level with a title that sits in its own paragraph */
+.md-typeset .pt-step > ol > li > p:first-child {
+  margin-top: 0;
+}
+
+.md-typeset .pt-step > ol > li::before {
+  content: counter(pt-action);
+  position: absolute;
+  left: 0;
+  top: 0.6em; /* matches the list item's top padding */
+  width: 1.6em;
+  height: 1.6em;
+  line-height: 1.6em;
+  text-align: center;
+  font-family: var(--md-code-font);
+  font-weight: 700;
+  color: #07070d;
+  background: var(--pt-neon-cyan);
+}
+
+/* the action's title, and sub-headings such as "Staging Folder" */
+.md-typeset .pt-step > ol > li > p > strong:only-child {
+  color: var(--pt-neon-cyan);
+  font-size: 1.08em;
+}
+
+/* "Show me" becomes a small button rather than a full-width banner */
+.md-typeset .pt-step details.example {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.4em 0 0.8em;
+  border-width: 1px;
+  border-color: rgba(124, 77, 255, 0.55);
+  box-shadow: none;
+  font-size: 0.66rem;
+}
+
+.md-typeset .pt-step details.example > summary {
+  padding-right: 2.4rem;
+  background: transparent;
+  font-weight: 500;
+}
+
+/* callouts: quieter than the instructions they support */
+.md-typeset .pt-step .admonition {
+  margin-left: 0;
+  margin-right: 0;
+  font-size: 0.68rem;
+}
+
 /* completed state */
 .pt-step.is-complete {
   border-color: rgba(120, 255, 160, 0.4);
