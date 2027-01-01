@@ -179,6 +179,18 @@ by mods, so there's no need to redownload them. Everything else, including
 
 <div class="pt-substep">4B // Local AppData folders</div>
 
+!!! note "Backup these files"
+    Want to keep your settings? Copy `UserSettings.json` from `%localappdata%\CD Projekt Red\Cyberpunk 2077` to your desktop first. 
+
+    After reinstalling, launch the game once to create a new `UserSettings.json`, close the game, then copy your backup into `%localappdata%\CD Projekt Red\Cyberpunk 2077`, replacing the new file. If your issues come back, a corrupt `UserSettings.json` might be the cause.
+
+    ??? tip "Symptoms of a bad UserSettings.json"
+        Symptoms players report
+
+        * Crashing on startup, or not reaching the main menu, sometimes after a game update
+        * A black screen, then a crash
+        * A "User settings data is corrupted and cannot be saved" error, often after changing graphics settings (Rare)
+
 You'll rarely need to do this, but for a full nuclear install it's best
 practice so you start completely fresh. Press ++win+r++, type
 `%localappdata%`, press ++enter++, then delete these two folders:
