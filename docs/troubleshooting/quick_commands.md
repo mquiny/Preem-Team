@@ -23,7 +23,7 @@ can't add, edit, or run anything from this page.
 
 | Trigger | Match | Response | Channels |
 |---|---|---|---|
-| `!acr` | Wildcard | Having issues with random crashes/CTDs, install Advanced Crash Reporter  (in vortex right click the mod and select 'unpack as-is - As it will fail to automatically download), and repeat the same crash to get an insight as to what's wrong  <br><br>https://www.nexusmods.com/cyberpunk2077/mods/34403 | All (global) |
+| `!acr` | Wildcard | Having issues with random crashes/CTDs, install Advanced Crash Reporter (in vortex right click the mod and select 'unpack as-is' - As it will fail to automatically download), and repeat the same crash to get an insight as to what's wrong  <br><br>https://www.nexusmods.com/cyberpunk2077/mods/34403 | All (global) |
 | `!AI` | Wildcard | https://media.zenfs.com/en/know_your_meme_909/a76a07b4f841ca2af1ee12cebf64895a | All (global) |
 | `!barf` | Wildcard | https://tenor.com/view/barf-gif-15784859 | All (global) |
 | `!behave` | Wildcard | https://youtu.be/u2vAFhXDFHk?si=xULtWqE6myPIVK_K | All (global) |
