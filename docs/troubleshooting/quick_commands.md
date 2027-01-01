@@ -23,6 +23,7 @@ can't add, edit, or run anything from this page.
 
 | Trigger | Match | Response | Channels |
 |---|---|---|---|
+| `!acr` | Wildcard | Having issues with random crashes/CTDs, install Advanced Crash Reporter  (in vortex right click the mod and select 'unpack as-is - As it will fail to automatically download), and repeat the same crash to get an insight as to what's wrong  <br><br>https://www.nexusmods.com/cyberpunk2077/mods/34403 | All (global) |
 | `!AI` | Wildcard | https://media.zenfs.com/en/know_your_meme_909/a76a07b4f841ca2af1ee12cebf64895a | All (global) |
 | `!barf` | Wildcard | https://tenor.com/view/barf-gif-15784859 | All (global) |
 | `!behave` | Wildcard | https://youtu.be/u2vAFhXDFHk?si=xULtWqE6myPIVK_K | All (global) |
@@ -34,6 +35,7 @@ can't add, edit, or run anything from this page.
 | `!cleaninstall` | Wildcard | Hey Choom, your issue look like it can be solved by following our step-by-step clean install guide https://preem.team/guides/clean_install | All (global) |
 | `!config` | Wildcard | Grab our latest config here https://www.nexusmods.com/cyberpunk2077/mods/33680<br>Select "Manual Download", and drag the 2 folders into your Cyberpunk root folder (Selecting Yes to override files) | All (global) |
 | `!darkfuture` | Wildcard | Hey Choom, are you wondering what amazing immersive features Dark Future has, or want to know how to get rid of a Debuff, check out there official wiki here https://wiki.darkfuture2077.com/ | All (global) |
+| `!downgrade` | Wildcard | Have you accidently updated Cyberpunk and the collection isn't compatible yet? Check this guide https://preem.team/guides/downgrading/ | All (global) |
 | `!features` | Wildcard | Check out of features page on our website for a list of our favourite mods included with Preem Edition https://preem.team/features/ | All (global) |
 | `!issue` | Wildcard | Hey choom, having any issues that need investigating, submit on our GitHub Issues page https://preem.team/troubleshooting/issue_viewer/ | All (global) |
 | `!knownissue` | Wildcard | Hey Choom, seems your issue has already been covered in our Known Issues section on our Website, check it out here https://preem.team/troubleshooting/known_issues/ | All (global) |
