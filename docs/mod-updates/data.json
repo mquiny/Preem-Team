@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:00:10.330Z",
+ "generatedAt": "2027-01-01T03:00:10.488Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -11,7 +11,7 @@
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 423,
+     "checked": 1159,
      "lastFinishedAt": 1798660803010
     }
    },
@@ -195,9 +195,69 @@
       }
      ],
      "foundAt": 1798700409508
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 25613,
+      "domain": "cyberpunk2077",
+      "name": "Vectors of Joi"
+     },
+     "ours": {
+      "id": 196851,
+      "name": "Joi_girlmask (video vector board) (blue)",
+      "version": "1.1",
+      "category": "MAIN",
+      "uploaded": 1798417254,
+      "description": "short clip of Joi posing hand to chin, native board color (blue)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 198620,
+       "name": "Joi_girlmask (video vector board) (full color)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1798723048,
+       "description": "short clip of Joi pointing w logo, full color",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798772409771
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 25613,
+      "domain": "cyberpunk2077",
+      "name": "Vectors of Joi"
+     },
+     "ours": {
+      "id": 196851,
+      "name": "Joi_girlmask (video vector board) (blue)",
+      "version": "1.1",
+      "category": "MAIN",
+      "uploaded": 1798417254,
+      "description": "short clip of Joi posing hand to chin, native board color (blue)",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 198656,
+       "name": "Joi_gungirl (video vector board) (full color)",
+       "version": "1",
+       "category": "MAIN",
+       "uploaded": 1798731086,
+       "description": "Joi kneeling down and resting chin in hand, full color",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798772409771
     }
    ],
-   "pushedAt": "2026-12-31T07:00:10.330Z"
+   "pushedAt": "2027-01-01T03:00:10.488Z"
   }
  ]
 }
