@@ -91,6 +91,7 @@ extra_css:
   - stylesheets/mod-updates.css?v=4
   - stylesheets/health-check.css?v=1
   - stylesheets/header-stats.css?v=2
+  - stylesheets/troubleshooter.css?v=1
 
 nav:
   - Home: index.md
@@ -223,3 +224,4 @@ extra_javascript:
   - javascripts/health-check.js?v=1
   - javascripts/giveaway-check.js?v=2
   - javascripts/header-stats.js?v=2
+  - javascripts/troubleshooter.js?v=1

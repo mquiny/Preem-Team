@@ -1,0 +1,119 @@
+/* ==========================================================================
+   Preem Team — the troubleshooter on /troubleshooting/
+   (javascripts/troubleshooter.js)
+   ========================================================================== */
+
+.pt-fix-card,
+.pt-fix-known {
+  max-width: 34rem;
+  margin: 1.2rem auto 0;
+  padding: 1rem 1.2rem 1.2rem;
+  background: rgba(10, 10, 18, 0.9);
+  border: 1px solid rgba(0, 246, 255, 0.35);
+}
+
+.md-typeset .pt-fix-card .pt-fix-title {
+  margin: 0 0 0.6em;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.md-typeset .pt-fix-title:focus { outline: none; }
+
+.md-typeset .pt-fix-label {
+  margin: 0 0 0.3em;
+  color: var(--pt-neon-cyan);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pt-fix-hint { text-align: center; opacity: 0.8; }
+
+.pt-fix-answers {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.pt-fix-answer,
+.pt-fix-yes,
+.pt-fix-no,
+.pt-fix-back,
+.md-typeset a.pt-fix-no {
+  padding: 0.55em 1.1em;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: rgba(0, 246, 255, 0.06);
+  border: 1px solid rgba(0, 246, 255, 0.35);
+  cursor: pointer;
+}
+
+.pt-fix-answer:hover,
+.pt-fix-answer:focus-visible,
+.pt-fix-yes:hover,
+.pt-fix-yes:focus-visible,
+.pt-fix-no:hover,
+.pt-fix-no:focus-visible,
+.pt-fix-back:hover,
+.pt-fix-back:focus-visible {
+  color: var(--pt-neon-cyan);
+  background: rgba(0, 246, 255, 0.16);
+  border-color: var(--pt-neon-cyan);
+}
+
+.pt-fix-row,
+.pt-fix-links,
+.pt-fix-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.pt-fix-row { margin-top: 1rem; }
+
+.md-typeset .pt-fix-links a {
+  padding: 0.25em 0.8em;
+  border: 1px solid currentColor;
+}
+
+.pt-fix-nav { margin-top: 0.6rem; }
+
+.pt-fix-link {
+  padding: 0.3em 0.6em;
+  font: inherit;
+  color: inherit;
+  opacity: 0.75;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.pt-fix-link:hover,
+.pt-fix-link:focus-visible { opacity: 1; color: var(--pt-neon-cyan); }
+
+.pt-fix-report {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.6em;
+  font: 0.65rem/1.5 "JetBrains Mono", monospace;
+  color: inherit;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(0, 246, 255, 0.25);
+}
+
+.pt-fix-known ul { margin-bottom: 0; }
+
+.pt-fix-links + .pt-fix-answers { margin-top: 1rem; }
+
+.pt-fix-back {
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.md-typeset .pt-fix-card figure { display: block; width: auto; margin: 0.8em auto; }
+.md-typeset .pt-fix-card figcaption { max-width: none; margin: 0.3em auto 0; font-style: normal; opacity: 0.8; }
