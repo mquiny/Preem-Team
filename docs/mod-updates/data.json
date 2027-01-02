@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T03:00:10.488Z",
+ "generatedAt": "2027-01-02T04:00:12.334Z",
  "collections": [
   {
    "guildId": "1543366600525217802",
@@ -11,8 +11,8 @@
     "total": 1165,
     "startedAt": 1798491007552,
     "round": {
-     "checked": 1159,
-     "lastFinishedAt": 1798660803010
+     "checked": 903,
+     "lastFinishedAt": 1798776001787
     }
    },
    "items": [
@@ -255,9 +255,39 @@
       }
      ],
      "foundAt": 1798772409771
+    },
+    {
+     "kind": "new",
+     "status": "open",
+     "mod": {
+      "id": 33326,
+      "domain": "cyberpunk2077",
+      "name": "Skyfall LUT"
+     },
+     "ours": {
+      "id": 193871,
+      "name": "SKYFALL 2.0 LUT Switcher",
+      "version": "2.0",
+      "category": "OPTIONAL",
+      "uploaded": 1797828129,
+      "description": "",
+      "mentionsNewVersion": false
+     },
+     "files": [
+      {
+       "id": 199301,
+       "name": "SKYFALL LUT 2.0",
+       "version": "2.10",
+       "category": "MAIN",
+       "uploaded": 1798839137,
+       "description": "",
+       "mentionsNewVersion": false
+      }
+     ],
+     "foundAt": 1798862411590
     }
    ],
-   "pushedAt": "2027-01-01T03:00:10.488Z"
+   "pushedAt": "2027-01-02T04:00:12.334Z"
   }
  ]
 }
