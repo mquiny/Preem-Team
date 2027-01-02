@@ -1,19 +1,40 @@
 {
- "generatedAt": "2027-01-01T04:00:02.250Z",
+ "generatedAt": "2027-01-02T12:00:02.299Z",
  "collections": [
   {
    "slug": "buqwx3",
    "display": "Preem Edition",
-   "completedAt": "2027-01-01T04:00:02.035Z",
+   "completedAt": "2027-01-02T12:00:02.098Z",
    "checked": 1165,
-   "upToDate": 1138,
+   "upToDate": 1129,
    "outdated": [
+    {
+     "id": 41617,
+     "domain": "cyberpunk2077",
+     "name": "Ad System Overhaul",
+     "ours": "1.1.0",
+     "latest": "1.2.0"
+    },
+    {
+     "id": 8452,
+     "domain": "cyberpunk2077",
+     "name": "Adshield Atelier Store - Virtual Atelier",
+     "ours": "1.9",
+     "latest": "1.10"
+    },
     {
      "id": 4198,
      "domain": "cyberpunk2077",
      "name": "ArchiveXL",
      "ours": "1.29.5",
      "latest": "1.29.6"
+    },
+    {
+     "id": 21893,
+     "domain": "cyberpunk2077",
+     "name": "Atomiic X Hyst atelier store",
+     "ours": "1.7",
+     "latest": "1.8"
     },
     {
      "id": 42421,
@@ -79,6 +100,13 @@
      "latest": "1.5.0"
     },
     {
+     "id": 28390,
+     "domain": "cyberpunk2077",
+     "name": "DigitalVixen Core",
+     "ours": "5.1.1",
+     "latest": "5.1.2"
+    },
+    {
      "id": 41425,
      "domain": "cyberpunk2077",
      "name": "Expression Rework",
@@ -97,7 +125,7 @@
      "domain": "cyberpunk2077",
      "name": "Immersive Distant Vehicles - Seamless LOD Traffic and Busy Distant Roads",
      "ours": "1.5.0",
-     "latest": "1.5.1"
+     "latest": "2.0.0"
     },
     {
      "id": 38764,
@@ -114,6 +142,13 @@
      "latest": "1.7.0"
     },
     {
+     "id": 14948,
+     "domain": "cyberpunk2077",
+     "name": "KiasuBurger Cyberware Core",
+     "ours": "2.3.1",
+     "latest": "2.3.2"
+    },
+    {
      "id": 29721,
      "domain": "cyberpunk2077",
      "name": "Locking Down Watson",
@@ -125,7 +160,7 @@
      "domain": "cyberpunk2077",
      "name": "Much Better AI",
      "ours": "3.4.1",
-     "latest": "3.4.2"
+     "latest": "3.4.3"
     },
     {
      "id": 27625,
@@ -135,11 +170,25 @@
      "latest": "1.6.13"
     },
     {
+     "id": 5114,
+     "domain": "cyberpunk2077",
+     "name": "Nola Dreamer Virtual Boutique",
+     "ours": "7.6",
+     "latest": "7.7"
+    },
+    {
      "id": 37064,
      "domain": "cyberpunk2077",
      "name": "Replace the creepy food body AD from All Foods",
      "ours": "2",
      "latest": "3"
+    },
+    {
+     "id": 32656,
+     "domain": "cyberpunk2077",
+     "name": "Road Name Sign Fixes and Additions",
+     "ours": "5",
+     "latest": "6"
     },
     {
      "id": 42505,
@@ -191,11 +240,18 @@
      "latest": "1.1"
     },
     {
+     "id": 15123,
+     "domain": "cyberpunk2077",
+     "name": "Valentino Cyber Arms for Masc and Fem V with support for UV and VTK body mods",
+     "ours": "3.0.1",
+     "latest": "3.0.2"
+    },
+    {
      "id": 13831,
      "domain": "cyberpunk2077",
      "name": "Valentino Cyber Knees Legs for Masc and Fem V with support for UV and VTK body mods",
      "ours": "3.0.1",
-     "latest": "3.0.2"
+     "latest": "3.0.3"
     },
     {
      "id": 34195,
@@ -210,6 +266,13 @@
      "name": "Weapon Skin Icons",
      "ours": "1.0.6",
      "latest": "1.1.3"
+    },
+    {
+     "id": 22334,
+     "domain": "cyberpunk2077",
+     "name": "Weeee (New H10 Exit)",
+     "ours": "2.0.5",
+     "latest": "2.1.0"
     }
    ],
    "unavailable": []
