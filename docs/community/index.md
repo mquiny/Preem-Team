@@ -3,6 +3,8 @@ title: Community
 description: Character presets and builds shared by the Preem community.
 hide:
   - toc
+search:
+  exclude: true
 ---
 
 # COMMUNITY // PRESETS & BUILDS

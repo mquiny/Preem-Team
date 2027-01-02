@@ -111,7 +111,9 @@ nav:
       - Changing Your Body Mod: guides/changing_body_mod.md
       - Installing and Using RESHADE: guides/reshade.md
       - Adding Personal Mods to Preem Edition: guides/adding_personal_mods.md
-  - Community: community/index.md
+  # Community is hidden for now (presets are shared on Discord). The page is still
+  # built at /community/, which member sign-in returns to. To bring the tab back:
+  # - Community: community/index.md
   - Changelog: changelog/index.md
   - FAQ: faq/index.md
   - Showcase:
