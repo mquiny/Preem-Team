@@ -1035,15 +1035,19 @@ Switches back to first person instantly whenever you want it in the CET Menu.
 
 <section class="pt-mod-tab" data-label="Overview" markdown="1">
 
+<div class="pt-feature-modal-media">
+<img class="pt-feature-modal-img" data-src="assets/skyfall_dive.avif" style="width: auto; max-width: min(100%, 340px); display: block; margin-inline: auto;" alt="V diving from a rooftop and landing in a shower of sparks">
+</div>
+
 Fall from 20 metres or more and V goes into a skydive inspired by Ghost in the Shell, then flips into a heavy landing.
 
-- **Glide, dash and ground pound** with fluid animations. A custom key can start the dive instead.
-- **No fall damage** by default. You can turn that back on in the CET window.
-- **Needs** Immersive Third Person or Complete Third-Person Overhaul. It also works in first person.
-
-The mod page is marked adult, so we don't show its image here.
+- **Needs tier 5 leg cyberware.** Preem Edition also includes the mod's **Immersive Requirements** file, so V needs tier 5 or higher leg cyberware to dive. Without it there's no dive, and fall damage applies as normal.
+- **A custom key** can start the dive instead of it triggering on its own.
+- **Also needs** Immersive Third Person or Complete Third-Person Overhaul. It works in first person too.
 
 - **Mod page:** [Skyfall Dive on Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41322), by [MilkshakeRoom](https://www.nexusmods.com/cyberpunk2077/users/4151350)
+
+<span class="pt-feature-caption">Clip by [MilkshakeRoom](https://www.nexusmods.com/cyberpunk2077/users/4151350), from the mod page.</span>
 
 </section>
 
